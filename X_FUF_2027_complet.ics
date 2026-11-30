@@ -5373,49 +5373,49 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Info mineure - Plus courts chemins : Dijkstra (cours + oral)
-DTSTART;TZID=Europe/Paris:20261124T140000
-DTEND;TZID=Europe/Paris:20261124T151000
-DTSTAMP:20260809T120000Z
+DTSTART;TZID=Europe/Paris:20261221T151000
+DTEND;TZID=Europe/Paris:20261221T162000
+DTSTAMP:20261130T105625Z
 UID:0fbd69ee7ea17471cd9065cf7aec4639@fuf-romain
-SEQUENCE:24
-DESCRIPTION:DEPLACEE du lundi 11h10 au mardi 14h : ton cours de Projet Da
- ta occupe desormais le lundi a 11h.\n\nPLUS COURTS CHEMINS : DIJKSTRA - 
- cours puis oral au format du jury.\n\n14h00-14h20 COURS. Beury ch. 12 : 
- 8 min de lecture\, puis livre ferme.\n  Ecris de memoire : l'algorithme 
- de Dijkstra\, son invariant\, pourquoi les poids doivent etre positifs\,
-  sa complexite avec un tableau et avec une file de priorite\, la reconst
- ruction d'un chemin par les predecesseurs.\n\n14h20-14h25 QUESTIONS RAPI
- DES.\n  1. Quand tous les arcs ont le meme poids\, quel algorithme plus 
- simple suffit ?\n  2. Un sous-chemin d'un plus court chemin est-il un pl
- us court chemin ? Pourquoi ?\n  3. Un contre-exemple a trois sommets ou 
- Dijkstra se trompe avec un poids negatif.\n\n14h25-14h40 PROBLEME 1 (15 
- min). Graphe oriente sur a\, b\, c\, d\, e : a->b (4)\, a->c (1)\, c->b 
- (2)\, b->d (1)\, c->d (5)\, d->e (3).\n  1. Deroule Dijkstra depuis a : 
- ordre de traitement des sommets et distances finales.\n  2. Enonce l'inv
- ariant et prouve-le au moment ou un sommet est traite.\n\n14h40-15h00 PR
- OBLEME 2 (20 min). Le chemin le plus large.\n  Chaque arc a une capacite
-  c > 0. La capacite d'un chemin est le minimum des capacites de ses arcs
- . On cherche\, depuis s\, la capacite maximale d'un chemin vers chaque s
- ommet.\n  1. Adapte Dijkstra a ce probleme : que deviennent la somme et 
- le choix du minimum ?\n  2. Enonce et prouve l'invariant adapte.\n  Rela
- nce : chaque arc fonctionne maintenant avec une probabilite p dans ]0\, 
- 1]\, et un chemin fonctionne avec le produit des probabilites de ses arc
- s. Comment trouver le chemin le plus fiable avec Dijkstra tel quel ?\n\n
- 15h00-15h05 CLOTURE\, une seule tentative : debout\, 5 min\, l'invariant
-  de Dijkstra et sa preuve.\n\n15h05-15h10 CARNET : au plus deux lignes a
- ujourd'hui\, et seulement une definition ou un theoreme du cours.\n\nFOR
- MAT DU JURY (rapport 2025\, mineure informatique) : 50 min sans preparat
- ion\, au tableau. Quelques questions rapides\, puis deux problemes : le 
- premier verifie le niveau minimal\, le second est nouveau. Aucun langage
-  impose : decris l'algorithme en francais\, puis en pseudo-code \; du co
- de seulement si l'enonce le demande. Ce qui est note : le raisonnement p
- lus que le resultat\, des preuves rigoureuses (recurrence\, absurde\, in
- variant)\, des maths discretes.\nREGLES : debout\, a voix haute\, chrono
- metre. Lis tout l'enonce avant d'ecrire. Pour chaque algorithme : l'idee
-  en une phrase\, le pseudo-code\, la preuve (variant\, invariant)\, la c
- omplexite. Utilise tout le tableau ou une grande feuille\, n'efface rien
-  d'utile. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1
- -L2 ou le socle commun d'informatique MP PC PT PSI.
+SEQUENCE:25
+DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
+ 11 au 06/12.\n\nPLUS COURTS CHEMINS : DIJKSTRA - cours puis oral au form
+ at du jury.\n\n15h10-15h30 COURS. Beury ch. 12 : 8 min de lecture\, puis
+  livre ferme.\n  Ecris de memoire : l'algorithme de Dijkstra\, son invar
+ iant\, pourquoi les poids doivent etre positifs\, sa complexite avec un 
+ tableau et avec une file de priorite\, la reconstruction d'un chemin par
+  les predecesseurs.\n\n15h30-15h35 QUESTIONS RAPIDES.\n  1. Quand tous l
+ es arcs ont le meme poids\, quel algorithme plus simple suffit ?\n  2. U
+ n sous-chemin d'un plus court chemin est-il un plus court chemin ? Pourq
+ uoi ?\n  3. Un contre-exemple a trois sommets ou Dijkstra se trompe avec
+  un poids negatif.\n\n15h35-15h50 PROBLEME 1 (15 min). Graphe oriente su
+ r a\, b\, c\, d\, e : a->b (4)\, a->c (1)\, c->b (2)\, b->d (1)\, c->d (
+ 5)\, d->e (3).\n  1. Deroule Dijkstra depuis a : ordre de traitement des
+  sommets et distances finales.\n  2. Enonce l'invariant et prouve-le au 
+ moment ou un sommet est traite.\n\n15h50-16h10 PROBLEME 2 (20 min). Le c
+ hemin le plus large.\n  Chaque arc a une capacite c > 0. La capacite d'u
+ n chemin est le minimum des capacites de ses arcs. On cherche\, depuis s
+ \, la capacite maximale d'un chemin vers chaque sommet.\n  1. Adapte Dij
+ kstra a ce probleme : que deviennent la somme et le choix du minimum ?\n
+   2. Enonce et prouve l'invariant adapte.\n  Relance : chaque arc foncti
+ onne maintenant avec une probabilite p dans ]0\, 1]\, et un chemin fonct
+ ionne avec le produit des probabilites de ses arcs. Comment trouver le c
+ hemin le plus fiable avec Dijkstra tel quel ?\n\n16h10-16h15 CLOTURE\, u
+ ne seule tentative : debout\, 5 min\, l'invariant de Dijkstra et sa preu
+ ve.\n\n16h15-16h20 CARNET : au plus deux lignes aujourd'hui\, et seuleme
+ nt une definition ou un theoreme du cours.\n\nFORMAT DU JURY (rapport 20
+ 25\, mineure informatique) : 50 min sans preparation\, au tableau. Quelq
+ ues questions rapides\, puis deux problemes : le premier verifie le nive
+ au minimal\, le second est nouveau. Aucun langage impose : decris l'algo
+ rithme en francais\, puis en pseudo-code \; du code seulement si l'enonc
+ e le demande. Ce qui est note : le raisonnement plus que le resultat\, d
+ es preuves rigoureuses (recurrence\, absurde\, invariant)\, des maths di
+ scretes.\nREGLES : debout\, a voix haute\, chronometre. Lis tout l'enonc
+ e avant d'ecrire. Pour chaque algorithme : l'idee en une phrase\, le pse
+ udo-code\, la preuve (variant\, invariant)\, la complexite. Utilise tout
+  le tableau ou une grande feuille\, n'efface rien d'utile. Bloque au bou
+ t du temps : passe a la suite.\nProgramme : ta L1-L2 ou le socle commun 
+ d'informatique MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Travail L3
@@ -5543,45 +5543,46 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Info mineure - Plus courts chemins (oral\, format du jury)
-DTSTART;TZID=Europe/Paris:20261125T105000
-DTEND;TZID=Europe/Paris:20261125T115000
-DTSTAMP:20260809T120000Z
+DTSTART;TZID=Europe/Paris:20261223T140000
+DTEND;TZID=Europe/Paris:20261223T150000
+DTSTAMP:20261130T105625Z
 UID:5a95a8cb076844460bef890d52a23e92@fuf-romain
-SEQUENCE:24
-DESCRIPTION:PLUS COURTS CHEMINS - exercices au format du jury.\n\n10h50-1
- 0h55 QUESTIONS RAPIDES.\n  1. Complexite de Dijkstra avec un simple tabl
- eau\, puis avec une file de priorite.\n  2. Si l'on arrete Dijkstra des 
- que la cible est traitee\, la distance obtenue est-elle juste ?\n  3. Co
- mment retrouver le chemin lui-meme\, et pas seulement sa longueur ?\n\n1
- 0h55-11h10 PROBLEME 1 (15 min). Labyrinthe.\n  Une grille n x n de cases
-  libres ou murees. On passe d'une case libre a une case libre voisine (h
- aut\, bas\, gauche\, droite) en une etape.\n  1. Modelise par un graphe 
- : combien de sommets\, combien d'aretes au plus ?\n  2. Quel algorithme 
- donne le plus petit nombre d'etapes entre deux cases ? Complexite en fon
- ction de n.\n  Relance : traverser certaines cases coute 2 etapes au lie
- u d'une. Que changes-tu ?\n\n11h10-11h35 PROBLEME 2 (25 min). Compter le
- s plus courts chemins.\n  Graphe non oriente\, toutes les aretes de long
- ueur 1\, sommet de depart s. On note d(v) la distance de s a v et N(v) l
- e nombre de plus courts chemins de s a v.\n  1. Montre que N(v) est la s
- omme des N(u) sur les voisins u de v tels que d(u) = d(v) - 1.\n  2. Ada
- pte le parcours en largeur pour calculer tous les N(v) en O(n + m). Prou
- ve-le par recurrence sur la distance.\n  Relance : dans une grille sans 
- murs de a lignes et b colonnes\, combien de plus courts chemins relient 
- deux coins opposes ?\n\n11h35-11h40 CLOTURE\, une seule tentative : debo
- ut\, 5 min\, la question 1 du probleme 2.\n\n11h40-11h50 CARNET : au plu
- s deux lignes aujourd'hui\, et seulement une definition ou un theoreme d
- u cours.\n\nFORMAT DU JURY (rapport 2025\, mineure informatique) : 50 mi
- n sans preparation\, au tableau. Quelques questions rapides\, puis deux 
- problemes : le premier verifie le niveau minimal\, le second est nouveau
- . Aucun langage impose : decris l'algorithme en francais\, puis en pseud
- o-code \; du code seulement si l'enonce le demande. Ce qui est note : le
-  raisonnement plus que le resultat\, des preuves rigoureuses (recurrence
- \, absurde\, invariant)\, des maths discretes.\nREGLES : debout\, a voix
-  haute\, chronometre. Lis tout l'enonce avant d'ecrire. Pour chaque algo
- rithme : l'idee en une phrase\, le pseudo-code\, la preuve (variant\, in
- variant)\, la complexite. Utilise tout le tableau ou une grande feuille\
- , n'efface rien d'utile. Bloque au bout du temps : passe a la suite.\nPr
- ogramme : ta L1-L2 ou le socle commun d'informatique MP PC PT PSI.
+SEQUENCE:25
+DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
+ 11 au 06/12.\n\nPLUS COURTS CHEMINS - exercices au format du jury.\n\n14
+ h00-14h05 QUESTIONS RAPIDES.\n  1. Complexite de Dijkstra avec un simple
+  tableau\, puis avec une file de priorite.\n  2. Si l'on arrete Dijkstra
+  des que la cible est traitee\, la distance obtenue est-elle juste ?\n  
+ 3. Comment retrouver le chemin lui-meme\, et pas seulement sa longueur ?
+ \n\n14h05-14h20 PROBLEME 1 (15 min). Labyrinthe.\n  Une grille n x n de 
+ cases libres ou murees. On passe d'une case libre a une case libre voisi
+ ne (haut\, bas\, gauche\, droite) en une etape.\n  1. Modelise par un gr
+ aphe : combien de sommets\, combien d'aretes au plus ?\n  2. Quel algori
+ thme donne le plus petit nombre d'etapes entre deux cases ? Complexite e
+ n fonction de n.\n  Relance : traverser certaines cases coute 2 etapes a
+ u lieu d'une. Que changes-tu ?\n\n14h20-14h45 PROBLEME 2 (25 min). Compt
+ er les plus courts chemins.\n  Graphe non oriente\, toutes les aretes de
+  longueur 1\, sommet de depart s. On note d(v) la distance de s a v et N
+ (v) le nombre de plus courts chemins de s a v.\n  1. Montre que N(v) est
+  la somme des N(u) sur les voisins u de v tels que d(u) = d(v) - 1.\n  2
+ . Adapte le parcours en largeur pour calculer tous les N(v) en O(n + m).
+  Prouve-le par recurrence sur la distance.\n  Relance : dans une grille 
+ sans murs de a lignes et b colonnes\, combien de plus courts chemins rel
+ ient deux coins opposes ?\n\n14h45-14h50 CLOTURE\, une seule tentative :
+  debout\, 5 min\, la question 1 du probleme 2.\n\n14h50-15h00 CARNET : a
+ u plus deux lignes aujourd'hui\, et seulement une definition ou un theor
+ eme du cours.\n\nFORMAT DU JURY (rapport 2025\, mineure informatique) : 
+ 50 min sans preparation\, au tableau. Quelques questions rapides\, puis 
+ deux problemes : le premier verifie le niveau minimal\, le second est no
+ uveau. Aucun langage impose : decris l'algorithme en francais\, puis en 
+ pseudo-code \; du code seulement si l'enonce le demande. Ce qui est note
+  : le raisonnement plus que le resultat\, des preuves rigoureuses (recur
+ rence\, absurde\, invariant)\, des maths discretes.\nREGLES : debout\, a
+  voix haute\, chronometre. Lis tout l'enonce avant d'ecrire. Pour chaque
+  algorithme : l'idee en une phrase\, le pseudo-code\, la preuve (variant
+ \, invariant)\, la complexite. Utilise tout le tableau ou une grande feu
+ ille\, n'efface rien d'utile. Bloque au bout du temps : passe a la suite
+ .\nProgramme : ta L1-L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
@@ -5721,84 +5722,79 @@ DESCRIPTION:Trois questions : oral quotidien fait 5 fois ? chapitre-cible
  port).
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
- itives et integrales + ch. 14 Relations de comparaison
+SUMMARY:PAUSE FUF - rendus de fin de semestre
 DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20260809T120000Z
+DTEND;VALUE=DATE:20261207
+DTSTAMP:20261130T105625Z
 UID:403c5bd3f92064ed2150fd9fefebd144@fuf-romain
-SEQUENCE:16
-DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
- itives et integrales + ch. 14 Relations de comparaison\n\nPLAN A 10 H PA
- R SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord.\n- De
- schamps : les chapitres du socle en version allegee (les theoremes centr
- aux et un exercice par section)\, l'algebre lineaire (ch. 22-24) en outi
- l.\n- Gozard : l'annexe de la notice et les faiblesses nommees par le ju
- ry (reduction\, euclidien\, series entieres\, integrales\, Fourier\, Cau
- chy-Lipschitz\, extremums\, integrales multiples\, probabilites\, groupe
- s en dernier).\n- Un oral blanc de maths par semaine\, au format du jury
- .\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C'est ce
-  qui compte pour tes jours d'affilee.
+SEQUENCE:17
+DESCRIPTION:Decision du 30/11 : pas de revision FUF cette semaine\, les r
+ endus de fin de semestre passent d'abord. Le sport est maintenu.\n\nCe q
+ ui saute est replace :\n- info (Dijkstra\, programmation dynamique) et f
+ rancais (l'expose 1) : aux vacances de Noel\, l'apres-midi \;\n- maths :
+  le plan glisse de deux semaines\, Noel commence par les chapitres saute
+ s (voir VACANCES DE NOEL).\n\nSi tu peux\, garde seulement l'oral du jou
+ r du matin (5 min\, debout) : c'est l'habitude centrale\, et elle ne pre
+ nd rien aux rendus.\n\nReprise : 30 min de maintien par jour pendant les
+  partiels des le 07/12\, puis le plan normal le 21/12.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maths - sections de la semaine\, version socle
+SUMMARY:Travail L3 - rendus de fin de semestre
 DTSTART;TZID=Europe/Paris:20261130T080000
 DTEND;TZID=Europe/Paris:20261130T085000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:758b3a3049c7d16728d0e01ebfee9e42@fuf-romain
-SEQUENCE:23
-DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
- itives et integrales + ch. 14 Relations de comparaison\n\nSECTIONS DE LA
-  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
- theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
- e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
- ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
- utiliser.
+SEQUENCE:24
+DESCRIPTION:Semaine sans revision FUF (decision du 30/11) : ce creneau va
+  a tes rendus de fin de semestre.\n\nRappel de priorite : tes notes du S
+ 1 sont les DERNIERES notes francaises que le jury verra sur ton dossier\
+ , puisque ton S2 sera a Bristol.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Info mineure - Programmation dynamique (cours + oral)
-DTSTART;TZID=Europe/Paris:20261130T171000
-DTEND;TZID=Europe/Paris:20261130T184000
-DTSTAMP:20260809T120000Z
+DTSTART;TZID=Europe/Paris:20261228T171000
+DTEND;TZID=Europe/Paris:20261228T184000
+DTSTAMP:20261130T105625Z
 UID:37d983d51b28075785da9a5cfa98d602@fuf-romain
-SEQUENCE:24
-DESCRIPTION:PROGRAMMATION DYNAMIQUE - cours puis oral au format du jury.\
- n\n17h10-17h35 COURS. Beury ch. 13 : 10 min de lecture\, puis livre ferm
- e.\n  Ecris de memoire : sous-problemes et recurrence\, memoisation cont
- re calcul ascendant\, comparaison avec un algorithme glouton\, un exempl
- e traite en entier.\n\n17h35-17h40 QUESTIONS RAPIDES.\n  1. Quelle diffe
- rence entre diviser pour regner et programmation dynamique ?\n  2. Pourq
- uoi le calcul recursif naif de Fibonacci fait-il un nombre exponentiel d
- 'appels ? Et avec memoisation ?\n  3. Pieces de 1\, 3 et 4\, somme 6 : q
- ue donne l'algorithme glouton ? Est-ce optimal ?\n\n17h40-17h55 PROBLEME
-  1 (15 min). Rendu de monnaie.\n  Pieces de valeurs 1 = v1 < v2 < ... < 
- vk\, somme S. On note m(s) le nombre minimal de pieces pour faire s.\n  
- 1. Ecris la recurrence sur m(s) et prouve-la.\n  2. Decris le calcul asc
- endant et donne sa complexite en temps et en espace.\n  Relance : commen
- t retrouver les pieces utilisees ?\n\n17h55-18h20 PROBLEME 2 (25 min). P
- lus longue sous-suite croissante.\n  T est un tableau de n entiers. L(i)
-  est la longueur de la plus longue sous-suite strictement croissante de 
- T qui se termine en i.\n  1. Etablis une recurrence sur L(i) et prouve-l
- a.\n  2. Deduis-en un algorithme en O(n^2) pour la longueur maximale\, p
- uis la reconstruction d'une telle sous-suite.\n  Relance : montre que to
- ute suite de n^2 + 1 reels distincts contient une sous-suite strictement
-  croissante ou strictement decroissante de longueur n + 1.\n\n18h20-18h2
- 5 CLOTURE\, une seule tentative : debout\, 5 min\, la recurrence du prob
- leme 1 et sa preuve.\n\n18h25-18h40 CARNET (au plus deux lignes\, et seu
- lement une definition ou un theoreme du cours) + PDF.\n\nFORMAT DU JURY 
- (rapport 2025\, mineure informatique) : 50 min sans preparation\, au tab
- leau. Quelques questions rapides\, puis deux problemes : le premier veri
- fie le niveau minimal\, le second est nouveau. Aucun langage impose : de
- cris l'algorithme en francais\, puis en pseudo-code \; du code seulement
-  si l'enonce le demande. Ce qui est note : le raisonnement plus que le r
- esultat\, des preuves rigoureuses (recurrence\, absurde\, invariant)\, d
- es maths discretes.\nREGLES : debout\, a voix haute\, chronometre. Lis t
- out l'enonce avant d'ecrire. Pour chaque algorithme : l'idee en une phra
- se\, le pseudo-code\, la preuve (variant\, invariant)\, la complexite. U
- tilise tout le tableau ou une grande feuille\, n'efface rien d'utile. Bl
- oque au bout du temps : passe a la suite.\nProgramme : ta L1-L2 ou le so
- cle commun d'informatique MP PC PT PSI.
+SEQUENCE:25
+DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
+ 11 au 06/12.\n\nPROGRAMMATION DYNAMIQUE - cours puis oral au format du j
+ ury.\n\n17h10-17h35 COURS. Beury ch. 13 : 10 min de lecture\, puis livre
+  ferme.\n  Ecris de memoire : sous-problemes et recurrence\, memoisation
+  contre calcul ascendant\, comparaison avec un algorithme glouton\, un e
+ xemple traite en entier.\n\n17h35-17h40 QUESTIONS RAPIDES.\n  1. Quelle 
+ difference entre diviser pour regner et programmation dynamique ?\n  2. 
+ Pourquoi le calcul recursif naif de Fibonacci fait-il un nombre exponent
+ iel d'appels ? Et avec memoisation ?\n  3. Pieces de 1\, 3 et 4\, somme 
+ 6 : que donne l'algorithme glouton ? Est-ce optimal ?\n\n17h40-17h55 PRO
+ BLEME 1 (15 min). Rendu de monnaie.\n  Pieces de valeurs 1 = v1 < v2 < .
+ .. < vk\, somme S. On note m(s) le nombre minimal de pieces pour faire s
+ .\n  1. Ecris la recurrence sur m(s) et prouve-la.\n  2. Decris le calcu
+ l ascendant et donne sa complexite en temps et en espace.\n  Relance : c
+ omment retrouver les pieces utilisees ?\n\n17h55-18h20 PROBLEME 2 (25 mi
+ n). Plus longue sous-suite croissante.\n  T est un tableau de n entiers.
+  L(i) est la longueur de la plus longue sous-suite strictement croissant
+ e de T qui se termine en i.\n  1. Etablis une recurrence sur L(i) et pro
+ uve-la.\n  2. Deduis-en un algorithme en O(n^2) pour la longueur maximal
+ e\, puis la reconstruction d'une telle sous-suite.\n  Relance : montre q
+ ue toute suite de n^2 + 1 reels distincts contient une sous-suite strict
+ ement croissante ou strictement decroissante de longueur n + 1.\n\n18h20
+ -18h25 CLOTURE\, une seule tentative : debout\, 5 min\, la recurrence du
+  probleme 1 et sa preuve.\n\n18h25-18h40 CARNET (au plus deux lignes\, e
+ t seulement une definition ou un theoreme du cours) + PDF.\n\nFORMAT DU 
+ JURY (rapport 2025\, mineure informatique) : 50 min sans preparation\, a
+ u tableau. Quelques questions rapides\, puis deux problemes : le premier
+  verifie le niveau minimal\, le second est nouveau. Aucun langage impose
+  : decris l'algorithme en francais\, puis en pseudo-code \; du code seul
+ ement si l'enonce le demande. Ce qui est note : le raisonnement plus que
+  le resultat\, des preuves rigoureuses (recurrence\, absurde\, invariant
+ )\, des maths discretes.\nREGLES : debout\, a voix haute\, chronometre. 
+ Lis tout l'enonce avant d'ecrire. Pour chaque algorithme : l'idee en une
+  phrase\, le pseudo-code\, la preuve (variant\, invariant)\, la complexi
+ te. Utilise tout le tableau ou une grande feuille\, n'efface rien d'util
+ e. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1-L2 ou 
+ le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Travail L3
@@ -5834,19 +5830,16 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  dre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maths - sections de la semaine\, version socle
+SUMMARY:Travail L3 - rendus de fin de semestre
 DTSTART;TZID=Europe/Paris:20261201T094000
 DTEND;TZID=Europe/Paris:20261201T122000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:72fbbb79d94eebefb7560e0370273e35@fuf-romain
-SEQUENCE:23
-DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
- itives et integrales + ch. 14 Relations de comparaison\n\nSECTIONS DE LA
-  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
- theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
- e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
- ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
- utiliser.
+SEQUENCE:24
+DESCRIPTION:Semaine sans revision FUF (decision du 30/11) : ce creneau va
+  a tes rendus de fin de semestre.\n\nRappel de priorite : tes notes du S
+ 1 sont les DERNIERES notes francaises que le jury verra sur ton dossier\
+ , puisque ton S2 sera a Bristol.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Travail L3
@@ -5883,19 +5876,16 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  a seance au moindre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Maths - sections de la semaine\, version socle
+SUMMARY:Travail L3 - rendus de fin de semestre
 DTSTART;TZID=Europe/Paris:20261202T080000
 DTEND;TZID=Europe/Paris:20261202T085000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:e8d003ef4e2038b08bfb0d217b04fa7d@fuf-romain
-SEQUENCE:23
-DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
- itives et integrales + ch. 14 Relations de comparaison\n\nSECTIONS DE LA
-  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
- theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
- e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
- ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
- utiliser.
+SEQUENCE:24
+DESCRIPTION:Semaine sans revision FUF (decision du 30/11) : ce creneau va
+  a tes rendus de fin de semestre.\n\nRappel de priorite : tes notes du S
+ 1 sont les DERNIERES notes francaises que le jury verra sur ton dossier\
+ , puisque ton S2 sera a Bristol.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Travail L3
@@ -5912,45 +5902,46 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Info mineure - Programmation dynamique (oral\, format du jury)
-DTSTART;TZID=Europe/Paris:20261202T143000
-DTEND;TZID=Europe/Paris:20261202T153000
-DTSTAMP:20260809T120000Z
+DTSTART;TZID=Europe/Paris:20261230T143000
+DTEND;TZID=Europe/Paris:20261230T153000
+DTSTAMP:20261130T105625Z
 UID:24e9ad5eec1b555c04fe33742be93a6f@fuf-romain
-SEQUENCE:25
-DESCRIPTION:PROGRAMMATION DYNAMIQUE - exercices au format du jury.\n\n14h
- 30-14h35 QUESTIONS RAPIDES.\n  1. Qu'est-ce que la propriete de sous-str
- ucture optimale ?\n  2. Le rendu de monnaie ascendant utilise un tableau
-  de taille S + 1. Pourrait-on se contenter de moins ?\n  3. Memoisation 
- : ou ranger les resultats deja calcules\, et a quel cout ?\n\n14h35-14h5
- 0 PROBLEME 1 (15 min). Chemins dans une grille.\n  Grille de n lignes et
-  p colonnes\, certaines cases interdites. On va du coin haut gauche au c
- oin bas droit en ne se deplacant que vers la droite ou vers le bas.\n  1
- . Recurrence sur le nombre de chemins qui arrivent en (i\, j)\, algorith
- me en O(np)\, preuve.\n  Relance : sans case interdite\, quelle formule 
- close ? Prouve-la.\n\n14h50-15h15 PROBLEME 2 (25 min). Distance d'editio
- n.\n  La distance d'edition entre deux mots u et v est le nombre minimal
-  d'insertions\, suppressions et substitutions d'une lettre pour passer d
- e u a v. On note D(i\, j) la distance entre les i premieres lettres de u
-  et les j premieres lettres de v.\n  1. Que valent D(i\, 0) et D(0\, j) 
- ? Etablis une recurrence sur D(i\, j) en raisonnant sur la derniere oper
- ation.\n  2. Algorithme en O(np) pour des mots de longueurs n et p. En e
- space\, peut-on descendre a O(p) ?\n  Relance : la distance d'edition ve
- rifie-t-elle l'inegalite triangulaire ?\n\n15h15-15h20 CLOTURE\, une seu
- le tentative : debout\, 5 min\, la recurrence du probleme 2.\n\n15h20-15
- h30 CARNET : au plus deux lignes aujourd'hui\, et seulement une definiti
- on ou un theoreme du cours.\n\nFORMAT DU JURY (rapport 2025\, mineure in
- formatique) : 50 min sans preparation\, au tableau. Quelques questions r
- apides\, puis deux problemes : le premier verifie le niveau minimal\, le
-  second est nouveau. Aucun langage impose : decris l'algorithme en franc
- ais\, puis en pseudo-code \; du code seulement si l'enonce le demande. C
- e qui est note : le raisonnement plus que le resultat\, des preuves rigo
- ureuses (recurrence\, absurde\, invariant)\, des maths discretes.\nREGLE
- S : debout\, a voix haute\, chronometre. Lis tout l'enonce avant d'ecrir
- e. Pour chaque algorithme : l'idee en une phrase\, le pseudo-code\, la p
- reuve (variant\, invariant)\, la complexite. Utilise tout le tableau ou 
- une grande feuille\, n'efface rien d'utile. Bloque au bout du temps : pa
- sse a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique 
- MP PC PT PSI.
+SEQUENCE:26
+DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
+ 11 au 06/12.\n\nPROGRAMMATION DYNAMIQUE - exercices au format du jury.\n
+ \n14h30-14h35 QUESTIONS RAPIDES.\n  1. Qu'est-ce que la propriete de sou
+ s-structure optimale ?\n  2. Le rendu de monnaie ascendant utilise un ta
+ bleau de taille S + 1. Pourrait-on se contenter de moins ?\n  3. Memoisa
+ tion : ou ranger les resultats deja calcules\, et a quel cout ?\n\n14h35
+ -14h50 PROBLEME 1 (15 min). Chemins dans une grille.\n  Grille de n lign
+ es et p colonnes\, certaines cases interdites. On va du coin haut gauche
+  au coin bas droit en ne se deplacant que vers la droite ou vers le bas.
+ \n  1. Recurrence sur le nombre de chemins qui arrivent en (i\, j)\, alg
+ orithme en O(np)\, preuve.\n  Relance : sans case interdite\, quelle for
+ mule close ? Prouve-la.\n\n14h50-15h15 PROBLEME 2 (25 min). Distance d'e
+ dition.\n  La distance d'edition entre deux mots u et v est le nombre mi
+ nimal d'insertions\, suppressions et substitutions d'une lettre pour pas
+ ser de u a v. On note D(i\, j) la distance entre les i premieres lettres
+  de u et les j premieres lettres de v.\n  1. Que valent D(i\, 0) et D(0\
+ , j) ? Etablis une recurrence sur D(i\, j) en raisonnant sur la derniere
+  operation.\n  2. Algorithme en O(np) pour des mots de longueurs n et p.
+  En espace\, peut-on descendre a O(p) ?\n  Relance : la distance d'editi
+ on verifie-t-elle l'inegalite triangulaire ?\n\n15h15-15h20 CLOTURE\, un
+ e seule tentative : debout\, 5 min\, la recurrence du probleme 2.\n\n15h
+ 20-15h30 CARNET : au plus deux lignes aujourd'hui\, et seulement une def
+ inition ou un theoreme du cours.\n\nFORMAT DU JURY (rapport 2025\, mineu
+ re informatique) : 50 min sans preparation\, au tableau. Quelques questi
+ ons rapides\, puis deux problemes : le premier verifie le niveau minimal
+ \, le second est nouveau. Aucun langage impose : decris l'algorithme en 
+ francais\, puis en pseudo-code \; du code seulement si l'enonce le deman
+ de. Ce qui est note : le raisonnement plus que le resultat\, des preuves
+  rigoureuses (recurrence\, absurde\, invariant)\, des maths discretes.\n
+ REGLES : debout\, a voix haute\, chronometre. Lis tout l'enonce avant d'
+ ecrire. Pour chaque algorithme : l'idee en une phrase\, le pseudo-code\,
+  la preuve (variant\, invariant)\, la complexite. Utilise tout le tablea
+ u ou une grande feuille\, n'efface rien d'utile. Bloque au bout du temps
+  : passe a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informat
+ ique MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
@@ -5984,69 +5975,56 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  aillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:CHECKPOINT 3
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20260809T120000Z
+SUMMARY:CHECKPOINT 3 - fin du rattrapage de Noel
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261130T105625Z
 UID:52a3b23d4fecee3c56328d23c5461197@fuf-romain
-SEQUENCE:6
-DESCRIPTION:Plan a 10 h : ch. 10 et 11 clos \; en outil\, ch. 4 a 6 faits
- . Quatre oraux blancs de maths faits. Info : representation des nombres\
- , piles et files\, graphes\, Dijkstra\, programmation dynamique vus. Fra
- ncais : le premier resume et le premier expose faits. Programme detaille
-  redige. Certification anglais passee. 50 m nage sans pause.
+SEQUENCE:7
+DESCRIPTION:Reporte du 04/12 : les semaines du 23/11 au 06/12 se sont pas
+ sees sans revision.\nPlan a 10 h : ch. 10 et 11 clos \; en outil\, ch. 4
+  a 7 et 14 faits. Info : representation des nombres\, piles et files\, g
+ raphes\, Dijkstra\, programmation dynamique vus. Francais : le premier r
+ esume et le premier expose faits. Programme detaille redige. Certificati
+ on anglais passee. 50 m nage sans pause.
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
-DTSTART;TZID=Europe/Paris:20261204T140000
-DTEND;TZID=Europe/Paris:20261204T155000
-DTSTAMP:20260809T120000Z
-UID:dea040623e529faa543dfbb749e0c7c3@fuf-romain
-SEQUENCE:23
-DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
- itives et integrales + ch. 14 Relations de comparaison\n\nORAL BLANC\, f
- ormat du jury FUF : deux exercices de deux parties distinctes du program
- me\, environ 25 min chacun\, debout\, a voix haute\, sans preparation. L
- es enonces sont dans le contrat de la semaine : ne les lis qu'au top du 
- chrono.\nApres : trois observations par exercice\, et ton temps reel. L'
- ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Francais - L'expose (1) : de la phrase du texte a la problematiqu
  e et au plan
-DTSTART;TZID=Europe/Paris:20261204T160000
-DTEND;TZID=Europe/Paris:20261204T171000
-DTSTAMP:20260809T120000Z
+DTSTART;TZID=Europe/Paris:20261222T151000
+DTEND;TZID=Europe/Paris:20261222T162000
+DTSTAMP:20261130T105625Z
 UID:c8b55f2074b1a053508775096dcab1e8@fuf-romain
-SEQUENCE:25
-DESCRIPTION:L'expose (1) : de la phrase du texte a la problematique et au
-  plan. Deux textes courts\, la meme demarche.\nFin de seance = deux intr
- oductions redigees\, deux plans detailles\, une introduction dite debout
-  en 2 min\, enregistree.\n\n5 min - LA DEMARCHE : un aspect MAJEUR du te
- xte\, choisi a partir d'une de ses phrases \; une problematique en une q
- uestion \; trois parties qui PROGRESSENT \; un exemple de ton corpus par
-  partie. 'Le texte n'est pas un pretexte.'\n\n35 min - TEXTE A. Pascal\,
-  Pensees\, le fragment du 'roseau pensant' (Lafuma 200\, Brunschvicg 347
- )\, sur Wikisource.\n  1. Lis-le deux fois. Choisis LA phrase dont part 
- ton expose.\n  2. Ecris l'introduction en entier : amorce\, phrase citee
- \, problematique\, annonce du plan.\n  3. Plan detaille en trois parties
- \, deux sous-parties chacune.\n  4. Un exemple de ton corpus par partie\
- , uniquement des oeuvres lues ou vues. Une case vide est un chantier de 
- corpus\, pas un echec.\n\n35 min - TEXTE B. Montaigne\, Essais\, livre I
- \, chapitre 26 'De l'institution des enfants'\, le passage sur la tete '
- bien faite' plutot que 'bien pleine'. Meme demarche.\n\n10 min - DEBOUT 
- : l'introduction du texte A en 2 min\, enregistree. A la reecoute\, chaq
- ue mot familier se corrige sur ta fiche.\n\n5 min - FICHE : les cases vi
- des du corpus\, et les mots familiers.\n\nFORMAT DE L'EPREUVE (rapports 
- du jury FUF 2020-2025) : 45 min de preparation sur un texte d'une bonne 
- page (litterature\, philosophie\, esthetique\, sciences humaines\, de l'
- Antiquite a aujourd'hui). Puis 30 min : resume en 2-3 min \; expose d'un
- e douzaine de minutes (introduction avec problematique et plan\, trois p
- arties qui progressent\, breve conclusion\, un exemple culturel precis e
- t maitrise par partie) \; entretien d'une quinzaine de minutes.\nREGLE D
- U CORPUS : aucune oeuvre citee sans l'avoir lue ou vue. Le jury l'ecrit\
- , et l'entretien le verifie.
+SEQUENCE:26
+DESCRIPTION:REPORTE du vendredi 04/12 : semaine sans revision (rendus de 
+ fin de semestre).\n\nL'expose (1) : de la phrase du texte a la problemat
+ ique et au plan. Deux textes courts\, la meme demarche.\nFin de seance =
+  deux introductions redigees\, deux plans detailles\, une introduction d
+ ite debout en 2 min\, enregistree.\n\n5 min - LA DEMARCHE : un aspect MA
+ JEUR du texte\, choisi a partir d'une de ses phrases \; une problematiqu
+ e en une question \; trois parties qui PROGRESSENT \; un exemple de ton 
+ corpus par partie. 'Le texte n'est pas un pretexte.'\n\n35 min - TEXTE A
+ . Pascal\, Pensees\, le fragment du 'roseau pensant' (Lafuma 200\, Bruns
+ chvicg 347)\, sur Wikisource.\n  1. Lis-le deux fois. Choisis LA phrase 
+ dont part ton expose.\n  2. Ecris l'introduction en entier : amorce\, ph
+ rase citee\, problematique\, annonce du plan.\n  3. Plan detaille en tro
+ is parties\, deux sous-parties chacune.\n  4. Un exemple de ton corpus p
+ ar partie\, uniquement des oeuvres lues ou vues. Une case vide est un ch
+ antier de corpus\, pas un echec.\n\n35 min - TEXTE B. Montaigne\, Essais
+ \, livre I\, chapitre 26 'De l'institution des enfants'\, le passage sur
+  la tete 'bien faite' plutot que 'bien pleine'. Meme demarche.\n\n10 min
+  - DEBOUT : l'introduction du texte A en 2 min\, enregistree. A la reeco
+ ute\, chaque mot familier se corrige sur ta fiche.\n\n5 min - FICHE : le
+ s cases vides du corpus\, et les mots familiers.\n\nFORMAT DE L'EPREUVE 
+ (rapports du jury FUF 2020-2025) : 45 min de preparation sur un texte d'
+ une bonne page (litterature\, philosophie\, esthetique\, sciences humain
+ es\, de l'Antiquite a aujourd'hui). Puis 30 min : resume en 2-3 min \; e
+ xpose d'une douzaine de minutes (introduction avec problematique et plan
+ \, trois parties qui progressent\, breve conclusion\, un exemple culture
+ l precis et maitrise par partie) \; entretien d'une quinzaine de minutes
+ .\nREGLE DU CORPUS : aucune oeuvre citee sans l'avoir lue ou vue. Le jur
+ y l'ecrit\, et l'entretien le verifie.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (puissance et gainage)
@@ -6663,11 +6641,12 @@ BEGIN:VEVENT
 SUMMARY:CHECKPOINT 4 - LE PLUS IMPORTANT
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:593ae9d04cf501abf0d6d5b014179b87@fuf-romain
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Partiels S1 securises. C'est le dossier academique\, et ce so
- nt tes dernieres notes francaises.
+ nt tes dernieres notes francaises.\n\nA trancher aujourd'hui au plus tar
+ d : Noel a 10 h ou a 20 h (voir VACANCES DE NOEL).
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -6709,19 +6688,26 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
  nt la prep concours.
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:VACANCES DE NOEL - 2 h le matin\, du lundi au mercredi
+SUMMARY:VACANCES DE NOEL - maths le matin\, rattrapage l'apres-midi
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20270104
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:a6fa2c99f769dbb381f88067990c85d3@fuf-romain
-SEQUENCE:5
+SEQUENCE:6
 TRANSP:TRANSPARENT
-DESCRIPTION:Plan a 10 h : 2 h de maths le matin du lundi au mercredi\, et
-  1 h de francais\, de culture generale ou d'anglais l'apres-midi du lund
- i et du mardi. Rien les 24\, 25 et 31 decembre ni le 1er janvier.\n\nSi 
- tu choisis de passer les vacances a 20 h\, dis-le-moi avant le 20/12 : c
- 'est ce qui permettrait de couvrir les groupes et de garder de la marge 
- en avril.
+DESCRIPTION:Plan a 10 h\, avec le rattrapage des semaines sans revision (
+ 23/11-06/12).\n- Le matin\, du lundi au mercredi : 2 h de maths. Noel re
+ prend d'abord les deux semaines sautees (ch. 11 fin\, ch. 5 a 7\, ch. 14
+ )\, parce que ch. 13 et 15 s'en servent.\n- L'apres-midi : 1 h de franca
+ is\, de culture generale ou d'anglais\, plus le rattrapage d'info (Dijks
+ tra\, programmation dynamique) et de francais (l'expose 1).\nEnviron 11 
+ h 20 la premiere semaine\, 10 h 30 la seconde. Rien les 24\, 25 et 31 de
+ cembre ni le 1er janvier.\n\nCONSEQUENCE : tout le plan de maths glisse 
+ de deux semaines jusqu'a fin avril. Les deux semaines de revision genera
+ le disparaissent\, et les groupes ne seront sans doute pas finis.\nSi tu
+  passes les vacances a 20 h\, dis-le-moi avant le 20/12 : les semaines s
+ autees tiennent dans ces deux semaines\, le plan de janvier a avril repr
+ end sa place et tu retrouves les deux semaines de revision d'avril.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:TEST NATATION - 50 m avec virage (piste en pause)
@@ -6741,15 +6727,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261221T100000
 DTEND;TZID=Europe/Paris:20261221T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:7e44ed1173594f6bf2a3cfc59585c2ed@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
- pements limites (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
- la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
-  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
- t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
-  'OUTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
+ plexes (fin) + ch. 6 Fonctions usuelles (debut)\n\nSECTIONS DE LA SEMAIN
+ E\, version socle : lis la section\, reconstruis livre ferme les theorem
+ es centraux (pas tous)\, fais un exercice\, puis un oral debout de 5 min
+ . Le contrat detaille est publie dans la semaine.\nAvant la premiere lig
+ ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
+ r.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus (2) : La Boetie\, Discours de la servitude volo
@@ -6827,15 +6814,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261222T100000
 DTEND;TZID=Europe/Paris:20261222T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:e512ab6b1cd5c59f9f8ec3cbf87746ac@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
- pements limites (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
- la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
-  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
- t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
-  'OUTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
+ plexes (fin) + ch. 6 Fonctions usuelles (debut)\n\nSECTIONS DE LA SEMAIN
+ E\, version socle : lis la section\, reconstruis livre ferme les theorem
+ es centraux (pas tous)\, fais un exercice\, puis un oral debout de 5 min
+ . Le contrat detaille est publie dans la semaine.\nAvant la premiere lig
+ ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
+ r.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Climat : mecanismes\, chiffres\, 
@@ -6892,15 +6880,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261223T100000
 DTEND;TZID=Europe/Paris:20261223T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:bdfb721d109612a9d7b33e43670e32f5@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
- pements limites (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
- la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
-  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
- t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
-  'OUTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
+ plexes (fin) + ch. 6 Fonctions usuelles (debut)\n\nSECTIONS DE LA SEMAIN
+ E\, version socle : lis la section\, reconstruis livre ferme les theorem
+ es centraux (pas tous)\, fais un exercice\, puis un oral debout de 5 min
+ . Le contrat detaille est publie dans la semaine.\nAvant la premiere lig
+ ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
+ r.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (explosivite)
@@ -6970,16 +6959,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261228T100000
 DTEND;TZID=Europe/Paris:20261228T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:938432d1159a58bf6ec69d5bc911f75f@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
-  (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
- atriciel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sect
- ion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais u
- n exercice\, puis un oral debout de 5 min. Le contrat detaille est publi
- e dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL
-  :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
+ itives et integrales + ch. 14 Relations de comparaison\n\nSECTIONS DE LA
+  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
+ theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
+ e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
+ ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
+ utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus (2\, fin) : La Boetie\, 2e moitie + fiche-munit
@@ -7026,16 +7015,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261229T100000
 DTEND;TZID=Europe/Paris:20261229T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:2653c8d44f1c5e1e3e63f6750dc169fb@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
-  (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
- atriciel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sect
- ion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais u
- n exercice\, puis un oral debout de 5 min. Le contrat detaille est publi
- e dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL
-  :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
+ itives et integrales + ch. 14 Relations de comparaison\n\nSECTIONS DE LA
+  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
+ theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
+ e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
+ ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
+ utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anglais - Modaux
@@ -7096,16 +7085,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261230T100000
 DTEND;TZID=Europe/Paris:20261230T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:00500ff7e8019c0a33b2ec8a65eedd3a@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
-  (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
- atriciel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sect
- ion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais u
- n exercice\, puis un oral debout de 5 min. Le contrat detaille est publi
- e dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL
-  :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
+ itives et integrales + ch. 14 Relations de comparaison\n\nSECTIONS DE LA
+  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
+ theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
+ e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
+ ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
+ utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (explosivite)
@@ -7172,26 +7161,24 @@ DESCRIPTION:Choix majeure / mineure / ADS / langue : AUCUNE modification
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : ch. 16 Series numeriques (fin) + ch. 22-24 (en outi
- l) (debut) | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (d
- ebut)
+SUMMARY:THEME MATHS : ch. 13 Integration (debut) | outil : ch. 15 Develop
+ pements limites (debut)
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270116
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:ee49a12570acb7787c94e385bf5c9eee@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
- vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
-  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nP
- LAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d
- 'abord.\n- Deschamps : les chapitres du socle en version allegee (les th
- eoremes centraux et un exercice par section)\, l'algebre lineaire (ch. 2
- 2-24) en outil.\n- Gozard : l'annexe de la notice et les faiblesses nomm
- ees par le jury (reduction\, euclidien\, series entieres\, integrales\, 
- Fourier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabil
- ites\, groupes en dernier).\n- Un oral blanc de maths par semaine\, au f
- ormat du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans sea
- nce. C'est ce qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
+ pements limites (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, de
+ marre le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socl
+ e en version allegee (les theoremes centraux et un exercice par section)
+ \, l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la n
+ otice et les faiblesses nommees par le jury (reduction\, euclidien\, ser
+ ies entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, int
+ egrales multiples\, probabilites\, groupes en dernier).\n- Un oral blanc
+  de maths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum
+  chaque jour\, meme sans seance. C'est ce qui compte pour tes jours d'af
+ filee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7209,17 +7196,15 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270111T090000
 DTEND;TZID=Europe/Paris:20270111T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:bfcd2bc70585b849a59fcbe1d2e8ec14@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
- vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
-  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nS
- ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
- re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
- oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
- vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
- e tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
+ pements limites (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
+ la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
+  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
+ t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
+  'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -7329,17 +7314,15 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270113T090000
 DTEND;TZID=Europe/Paris:20270113T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:24decb5488af4fe7fc0a99947bb5afb9@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
- vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
-  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nS
- ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
- re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
- oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
- vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
- e tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
+ pements limites (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
+ la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
+  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
+ t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
+  'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -7370,17 +7353,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270114T190000
 DTEND;TZID=Europe/Paris:20270114T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:cc73a23fed379b8df2654c04db737d26@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
- vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
-  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nO
- RAL BLANC\, format du jury FUF : deux exercices de deux parties distinct
- es du programme\, environ 25 min chacun\, debout\, a voix haute\, sans p
- reparation. Les enonces sont dans le contrat de la semaine : ne les lis 
- qu'au top du chrono.\nApres : trois observations par exercice\, et ton t
- emps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
+ pements limites (debut)\n\nORAL BLANC\, format du jury FUF : deux exerci
+ ces de deux parties distinctes du programme\, environ 25 min chacun\, de
+ bout\, a voix haute\, sans preparation. Les enonces sont dans le contrat
+  de la semaine : ne les lis qu'au top du chrono.\nApres : trois observat
+ ions par exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il 
+ te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -7426,41 +7408,41 @@ UID:552e06da198cc12305a218d09f0c693d@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : ch. 22-24 (en outil) (suite) | outil : ch. 20 Polyn
- omes (fin) + ch. 26 Determinants (debut)
+SUMMARY:THEME MATHS : ch. 13 Integration (fin) + ch. 16 Series numeriques
+  (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
+ atriciel (debut)
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270123
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:241110c8a5ad24bd2368794bfac0663f@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (suite) | outil : ch. 20 Polynomes (fin)
-  + ch. 26 Determinants (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/
- 10\, demarre le 02/11) : le socle d'abord.\n- Deschamps : les chapitres 
- du socle en version allegee (les theoremes centraux et un exercice par s
- ection)\, l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe 
- de la notice et les faiblesses nommees par le jury (reduction\, euclidie
- n\, series entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremum
- s\, integrales multiples\, probabilites\, groupes en dernier).\n- Un ora
- l blanc de maths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min 
- minimum chaque jour\, meme sans seance. C'est ce qui compte pour tes jou
- rs d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
+  (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
+ atriciel (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre l
+ e 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socle en ve
+ rsion allegee (les theoremes centraux et un exercice par section)\, l'al
+ gebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la notice e
+ t les faiblesses nommees par le jury (reduction\, euclidien\, series ent
+ ieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integrales
+  multiples\, probabilites\, groupes en dernier).\n- Un oral blanc de mat
+ hs par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum chaque
+  jour\, meme sans seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270118T090000
 DTEND;TZID=Europe/Paris:20270118T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:f07c669b8d31027779a190fd2b4614c0@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (suite) | outil : ch. 20 Polynomes (fin)
-  + ch. 26 Determinants (debut)\n\nSECTIONS DE LA SEMAINE\, version socle
-  : lis la section\, reconstruis livre ferme les theoremes centraux (pas 
- tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat deta
- ille est publie dans la semaine.\nAvant la premiere ligne d'un exercice\
- , ecris 'OUTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
+  (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
+ atriciel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sect
+ ion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais u
+ n exercice\, puis un oral debout de 5 min. Le contrat detaille est publi
+ e dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL
+  :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -7574,16 +7556,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270120T090000
 DTEND;TZID=Europe/Paris:20270120T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:ee8443c63926e0fe9b631a473dad7973@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (suite) | outil : ch. 20 Polynomes (fin)
-  + ch. 26 Determinants (debut)\n\nSECTIONS DE LA SEMAINE\, version socle
-  : lis la section\, reconstruis livre ferme les theoremes centraux (pas 
- tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat deta
- ille est publie dans la semaine.\nAvant la premiere ligne d'un exercice\
- , ecris 'OUTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
+  (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
+ atriciel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sect
+ ion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais u
+ n exercice\, puis un oral debout de 5 min. Le contrat detaille est publi
+ e dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL
+  :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -7658,42 +7640,43 @@ UID:233ded6589d13c0eb32291c68a6bbcd6@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : ch. 22-24 (en outil) (suite) | outil : ch. 26 Deter
- minants (fin) + ch. 8 Equations differentielles lineaires (debut)
+SUMMARY:THEME MATHS : ch. 16 Series numeriques (fin) + ch. 22-24 (en outi
+ l) (debut) | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (d
+ ebut)
 DTSTART;VALUE=DATE:20270125
 DTEND;VALUE=DATE:20270130
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:9562b898eab0e1d2cad45ea255e9b3a6@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (suite) | outil : ch. 26 Determinants (f
- in) + ch. 8 Equations differentielles lineaires (debut)\n\nPLAN A 10 H P
- AR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord.\n- D
- eschamps : les chapitres du socle en version allegee (les theoremes cent
- raux et un exercice par section)\, l'algebre lineaire (ch. 22-24) en out
- il.\n- Gozard : l'annexe de la notice et les faiblesses nommees par le j
- ury (reduction\, euclidien\, series entieres\, integrales\, Fourier\, Ca
- uchy-Lipschitz\, extremums\, integrales multiples\, probabilites\, group
- es en dernier).\n- Un oral blanc de maths par semaine\, au format du jur
- y.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C'est c
- e qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
+ vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
+  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nP
+ LAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d
+ 'abord.\n- Deschamps : les chapitres du socle en version allegee (les th
+ eoremes centraux et un exercice par section)\, l'algebre lineaire (ch. 2
+ 2-24) en outil.\n- Gozard : l'annexe de la notice et les faiblesses nomm
+ ees par le jury (reduction\, euclidien\, series entieres\, integrales\, 
+ Fourier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabil
+ ites\, groupes en dernier).\n- Un oral blanc de maths par semaine\, au f
+ ormat du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans sea
+ nce. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270125T090000
 DTEND;TZID=Europe/Paris:20270125T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:b8f998a3a17ea02511ac18e609a2c2ca@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (suite) | outil : ch. 26 Determinants (f
- in) + ch. 8 Equations differentielles lineaires (debut)\n\nSECTIONS DE L
- A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
-  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
- de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
- iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
-  utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
+ vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
+  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nS
+ ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
+ re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
+ oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
+ vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
+ e tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -7805,17 +7788,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270127T090000
 DTEND;TZID=Europe/Paris:20270127T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:0ffcb97d15bf9299c3eb17cc2f5ada82@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (suite) | outil : ch. 26 Determinants (f
- in) + ch. 8 Equations differentielles lineaires (debut)\n\nSECTIONS DE L
- A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
-  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
- de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
- iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
-  utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
+ vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
+  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nS
+ ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
+ re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
+ oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
+ vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
+ e tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Rediger 'pourquoi l'X\, pourquoi 
@@ -7859,17 +7842,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270128T190000
 DTEND;TZID=Europe/Paris:20270128T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:f102476b09a489fe0459e2214e9d1e5a@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (suite) | outil : ch. 26 Determinants (f
- in) + ch. 8 Equations differentielles lineaires (debut)\n\nORAL BLANC\, 
- format du jury FUF : deux exercices de deux parties distinctes du progra
- mme\, environ 25 min chacun\, debout\, a voix haute\, sans preparation. 
- Les enonces sont dans le contrat de la semaine : ne les lis qu'au top du
-  chrono.\nApres : trois observations par exercice\, et ton temps reel. L
- 'ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces 
+ vectoriels\, applications lineaires\, dimension finie (en outil) (debut)
+  | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (debut)\n\nO
+ RAL BLANC\, format du jury FUF : deux exercices de deux parties distinct
+ es du programme\, environ 25 min chacun\, debout\, a voix haute\, sans p
+ reparation. Les enonces sont dans le contrat de la semaine : ne les lis 
+ qu'au top du chrono.\nApres : trois observations par exercice\, et ton t
+ emps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -7909,27 +7892,25 @@ UID:5cfb91d2d8d02d76aa40f8b29f4ebe6c@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : ch. 22-24 (en outil) (fin) + ch. 25 Representation 
- matricielle + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 
- 8 Equations differentielles lineaires (suite)
+SUMMARY:THEME MATHS : ch. 22-24 (en outil) (suite) | outil : ch. 20 Polyn
+ omes (fin) + ch. 26 Determinants (debut)
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270206
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:d892656216e626cdd7f431012e91b061@fuf-romain
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
- e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
- s differentielles lineaires (suite)\n\nPLAN A 10 H PAR SEMAINE (decide l
- e 25/10\, demarre le 02/11) : le socle d'abord.\n- Deschamps : les chapi
- tres du socle en version allegee (les theoremes centraux et un exercice 
- par section)\, l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'an
- nexe de la notice et les faiblesses nommees par le jury (reduction\, euc
- lidien\, series entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, ext
- remums\, integrales multiples\, probabilites\, groupes en dernier).\n- U
- n oral blanc de maths par semaine\, au format du jury.\nJAMAIS ZERO : 20
-  min minimum chaque jour\, meme sans seance. C'est ce qui compte pour te
- s jours d'affilee.
+ es\, dimension finie (en outil) (suite) | outil : ch. 20 Polynomes (fin)
+  + ch. 26 Determinants (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/
+ 10\, demarre le 02/11) : le socle d'abord.\n- Deschamps : les chapitres 
+ du socle en version allegee (les theoremes centraux et un exercice par s
+ ection)\, l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe 
+ de la notice et les faiblesses nommees par le jury (reduction\, euclidie
+ n\, series entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremum
+ s\, integrales multiples\, probabilites\, groupes en dernier).\n- Un ora
+ l blanc de maths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min 
+ minimum chaque jour\, meme sans seance. C'est ce qui compte pour tes jou
+ rs d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -7956,17 +7937,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270201T090000
 DTEND;TZID=Europe/Paris:20270201T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:61357c4789fe89d45b4745e44f79db48@fuf-romain
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
- e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
- s differentielles lineaires (suite)\n\nSECTIONS DE LA SEMAINE\, version 
- socle : lis la section\, reconstruis livre ferme les theoremes centraux 
- (pas tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat
-  detaille est publie dans la semaine.\nAvant la premiere ligne d'un exer
- cice\, ecris 'OUTIL :' et le resultat que tu comptes utiliser.
+ es\, dimension finie (en outil) (suite) | outil : ch. 20 Polynomes (fin)
+  + ch. 26 Determinants (debut)\n\nSECTIONS DE LA SEMAINE\, version socle
+  : lis la section\, reconstruis livre ferme les theoremes centraux (pas 
+ tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat deta
+ ille est publie dans la semaine.\nAvant la premiere ligne d'un exercice\
+ , ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8075,17 +8055,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270203T090000
 DTEND;TZID=Europe/Paris:20270203T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:8a3603ec685c1a6e6ad7784420dcc2b0@fuf-romain
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
- e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
- s differentielles lineaires (suite)\n\nSECTIONS DE LA SEMAINE\, version 
- socle : lis la section\, reconstruis livre ferme les theoremes centraux 
- (pas tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat
-  detaille est publie dans la semaine.\nAvant la premiere ligne d'un exer
- cice\, ecris 'OUTIL :' et le resultat que tu comptes utiliser.
+ es\, dimension finie (en outil) (suite) | outil : ch. 20 Polynomes (fin)
+  + ch. 26 Determinants (debut)\n\nSECTIONS DE LA SEMAINE\, version socle
+  : lis la section\, reconstruis livre ferme les theoremes centraux (pas 
+ tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat deta
+ ille est publie dans la semaine.\nAvant la premiere ligne d'un exercice\
+ , ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8116,18 +8095,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270204T190000
 DTEND;TZID=Europe/Paris:20270204T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:efc58ad7509bd720c38ec5bef2bd2370@fuf-romain
-SEQUENCE:11
+SEQUENCE:12
 DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
- es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
- e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
- s differentielles lineaires (suite)\n\nORAL BLANC\, format du jury FUF :
-  deux exercices de deux parties distinctes du programme\, environ 25 min
-  chacun\, debout\, a voix haute\, sans preparation. Les enonces sont dan
- s le contrat de la semaine : ne les lis qu'au top du chrono.\nApres : tr
- ois observations par exercice\, et ton temps reel. L'ecart avec 25 min e
- st ce qu'il te reste a gagner.
+ es\, dimension finie (en outil) (suite) | outil : ch. 20 Polynomes (fin)
+  + ch. 26 Determinants (debut)\n\nORAL BLANC\, format du jury FUF : deux
+  exercices de deux parties distinctes du programme\, environ 25 min chac
+ un\, debout\, a voix haute\, sans preparation. Les enonces sont dans le 
+ contrat de la semaine : ne les lis qu'au top du chrono.\nApres : trois o
+ bservations par exercice\, et ton temps reel. L'ecart avec 25 min est ce
+  qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8171,42 +8149,42 @@ UID:a3cc570e767b4dad53b98624082be10e@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : ch. 27 Espaces prehilbertiens reels (suite) | outil
-  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
-  deux variables (debut)
+SUMMARY:THEME MATHS : ch. 22-24 (en outil) (suite) | outil : ch. 26 Deter
+ minants (fin) + ch. 8 Equations differentielles lineaires (debut)
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270213
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:dca29fd26d165bdb1cf56289a9ba07b0@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
-  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
-  deux variables (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, de
- marre le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socl
- e en version allegee (les theoremes centraux et un exercice par section)
- \, l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la n
- otice et les faiblesses nommees par le jury (reduction\, euclidien\, ser
- ies entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, int
- egrales multiples\, probabilites\, groupes en dernier).\n- Un oral blanc
-  de maths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum
-  chaque jour\, meme sans seance. C'est ce qui compte pour tes jours d'af
- filee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
+ es\, dimension finie (en outil) (suite) | outil : ch. 26 Determinants (f
+ in) + ch. 8 Equations differentielles lineaires (debut)\n\nPLAN A 10 H P
+ AR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord.\n- D
+ eschamps : les chapitres du socle en version allegee (les theoremes cent
+ raux et un exercice par section)\, l'algebre lineaire (ch. 22-24) en out
+ il.\n- Gozard : l'annexe de la notice et les faiblesses nommees par le j
+ ury (reduction\, euclidien\, series entieres\, integrales\, Fourier\, Ca
+ uchy-Lipschitz\, extremums\, integrales multiples\, probabilites\, group
+ es en dernier).\n- Un oral blanc de maths par semaine\, au format du jur
+ y.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C'est c
+ e qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270208T090000
 DTEND;TZID=Europe/Paris:20270208T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:19e282a36f2c7d7578df5dfe83f00dd7@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
-  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
-  deux variables (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
- la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
-  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
- t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
-  'OUTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
+ es\, dimension finie (en outil) (suite) | outil : ch. 26 Determinants (f
+ in) + ch. 8 Equations differentielles lineaires (debut)\n\nSECTIONS DE L
+ A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
+  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
+ de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
+ iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
+  utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8313,16 +8291,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270210T090000
 DTEND;TZID=Europe/Paris:20270210T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:ac4c674e00af56b2a3a68f2fc91c698b@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
-  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
-  deux variables (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
- la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
-  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
- t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
-  'OUTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
+ es\, dimension finie (en outil) (suite) | outil : ch. 26 Determinants (f
+ in) + ch. 8 Equations differentielles lineaires (debut)\n\nSECTIONS DE L
+ A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
+  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
+ de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
+ iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
+  utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8397,43 +8376,44 @@ UID:8a3f65166fe430f1a45ed4f91ba7ae77@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
- G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
-  deux variables (fin) + ch. 21 Fractions rationnelles (debut)
+SUMMARY:THEME MATHS : ch. 22-24 (en outil) (fin) + ch. 25 Representation 
+ matricielle + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 
+ 8 Equations differentielles lineaires (suite)
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270220
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:b047fba60ac599d240d0cbffe8bff768@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
- G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
-  deux variables (fin) + ch. 21 Fractions rationnelles (debut)\n\nPLAN A 
- 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord
- .\n- Deschamps : les chapitres du socle en version allegee (les theoreme
- s centraux et un exercice par section)\, l'algebre lineaire (ch. 22-24) 
- en outil.\n- Gozard : l'annexe de la notice et les faiblesses nommees pa
- r le jury (reduction\, euclidien\, series entieres\, integrales\, Fourie
- r\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabilites\,
-  groupes en dernier).\n- Un oral blanc de maths par semaine\, au format 
- du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C
- 'est ce qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
+ es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
+ e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
+ s differentielles lineaires (suite)\n\nPLAN A 10 H PAR SEMAINE (decide l
+ e 25/10\, demarre le 02/11) : le socle d'abord.\n- Deschamps : les chapi
+ tres du socle en version allegee (les theoremes centraux et un exercice 
+ par section)\, l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'an
+ nexe de la notice et les faiblesses nommees par le jury (reduction\, euc
+ lidien\, series entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, ext
+ remums\, integrales multiples\, probabilites\, groupes en dernier).\n- U
+ n oral blanc de maths par semaine\, au format du jury.\nJAMAIS ZERO : 20
+  min minimum chaque jour\, meme sans seance. C'est ce qui compte pour te
+ s jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270215T090000
 DTEND;TZID=Europe/Paris:20270215T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:3f02bb65706a74b4abc8faf679201c6b@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
- G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
-  deux variables (fin) + ch. 21 Fractions rationnelles (debut)\n\nSECTION
- S DE LA SEMAINE\, version socle : lis la section\, reconstruis livre fer
- me les theoremes centraux (pas tous)\, fais un exercice\, puis un oral d
- ebout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant l
- a premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu c
- omptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
+ es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
+ e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
+ s differentielles lineaires (suite)\n\nSECTIONS DE LA SEMAINE\, version 
+ socle : lis la section\, reconstruis livre ferme les theoremes centraux 
+ (pas tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat
+  detaille est publie dans la semaine.\nAvant la premiere ligne d'un exer
+ cice\, ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8538,17 +8518,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270217T090000
 DTEND;TZID=Europe/Paris:20270217T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:e6c4a06ce1d3badb037aadc369580d1d@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
- G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
-  deux variables (fin) + ch. 21 Fractions rationnelles (debut)\n\nSECTION
- S DE LA SEMAINE\, version socle : lis la section\, reconstruis livre fer
- me les theoremes centraux (pas tous)\, fais un exercice\, puis un oral d
- ebout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant l
- a premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu c
- omptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
+ es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
+ e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
+ s differentielles lineaires (suite)\n\nSECTIONS DE LA SEMAINE\, version 
+ socle : lis la section\, reconstruis livre ferme les theoremes centraux 
+ (pas tous)\, fais un exercice\, puis un oral debout de 5 min. Le contrat
+  detaille est publie dans la semaine.\nAvant la premiere ligne d'un exer
+ cice\, ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anglais - Le format de l'epreuve
@@ -8595,17 +8575,18 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270218T190000
 DTEND;TZID=Europe/Paris:20270218T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:1057d1426713b78b2dc0b900751aeb40@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
- G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
-  deux variables (fin) + ch. 21 Fractions rationnelles (debut)\n\nORAL BL
- ANC\, format du jury FUF : deux exercices de deux parties distinctes du 
- programme\, environ 25 min chacun\, debout\, a voix haute\, sans prepara
- tion. Les enonces sont dans le contrat de la semaine : ne les lis qu'au 
- top du chrono.\nApres : trois observations par exercice\, et ton temps r
- eel. L'ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
+ es\, dimension finie (en outil) (fin) + ch. 25 Representation matriciell
+ e + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 8 Equation
+ s differentielles lineaires (suite)\n\nORAL BLANC\, format du jury FUF :
+  deux exercices de deux parties distinctes du programme\, environ 25 min
+  chacun\, debout\, a voix haute\, sans preparation. Les enonces sont dan
+ s le contrat de la semaine : ne les lis qu'au top du chrono.\nApres : tr
+ ois observations par exercice\, et ton temps reel. L'ecart avec 25 min e
+ st ce qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:DATE LIMITE de depot du dossier (a confirmer sur la notice 2027)
@@ -8643,43 +8624,42 @@ UID:08348aa00986d7dd16df752916e2bd8b@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Gozard G3-G4 Reduction des endomorphismes (fin) + G
- ozard G8 Endomorphismes euclidiens (debut) | outil : ch. 21 Fractions ra
- tionnelles (fin) + ch. 12 Fonctions convexes
+SUMMARY:THEME MATHS : ch. 27 Espaces prehilbertiens reels (suite) | outil
+  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
+  deux variables (debut)
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270227
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:a3a500faf855d4cec9a88a36e3fc0fff@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
- ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
- util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
- \nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socl
- e d'abord.\n- Deschamps : les chapitres du socle en version allegee (les
-  theoremes centraux et un exercice par section)\, l'algebre lineaire (ch
- . 22-24) en outil.\n- Gozard : l'annexe de la notice et les faiblesses n
- ommees par le jury (reduction\, euclidien\, series entieres\, integrales
- \, Fourier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, proba
- bilites\, groupes en dernier).\n- Un oral blanc de maths par semaine\, a
- u format du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans 
- seance. C'est ce qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
+  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
+  deux variables (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, de
+ marre le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socl
+ e en version allegee (les theoremes centraux et un exercice par section)
+ \, l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la n
+ otice et les faiblesses nommees par le jury (reduction\, euclidien\, ser
+ ies entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, int
+ egrales multiples\, probabilites\, groupes en dernier).\n- Un oral blanc
+  de maths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum
+  chaque jour\, meme sans seance. C'est ce qui compte pour tes jours d'af
+ filee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270222T090000
 DTEND;TZID=Europe/Paris:20270222T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:c18fbe3bd70d879a157104e5cfb2aec0@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
- ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
- util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
- \nSECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis 
- livre ferme les theoremes centraux (pas tous)\, fais un exercice\, puis 
- un oral debout de 5 min. Le contrat detaille est publie dans la semaine.
- \nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat
-  que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
+  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
+  deux variables (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
+ la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
+  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
+ t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
+  'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8786,17 +8766,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270224T090000
 DTEND;TZID=Europe/Paris:20270224T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:a4e6a4bd7543cf5ea1d7f5c32c9961d5@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
- ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
- util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
- \nSECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis 
- livre ferme les theoremes centraux (pas tous)\, fais un exercice\, puis 
- un oral debout de 5 min. Le contrat detaille est publie dans la semaine.
- \nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat
-  que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
+  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
+  deux variables (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis 
+ la section\, reconstruis livre ferme les theoremes centraux (pas tous)\,
+  fais un exercice\, puis un oral debout de 5 min. Le contrat detaille es
+ t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
+  'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8827,17 +8806,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270225T190000
 DTEND;TZID=Europe/Paris:20270225T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:c46bd70ace4475a638ccc923e73e1ba8@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
- ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
- util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
- \nORAL BLANC\, format du jury FUF : deux exercices de deux parties disti
- nctes du programme\, environ 25 min chacun\, debout\, a voix haute\, san
- s preparation. Les enonces sont dans le contrat de la semaine : ne les l
- is qu'au top du chrono.\nApres : trois observations par exercice\, et to
- n temps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
+  : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
+  deux variables (debut)\n\nORAL BLANC\, format du jury FUF : deux exerci
+ ces de deux parties distinctes du programme\, environ 25 min chacun\, de
+ bout\, a voix haute\, sans preparation. Les enonces sont dans le contrat
+  de la semaine : ne les lis qu'au top du chrono.\nApres : trois observat
+ ions par exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il 
+ te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -8881,40 +8860,43 @@ UID:6941e3aa67a2d84d0d05c6f37b5f6cd8@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Gozard G8 Endomorphismes euclidiens (fin) + Gozard 
- G11-G13 Suites et series de fonctions\, series entieres (debut)
+SUMMARY:THEME MATHS : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
+ G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
+  deux variables (fin) + ch. 21 Fractions rationnelles (debut)
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270306
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:35c8d1116a27562e225d32258b6490a4@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
- -adjoints) (fin) + Gozard G11-G13 Suites et series de fonctions\, series
-  entieres (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre 
- le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socle en v
- ersion allegee (les theoremes centraux et un exercice par section)\, l'a
- lgebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la notice 
- et les faiblesses nommees par le jury (reduction\, euclidien\, series en
- tieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integrale
- s multiples\, probabilites\, groupes en dernier).\n- Un oral blanc de ma
- ths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum chaqu
- e jour\, meme sans seance. C'est ce qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
+ G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
+  deux variables (fin) + ch. 21 Fractions rationnelles (debut)\n\nPLAN A 
+ 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord
+ .\n- Deschamps : les chapitres du socle en version allegee (les theoreme
+ s centraux et un exercice par section)\, l'algebre lineaire (ch. 22-24) 
+ en outil.\n- Gozard : l'annexe de la notice et les faiblesses nommees pa
+ r le jury (reduction\, euclidien\, series entieres\, integrales\, Fourie
+ r\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabilites\,
+  groupes en dernier).\n- Un oral blanc de maths par semaine\, au format 
+ du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C
+ 'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270301T090000
 DTEND;TZID=Europe/Paris:20270301T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:676abbe7b2ca7406360b8a619e820657@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
- -adjoints) (fin) + Gozard G11-G13 Suites et series de fonctions\, series
-  entieres (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sec
- tion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais 
- un exercice\, puis un oral debout de 5 min. Le contrat detaille est publ
- ie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTI
- L :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
+ G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
+  deux variables (fin) + ch. 21 Fractions rationnelles (debut)\n\nSECTION
+ S DE LA SEMAINE\, version socle : lis la section\, reconstruis livre fer
+ me les theoremes centraux (pas tous)\, fais un exercice\, puis un oral d
+ ebout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant l
+ a premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu c
+ omptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9023,16 +9005,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270303T090000
 DTEND;TZID=Europe/Paris:20270303T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:7be2d1a55479ba30094de3d66e774d37@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
- -adjoints) (fin) + Gozard G11-G13 Suites et series de fonctions\, series
-  entieres (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sec
- tion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais 
- un exercice\, puis un oral debout de 5 min. Le contrat detaille est publ
- ie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTI
- L :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
+ G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
+  deux variables (fin) + ch. 21 Fractions rationnelles (debut)\n\nSECTION
+ S DE LA SEMAINE\, version socle : lis la section\, reconstruis livre fer
+ me les theoremes centraux (pas tous)\, fais un exercice\, puis un oral d
+ ebout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant l
+ a premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu c
+ omptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9107,41 +9090,43 @@ UID:68c161484ac85036ddbcbf8e890387e9@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Gozard G11-G13 Suites et series de fonctions\, seri
- es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
- e (debut)
+SUMMARY:THEME MATHS : Gozard G3-G4 Reduction des endomorphismes (fin) + G
+ ozard G8 Endomorphismes euclidiens (debut) | outil : ch. 21 Fractions ra
+ tionnelles (fin) + ch. 12 Fonctions convexes
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270313
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:646c1eeddc4ce41c7c9a9714f0dde1ff@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
- es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
- e (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11
- ) : le socle d'abord.\n- Deschamps : les chapitres du socle en version a
- llegee (les theoremes centraux et un exercice par section)\, l'algebre l
- ineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la notice et les f
- aiblesses nommees par le jury (reduction\, euclidien\, series entieres\,
-  integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integrales multip
- les\, probabilites\, groupes en dernier).\n- Un oral blanc de maths par 
- semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\,
-  meme sans seance. C'est ce qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
+ ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
+ util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
+ \nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socl
+ e d'abord.\n- Deschamps : les chapitres du socle en version allegee (les
+  theoremes centraux et un exercice par section)\, l'algebre lineaire (ch
+ . 22-24) en outil.\n- Gozard : l'annexe de la notice et les faiblesses n
+ ommees par le jury (reduction\, euclidien\, series entieres\, integrales
+ \, Fourier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, proba
+ bilites\, groupes en dernier).\n- Un oral blanc de maths par semaine\, a
+ u format du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans 
+ seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270308T090000
 DTEND;TZID=Europe/Paris:20270308T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:bc6334ba094b6de128ca67f690060ab7@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
- es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
- e (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la section\, r
- econstruis livre ferme les theoremes centraux (pas tous)\, fais un exerc
- ice\, puis un oral debout de 5 min. Le contrat detaille est publie dans 
- la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et 
- le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
+ ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
+ util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
+ \nSECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis 
+ livre ferme les theoremes centraux (pas tous)\, fais un exercice\, puis 
+ un oral debout de 5 min. Le contrat detaille est publie dans la semaine.
+ \nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat
+  que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9247,16 +9232,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270310T090000
 DTEND;TZID=Europe/Paris:20270310T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:da60734a31ccb4a89993a5ea7bdbc922@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
- es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
- e (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la section\, r
- econstruis livre ferme les theoremes centraux (pas tous)\, fais un exerc
- ice\, puis un oral debout de 5 min. Le contrat detaille est publie dans 
- la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et 
- le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
+ ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
+ util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
+ \nSECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis 
+ livre ferme les theoremes centraux (pas tous)\, fais un exercice\, puis 
+ un oral debout de 5 min. Le contrat detaille est publie dans la semaine.
+ \nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat
+  que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Intelligence artificielle : princ
@@ -9299,17 +9285,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270311T190000
 DTEND;TZID=Europe/Paris:20270311T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:433b5699fb577555b45e654717608a48@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
- es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
- e (debut)\n\nORAL BLANC\, format du jury FUF : deux exercices de deux pa
- rties distinctes du programme\, environ 25 min chacun\, debout\, a voix 
- haute\, sans preparation. Les enonces sont dans le contrat de la semaine
-  : ne les lis qu'au top du chrono.\nApres : trois observations par exerc
- ice\, et ton temps reel. L'ecart avec 25 min est ce qu'il te reste a gag
- ner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
+ ozard G8 Endomorphismes euclidiens (adjoint\, auto-adjoints) (debut) | o
+ util : ch. 21 Fractions rationnelles (fin) + ch. 12 Fonctions convexes\n
+ \nORAL BLANC\, format du jury FUF : deux exercices de deux parties disti
+ nctes du programme\, environ 25 min chacun\, debout\, a voix haute\, san
+ s preparation. Les enonces sont dans le contrat de la semaine : ne les l
+ is qu'au top du chrono.\nApres : trois observations par exercice\, et to
+ n temps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9335,37 +9321,37 @@ UID:4667d9e3dbc8247daadb61064656acc5@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Gozard G16-G17 Integrales generalisees et a paramet
- re (fin) + Series de Fourier (debut)
+SUMMARY:THEME MATHS : Gozard G8 Endomorphismes euclidiens (fin) + Gozard 
+ G11-G13 Suites et series de fonctions\, series entieres (debut)
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270320
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:0eb4e870c21463388c3c1b85534dcc69@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
- re (fin) + Series de Fourier (troisieme source) (debut)\n\nPLAN A 10 H P
- AR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord.\n- D
- eschamps : les chapitres du socle en version allegee (les theoremes cent
- raux et un exercice par section)\, l'algebre lineaire (ch. 22-24) en out
- il.\n- Gozard : l'annexe de la notice et les faiblesses nommees par le j
- ury (reduction\, euclidien\, series entieres\, integrales\, Fourier\, Ca
- uchy-Lipschitz\, extremums\, integrales multiples\, probabilites\, group
- es en dernier).\n- Un oral blanc de maths par semaine\, au format du jur
- y.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C'est c
- e qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
+ -adjoints) (fin) + Gozard G11-G13 Suites et series de fonctions\, series
+  entieres (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre 
+ le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socle en v
+ ersion allegee (les theoremes centraux et un exercice par section)\, l'a
+ lgebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la notice 
+ et les faiblesses nommees par le jury (reduction\, euclidien\, series en
+ tieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integrale
+ s multiples\, probabilites\, groupes en dernier).\n- Un oral blanc de ma
+ ths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum chaqu
+ e jour\, meme sans seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 6
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:3f0c761ea3b31ad016edcb868d2606ee@fuf-romain
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:Plan a 10 h : l'algebre du Deschamps close (ch. 22 a 27) \; G
- ozard : reduction et endomorphismes euclidiens faits\, series de fonctio
- ns et series entieres en cours. Trois ADS faits en conditions. Sport aut
- our de 10-12 points.
+ ozard : reduction faite\, endomorphismes euclidiens en cours (le plan a 
+ glisse de deux semaines apres la pause du 23/11 au 06/12). Trois ADS fai
+ ts en conditions. Sport autour de 10-12 points.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -9384,16 +9370,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270315T090000
 DTEND;TZID=Europe/Paris:20270315T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:cc11d5785727b5f18cc021f94106ee84@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
- re (fin) + Series de Fourier (troisieme source) (debut)\n\nSECTIONS DE L
- A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
-  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
- de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
- iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
-  utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
+ -adjoints) (fin) + Gozard G11-G13 Suites et series de fonctions\, series
+  entieres (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sec
+ tion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais 
+ un exercice\, puis un oral debout de 5 min. Le contrat detaille est publ
+ ie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTI
+ L :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9501,16 +9487,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270317T090000
 DTEND;TZID=Europe/Paris:20270317T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:4ea68f7917560b19df7ddce91f991384@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
- re (fin) + Series de Fourier (troisieme source) (debut)\n\nSECTIONS DE L
- A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
-  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
- de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
- iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
-  utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
+ -adjoints) (fin) + Gozard G11-G13 Suites et series de fonctions\, series
+  entieres (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la sec
+ tion\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais 
+ un exercice\, puis un oral debout de 5 min. Le contrat detaille est publ
+ ie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTI
+ L :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9541,16 +9527,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270318T190000
 DTEND;TZID=Europe/Paris:20270318T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:3cb4ab8940227b50e14d47ed0f2314e5@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
- re (fin) + Series de Fourier (troisieme source) (debut)\n\nORAL BLANC\, 
- format du jury FUF : deux exercices de deux parties distinctes du progra
- mme\, environ 25 min chacun\, debout\, a voix haute\, sans preparation. 
- Les enonces sont dans le contrat de la semaine : ne les lis qu'au top du
-  chrono.\nApres : trois observations par exercice\, et ton temps reel. L
- 'ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
+ -adjoints) (fin) + Gozard G11-G13 Suites et series de fonctions\, series
+  entieres (debut)\n\nORAL BLANC\, format du jury FUF : deux exercices de
+  deux parties distinctes du programme\, environ 25 min chacun\, debout\,
+  a voix haute\, sans preparation. Les enonces sont dans le contrat de la
+  semaine : ne les lis qu'au top du chrono.\nApres : trois observations p
+ ar exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il te res
+ te a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9596,40 +9583,41 @@ UID:01ccf33d61118571c944448333300e49@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Series de Fourier (fin) + Gozard G20 Equations diff
- erentielles lineaires\, Cauchy-Lipschitz (debut)
+SUMMARY:THEME MATHS : Gozard G11-G13 Suites et series de fonctions\, seri
+ es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
+ e (debut)
 DTSTART;VALUE=DATE:20270322
 DTEND;VALUE=DATE:20270327
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:6c8c863f4dd4155898464ecb64018b4e@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
-  G20 Equations differentielles lineaires\, Cauchy-Lipschitz (debut)\n\nP
- LAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d
- 'abord.\n- Deschamps : les chapitres du socle en version allegee (les th
- eoremes centraux et un exercice par section)\, l'algebre lineaire (ch. 2
- 2-24) en outil.\n- Gozard : l'annexe de la notice et les faiblesses nomm
- ees par le jury (reduction\, euclidien\, series entieres\, integrales\, 
- Fourier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabil
- ites\, groupes en dernier).\n- Un oral blanc de maths par semaine\, au f
- ormat du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans sea
- nce. C'est ce qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
+ es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
+ e (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11
+ ) : le socle d'abord.\n- Deschamps : les chapitres du socle en version a
+ llegee (les theoremes centraux et un exercice par section)\, l'algebre l
+ ineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la notice et les f
+ aiblesses nommees par le jury (reduction\, euclidien\, series entieres\,
+  integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integrales multip
+ les\, probabilites\, groupes en dernier).\n- Un oral blanc de maths par 
+ semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\,
+  meme sans seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270322T090000
 DTEND;TZID=Europe/Paris:20270322T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:eb812c221f5ba9bf4b0c7ece2c3de05f@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
-  G20 Equations differentielles lineaires\, Cauchy-Lipschitz (debut)\n\nS
- ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
- re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
- oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
- vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
- e tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
+ es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
+ e (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la section\, r
+ econstruis livre ferme les theoremes centraux (pas tous)\, fais un exerc
+ ice\, puis un oral debout de 5 min. Le contrat detaille est publie dans 
+ la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et 
+ le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9736,16 +9724,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270324T090000
 DTEND;TZID=Europe/Paris:20270324T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:c2e63616b31eb7873cfd8dfbeff23e40@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
-  G20 Equations differentielles lineaires\, Cauchy-Lipschitz (debut)\n\nS
- ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
- re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
- oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
- vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
- e tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
+ es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
+ e (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la section\, r
+ econstruis livre ferme les theoremes centraux (pas tous)\, fais un exerc
+ ice\, puis un oral debout de 5 min. Le contrat detaille est publie dans 
+ la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et 
+ le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9820,42 +9808,40 @@ UID:5de6ef592ade5a89f54dc2d21604beba@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Gozard G20 Equations differentielles lineaires\, Ca
- uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
- fferentiel (debut)
+SUMMARY:THEME MATHS : Gozard G16-G17 Integrales generalisees et a paramet
+ re (fin) + Series de Fourier (debut)
 DTSTART;VALUE=DATE:20270329
 DTEND;VALUE=DATE:20270403
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:8285def2aaa4d227a1d23ae12be32a66@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
- uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
- fferentiel (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre
-  le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socle en 
- version allegee (les theoremes centraux et un exercice par section)\, l'
- algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la notice
-  et les faiblesses nommees par le jury (reduction\, euclidien\, series e
- ntieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integral
- es multiples\, probabilites\, groupes en dernier).\n- Un oral blanc de m
- aths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum chaq
- ue jour\, meme sans seance. C'est ce qui compte pour tes jours d'affilee
- .
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
+ re (fin) + Series de Fourier (troisieme source) (debut)\n\nPLAN A 10 H P
+ AR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord.\n- D
+ eschamps : les chapitres du socle en version allegee (les theoremes cent
+ raux et un exercice par section)\, l'algebre lineaire (ch. 22-24) en out
+ il.\n- Gozard : l'annexe de la notice et les faiblesses nommees par le j
+ ury (reduction\, euclidien\, series entieres\, integrales\, Fourier\, Ca
+ uchy-Lipschitz\, extremums\, integrales multiples\, probabilites\, group
+ es en dernier).\n- Un oral blanc de maths par semaine\, au format du jur
+ y.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C'est c
+ e qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270329T090000
 DTEND;TZID=Europe/Paris:20270329T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:6f0c78cac3681c30e42a13f2e55e5fd3@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
- uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
- fferentiel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la se
- ction\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais
-  un exercice\, puis un oral debout de 5 min. Le contrat detaille est pub
- lie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUT
- IL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
+ re (fin) + Series de Fourier (troisieme source) (debut)\n\nSECTIONS DE L
+ A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
+  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
+ de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
+ iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
+  utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -9961,16 +9947,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270331T090000
 DTEND;TZID=Europe/Paris:20270331T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:e105bf0aa19d2a0bafe4646b36627a10@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
- uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
- fferentiel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la se
- ction\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais
-  un exercice\, puis un oral debout de 5 min. Le contrat detaille est pub
- lie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUT
- IL :' et le resultat que tu comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
+ re (fin) + Series de Fourier (troisieme source) (debut)\n\nSECTIONS DE L
+ A SEMAINE\, version socle : lis la section\, reconstruis livre ferme les
+  theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout 
+ de 5 min. Le contrat detaille est publie dans la semaine.\nAvant la prem
+ iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
+  utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Anglais - Simulation complete (1)
@@ -10013,17 +9999,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270401T190000
 DTEND;TZID=Europe/Paris:20270401T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:4de474c625f6a3278b6d8ea348a0d3c4@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
- uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
- fferentiel (debut)\n\nORAL BLANC\, format du jury FUF : deux exercices d
- e deux parties distinctes du programme\, environ 25 min chacun\, debout\
- , a voix haute\, sans preparation. Les enonces sont dans le contrat de l
- a semaine : ne les lis qu'au top du chrono.\nApres : trois observations 
- par exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il te re
- ste a gagner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
+ re (fin) + Series de Fourier (troisieme source) (debut)\n\nORAL BLANC\, 
+ format du jury FUF : deux exercices de deux parties distinctes du progra
+ mme\, environ 25 min chacun\, debout\, a voix haute\, sans preparation. 
+ Les enonces sont dans le contrat de la semaine : ne les lis qu'au top du
+  chrono.\nApres : trois observations par exercice\, et ton temps reel. L
+ 'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10049,43 +10034,40 @@ UID:0584cfba9f75c4f8a238abeb770f7fe1@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Gozard G7 et G21 Compacts\, extremums\, calcul diff
- erentiel (fin) + Integrales multiples\, courbes parametrees + Gozard G18
- -G19 Probabilites\, exercices d oral (debut)
+SUMMARY:THEME MATHS : Series de Fourier (fin) + Gozard G20 Equations diff
+ erentielles lineaires\, Cauchy-Lipschitz (debut)
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270410
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:e882d30bbb09f46a6b9398bba0d99736@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
- erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
- ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nPLAN 
- A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abo
- rd.\n- Deschamps : les chapitres du socle en version allegee (les theore
- mes centraux et un exercice par section)\, l'algebre lineaire (ch. 22-24
- ) en outil.\n- Gozard : l'annexe de la notice et les faiblesses nommees 
- par le jury (reduction\, euclidien\, series entieres\, integrales\, Four
- ier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabilites
- \, groupes en dernier).\n- Un oral blanc de maths par semaine\, au forma
- t du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance.
-  C'est ce qui compte pour tes jours d'affilee.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
+  G20 Equations differentielles lineaires\, Cauchy-Lipschitz (debut)\n\nP
+ LAN A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d
+ 'abord.\n- Deschamps : les chapitres du socle en version allegee (les th
+ eoremes centraux et un exercice par section)\, l'algebre lineaire (ch. 2
+ 2-24) en outil.\n- Gozard : l'annexe de la notice et les faiblesses nomm
+ ees par le jury (reduction\, euclidien\, series entieres\, integrales\, 
+ Fourier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabil
+ ites\, groupes en dernier).\n- Un oral blanc de maths par semaine\, au f
+ ormat du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans sea
+ nce. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270405T090000
 DTEND;TZID=Europe/Paris:20270405T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:de167223d8ebdac66169cae3eb4b61dc@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
- erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
- ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nSECTI
- ONS DE LA SEMAINE\, version socle : lis la section\, reconstruis livre f
- erme les theoremes centraux (pas tous)\, fais un exercice\, puis un oral
-  debout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant
-  la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu
-  comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
+  G20 Equations differentielles lineaires\, Cauchy-Lipschitz (debut)\n\nS
+ ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
+ re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
+ oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
+ vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
+ e tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10192,17 +10174,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270407T090000
 DTEND;TZID=Europe/Paris:20270407T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:ef1828f417355b114a22cf6119ea82af@fuf-romain
-SEQUENCE:7
-DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
- erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
- ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nSECTI
- ONS DE LA SEMAINE\, version socle : lis la section\, reconstruis livre f
- erme les theoremes centraux (pas tous)\, fais un exercice\, puis un oral
-  debout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant
-  la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu
-  comptes utiliser.
+SEQUENCE:8
+DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
+  G20 Equations differentielles lineaires\, Cauchy-Lipschitz (debut)\n\nS
+ ECTIONS DE LA SEMAINE\, version socle : lis la section\, reconstruis liv
+ re ferme les theoremes centraux (pas tous)\, fais un exercice\, puis un 
+ oral debout de 5 min. Le contrat detaille est publie dans la semaine.\nA
+ vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
+ e tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10233,17 +10214,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270408T190000
 DTEND;TZID=Europe/Paris:20270408T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:e4f2a968c6d0cfa56377bc13b6897673@fuf-romain
-SEQUENCE:12
-DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
- erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
- ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nORAL 
- BLANC\, format du jury FUF : deux exercices de deux parties distinctes d
- u programme\, environ 25 min chacun\, debout\, a voix haute\, sans prepa
- ration. Les enonces sont dans le contrat de la semaine : ne les lis qu'a
- u top du chrono.\nApres : trois observations par exercice\, et ton temps
-  reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:13
+DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
+  G20 Equations differentielles lineaires\, Cauchy-Lipschitz (debut)\n\nO
+ RAL BLANC\, format du jury FUF : deux exercices de deux parties distinct
+ es du programme\, environ 25 min chacun\, debout\, a voix haute\, sans p
+ reparation. Les enonces sont dans le contrat de la semaine : ne les lis 
+ qu'au top du chrono.\nApres : trois observations par exercice\, et ton t
+ emps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10287,41 +10267,42 @@ UID:b61b93f560b5689c9bababe4d2e95923@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : Gozard G18-G19 Probabilites\, exercices d oral (fin
- ) + ch. 18 Structures algebriques + Gozard G1 Groupes (debut)
+SUMMARY:THEME MATHS : Gozard G20 Equations differentielles lineaires\, Ca
+ uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
+ fferentiel (debut)
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270417
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:275e47d83307531e7f3f8a8153f05a8f@fuf-romain
-SEQUENCE:6
-DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
- ) + ch. 18 Structures algebriques (groupes\, anneaux)\, en outil + Gozar
- d G1 Groupes (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demar
- re le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socle e
- n version allegee (les theoremes centraux et un exercice par section)\, 
- l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la noti
- ce et les faiblesses nommees par le jury (reduction\, euclidien\, series
-  entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integr
- ales multiples\, probabilites\, groupes en dernier).\n- Un oral blanc de
-  maths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum ch
- aque jour\, meme sans seance. C'est ce qui compte pour tes jours d'affil
- ee.
+SEQUENCE:7
+DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
+ uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
+ fferentiel (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demarre
+  le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socle en 
+ version allegee (les theoremes centraux et un exercice par section)\, l'
+ algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la notice
+  et les faiblesses nommees par le jury (reduction\, euclidien\, series e
+ ntieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integral
+ es multiples\, probabilites\, groupes en dernier).\n- Un oral blanc de m
+ aths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum chaq
+ ue jour\, meme sans seance. C'est ce qui compte pour tes jours d'affilee
+ .
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270412T090000
 DTEND;TZID=Europe/Paris:20270412T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:ff6e1f2cbfed0f3cc0640babd8ef619c@fuf-romain
-SEQUENCE:6
-DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
- ) + ch. 18 Structures algebriques (groupes\, anneaux)\, en outil + Gozar
- d G1 Groupes (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la 
- section\, reconstruis livre ferme les theoremes centraux (pas tous)\, fa
- is un exercice\, puis un oral debout de 5 min. Le contrat detaille est p
- ublie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'O
- UTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:7
+DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
+ uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
+ fferentiel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la se
+ ction\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais
+  un exercice\, puis un oral debout de 5 min. Le contrat detaille est pub
+ lie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUT
+ IL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10429,16 +10410,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270414T090000
 DTEND;TZID=Europe/Paris:20270414T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:8f82c419d372fa4b007c8b32cb29941b@fuf-romain
-SEQUENCE:6
-DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
- ) + ch. 18 Structures algebriques (groupes\, anneaux)\, en outil + Gozar
- d G1 Groupes (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la 
- section\, reconstruis livre ferme les theoremes centraux (pas tous)\, fa
- is un exercice\, puis un oral debout de 5 min. Le contrat detaille est p
- ublie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'O
- UTIL :' et le resultat que tu comptes utiliser.
+SEQUENCE:7
+DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
+ uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
+ fferentiel (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la se
+ ction\, reconstruis livre ferme les theoremes centraux (pas tous)\, fais
+  un exercice\, puis un oral debout de 5 min. Le contrat detaille est pub
+ lie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUT
+ IL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10529,22 +10510,26 @@ UID:e530ad02b9fd1a19c876805a7206e30c@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : revision generale et oraux blancs
+SUMMARY:THEME MATHS : Gozard G7 et G21 Compacts\, extremums\, calcul diff
+ erentiel (fin) + Integrales multiples\, courbes parametrees + Gozard G18
+ -G19 Probabilites\, exercices d oral (debut)
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270424
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:17d502319c34c2d2f1006def4e5dc2a9@fuf-romain
-SEQUENCE:5
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nPLAN A 10 H PA
- R SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord.\n- De
- schamps : les chapitres du socle en version allegee (les theoremes centr
- aux et un exercice par section)\, l'algebre lineaire (ch. 22-24) en outi
- l.\n- Gozard : l'annexe de la notice et les faiblesses nommees par le ju
- ry (reduction\, euclidien\, series entieres\, integrales\, Fourier\, Cau
- chy-Lipschitz\, extremums\, integrales multiples\, probabilites\, groupe
- s en dernier).\n- Un oral blanc de maths par semaine\, au format du jury
- .\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C'est ce
-  qui compte pour tes jours d'affilee.
+SEQUENCE:6
+DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
+ erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
+ ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nPLAN 
+ A 10 H PAR SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abo
+ rd.\n- Deschamps : les chapitres du socle en version allegee (les theore
+ mes centraux et un exercice par section)\, l'algebre lineaire (ch. 22-24
+ ) en outil.\n- Gozard : l'annexe de la notice et les faiblesses nommees 
+ par le jury (reduction\, euclidien\, series entieres\, integrales\, Four
+ ier\, Cauchy-Lipschitz\, extremums\, integrales multiples\, probabilites
+ \, groupes en dernier).\n- Un oral blanc de maths par semaine\, au forma
+ t du jury.\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance.
+  C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -10563,15 +10548,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270419T090000
 DTEND;TZID=Europe/Paris:20270419T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:e29596a3b08bd0feb7286025c4b59e66@fuf-romain
-SEQUENCE:5
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nSECTIONS DE LA
-  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
- theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
- e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
- ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
- utiliser.
+SEQUENCE:6
+DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
+ erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
+ ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nSECTI
+ ONS DE LA SEMAINE\, version socle : lis la section\, reconstruis livre f
+ erme les theoremes centraux (pas tous)\, fais un exercice\, puis un oral
+  debout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant
+  la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu
+  comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10679,15 +10666,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270421T090000
 DTEND;TZID=Europe/Paris:20270421T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:451f49828f3df769b04bce26b2cf1d8c@fuf-romain
-SEQUENCE:5
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nSECTIONS DE LA
-  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
- theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
- e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
- ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
- utiliser.
+SEQUENCE:6
+DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
+ erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
+ ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nSECTI
+ ONS DE LA SEMAINE\, version socle : lis la section\, reconstruis livre f
+ erme les theoremes centraux (pas tous)\, fais un exercice\, puis un oral
+  debout de 5 min. Le contrat detaille est publie dans la semaine.\nAvant
+  la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu
+  comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Repetition de l'entretien
@@ -10729,15 +10718,17 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270422T190000
 DTEND;TZID=Europe/Paris:20270422T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:5fd9638419e8b8ed518f126e9a83620c@fuf-romain
-SEQUENCE:10
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nORAL BLANC\, f
- ormat du jury FUF : deux exercices de deux parties distinctes du program
- me\, environ 25 min chacun\, debout\, a voix haute\, sans preparation. L
- es enonces sont dans le contrat de la semaine : ne les lis qu'au top du 
- chrono.\nApres : trois observations par exercice\, et ton temps reel. L'
- ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:11
+DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
+ erentiel (fin) + Integrales multiples\, courbes parametrees (troisieme s
+ ource) + Gozard G18-G19 Probabilites\, exercices d oral (debut)\n\nORAL 
+ BLANC\, format du jury FUF : deux exercices de deux parties distinctes d
+ u programme\, environ 25 min chacun\, debout\, a voix haute\, sans prepa
+ ration. Les enonces sont dans le contrat de la semaine : ne les lis qu'a
+ u top du chrono.\nApres : trois observations par exercice\, et ton temps
+  reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10763,37 +10754,41 @@ UID:6850c720dcef24fbafc69afb68380a89@fuf-romain
 SEQUENCE:4
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:THEME MATHS : revision generale et oraux blancs
+SUMMARY:THEME MATHS : Gozard G18-G19 Probabilites\, exercices d oral (fin
+ ) + ch. 18 Structures algebriques + Gozard G1 Groupes (debut)
 DTSTART;VALUE=DATE:20270426
 DTEND;VALUE=DATE:20270501
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:da5844e455b817cae2c6251b355390b3@fuf-romain
-SEQUENCE:5
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nPLAN A 10 H PA
- R SEMAINE (decide le 25/10\, demarre le 02/11) : le socle d'abord.\n- De
- schamps : les chapitres du socle en version allegee (les theoremes centr
- aux et un exercice par section)\, l'algebre lineaire (ch. 22-24) en outi
- l.\n- Gozard : l'annexe de la notice et les faiblesses nommees par le ju
- ry (reduction\, euclidien\, series entieres\, integrales\, Fourier\, Cau
- chy-Lipschitz\, extremums\, integrales multiples\, probabilites\, groupe
- s en dernier).\n- Un oral blanc de maths par semaine\, au format du jury
- .\nJAMAIS ZERO : 20 min minimum chaque jour\, meme sans seance. C'est ce
-  qui compte pour tes jours d'affilee.
+SEQUENCE:6
+DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
+ ) + ch. 18 Structures algebriques (groupes\, anneaux)\, en outil + Gozar
+ d G1 Groupes (debut)\n\nPLAN A 10 H PAR SEMAINE (decide le 25/10\, demar
+ re le 02/11) : le socle d'abord.\n- Deschamps : les chapitres du socle e
+ n version allegee (les theoremes centraux et un exercice par section)\, 
+ l'algebre lineaire (ch. 22-24) en outil.\n- Gozard : l'annexe de la noti
+ ce et les faiblesses nommees par le jury (reduction\, euclidien\, series
+  entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\, integr
+ ales multiples\, probabilites\, groupes en dernier).\n- Un oral blanc de
+  maths par semaine\, au format du jury.\nJAMAIS ZERO : 20 min minimum ch
+ aque jour\, meme sans seance. C'est ce qui compte pour tes jours d'affil
+ ee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270426T090000
 DTEND;TZID=Europe/Paris:20270426T120000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:fb4e4097e92019d73478993951d901a1@fuf-romain
-SEQUENCE:5
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nSECTIONS DE LA
-  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
- theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
- e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
- ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
- utiliser.
+SEQUENCE:6
+DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
+ ) + ch. 18 Structures algebriques (groupes\, anneaux)\, en outil + Gozar
+ d G1 Groupes (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la 
+ section\, reconstruis livre ferme les theoremes centraux (pas tous)\, fa
+ is un exercice\, puis un oral debout de 5 min. Le contrat detaille est p
+ ublie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'O
+ UTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10903,15 +10898,16 @@ BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270428T090000
 DTEND;TZID=Europe/Paris:20270428T110000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:4032c1f147d81df6901ff3d94836cc8d@fuf-romain
-SEQUENCE:5
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nSECTIONS DE LA
-  SEMAINE\, version socle : lis la section\, reconstruis livre ferme les 
- theoremes centraux (pas tous)\, fais un exercice\, puis un oral debout d
- e 5 min. Le contrat detaille est publie dans la semaine.\nAvant la premi
- ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
- utiliser.
+SEQUENCE:6
+DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
+ ) + ch. 18 Structures algebriques (groupes\, anneaux)\, en outil + Gozar
+ d G1 Groupes (debut)\n\nSECTIONS DE LA SEMAINE\, version socle : lis la 
+ section\, reconstruis livre ferme les theoremes centraux (pas tous)\, fa
+ is un exercice\, puis un oral debout de 5 min. Le contrat detaille est p
+ ublie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'O
+ UTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Course a pied
@@ -10942,29 +10938,32 @@ BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270429T190000
 DTEND;TZID=Europe/Paris:20270429T200000
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:f8d8304c6a5ac823ace4a391b8b9f81b@fuf-romain
-SEQUENCE:10
-DESCRIPTION:SEMAINE : revision generale et oraux blancs\n\nORAL BLANC\, f
- ormat du jury FUF : deux exercices de deux parties distinctes du program
- me\, environ 25 min chacun\, debout\, a voix haute\, sans preparation. L
- es enonces sont dans le contrat de la semaine : ne les lis qu'au top du 
- chrono.\nApres : trois observations par exercice\, et ton temps reel. L'
- ecart avec 25 min est ce qu'il te reste a gagner.
+SEQUENCE:11
+DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
+ ) + ch. 18 Structures algebriques (groupes\, anneaux)\, en outil + Gozar
+ d G1 Groupes (debut)\n\nORAL BLANC\, format du jury FUF : deux exercices
+  de deux parties distinctes du programme\, environ 25 min chacun\, debou
+ t\, a voix haute\, sans preparation. Les enonces sont dans le contrat de
+  la semaine : ne les lis qu'au top du chrono.\nApres : trois observation
+ s par exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il te 
+ reste a gagner.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 7
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-DTSTAMP:20260809T120000Z
+DTSTAMP:20261130T105625Z
 UID:63f38d04d2248307695ea49d6c160d2d@fuf-romain
-SEQUENCE:6
+SEQUENCE:7
 DESCRIPTION:Plan a 10 h : le socle du Gozard fait (reduction\, euclidien\
  , series entieres\, integrales\, Fourier\, Cauchy-Lipschitz\, extremums\
- , integrales multiples\, probabilites) \; les groupes en toute fin\, env
- iron 1 h non couverte. Cinq ADS faits. Un exercice X-ENS au hasard trait
- e a voix haute en 15 min environ. Entretien de motivation pret. Baremes 
- sport vises. Logistique confirmee.
+ , integrales multiples\, probabilites) \; les groupes en toute fin\, san
+ s doute pas finis : le glissement de deux semaines a pris les semaines d
+ e revision generale. Cinq ADS faits. Un exercice X-ENS au hasard traite 
+ a voix haute en 15 min environ. Entretien de motivation pret. Baremes sp
+ ort vises. Logistique confirmee.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
