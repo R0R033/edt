@@ -5725,18 +5725,19 @@ BEGIN:VEVENT
 SUMMARY:PAUSE FUF - rendus de fin de semestre
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261130T105625Z
+DTSTAMP:20261130T120414Z
 UID:403c5bd3f92064ed2150fd9fefebd144@fuf-romain
-SEQUENCE:17
+SEQUENCE:18
 DESCRIPTION:Decision du 30/11 : pas de revision FUF cette semaine\, les r
- endus de fin de semestre passent d'abord. Le sport est maintenu.\n\nCe q
- ui saute est replace :\n- info (Dijkstra\, programmation dynamique) et f
- rancais (l'expose 1) : aux vacances de Noel\, l'apres-midi \;\n- maths :
-  le plan glisse de deux semaines\, Noel commence par les chapitres saute
- s (voir VACANCES DE NOEL).\n\nSi tu peux\, garde seulement l'oral du jou
- r du matin (5 min\, debout) : c'est l'habitude centrale\, et elle ne pre
- nd rien aux rendus.\n\nReprise : 30 min de maintien par jour pendant les
-  partiels des le 07/12\, puis le plan normal le 21/12.
+ endus de fin de semestre passent d'abord. Seule exception : le cours ave
+ c M. Leclere\, lundi de 18h a 20h. Le sport est maintenu.\n\nCe qui saut
+ e est replace :\n- info (Dijkstra\, programmation dynamique) et francais
+  (l'expose 1) : aux vacances de Noel\, l'apres-midi \;\n- maths : le pla
+ n glisse de deux semaines\, Noel commence par les chapitres sautes (voir
+  VACANCES DE NOEL).\n\nSi tu peux\, garde seulement l'oral du jour du ma
+ tin (5 min\, debout) : c'est l'habitude centrale\, et elle ne prend rien
+  aux rendus.\n\nReprise : 30 min de maintien par jour pendant les partie
+ ls des le 07/12\, puis le plan normal le 21/12.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -5798,16 +5799,17 @@ DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Travail L3
-DTSTART;TZID=Europe/Paris:20261130T185000
-DTEND;TZID=Europe/Paris:20261130T200000
-DTSTAMP:20260809T120000Z
+DTSTART;TZID=Europe/Paris:20261130T170000
+DTEND;TZID=Europe/Paris:20261130T175000
+DTSTAMP:20261130T120414Z
 UID:e350bbbd20cc27c1ec32ae2fb96c7101@fuf-romain
-SEQUENCE:20
-DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
- s exercices non compris.\n\nRappel de priorite : tes notes du S1 sont le
- s DERNIERES notes francaises que le jury verra sur ton dossier\, puisque
-  ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
- nt la prep concours.
+SEQUENCE:21
+DESCRIPTION:AVANCE de 18h50 a 17h : cours de francais avec M. Leclere a 1
+ 8h.\n\nPreparer les TD a venir\, avancer le Projet Data\, refaire les ex
+ ercices non compris.\n\nRappel de priorite : tes notes du S1 sont les DE
+ RNIERES notes francaises que le jury verra sur ton dossier\, puisque ton
+  S2 sera a Bristol. Si un cours reclame ton attention\, il passe avant l
+ a prep concours.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (force)
@@ -14032,5 +14034,19 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  itions passent proprement\, +2\,5 a 5 kg la semaine suivante.\nSECURITE 
  : arrete la seance au moindre tiraillement aux ischio-jambiers ou aux mo
  llets.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Francais - Cours avec M. Leclere (visio)
+DTSTART;TZID=Europe/Paris:20261130T180000
+DTEND;TZID=Europe/Paris:20261130T200000
+DTSTAMP:20261130T120414Z
+UID:8943e34278667e5f5088a0440e2d529a@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Cours particulier pour l'oral de francais du FUF\, 2 h en vis
+ io. Le lien est dans son mail (il n'est pas recopie ici : ce calendrier 
+ est public).\n\nA lire avant : la section 5 'Epreuve de francais' de la 
+ notice (p. 6-7) et les rapports du jury 2024 et 2025. Les textes sur l'a
+ rt servent de support au cours : pas besoin de les lire avant.\n\nS'il d
+ oit annuler\, il previent par telephone.
 END:VEVENT
 END:VCALENDAR
