@@ -5377,45 +5377,45 @@ DTSTART;TZID=Europe/Paris:20261221T151000
 DTEND;TZID=Europe/Paris:20261221T162000
 DTSTAMP:20261130T105625Z
 UID:0fbd69ee7ea17471cd9065cf7aec4639@fuf-romain
-SEQUENCE:25
-DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
- 11 au 06/12.\n\nPLUS COURTS CHEMINS : DIJKSTRA - cours puis oral au form
- at du jury.\n\n15h10-15h30 COURS. Beury ch. 12 : 8 min de lecture\, puis
-  livre ferme.\n  Ecris de memoire : l'algorithme de Dijkstra\, son invar
- iant\, pourquoi les poids doivent etre positifs\, sa complexite avec un 
- tableau et avec une file de priorite\, la reconstruction d'un chemin par
-  les predecesseurs.\n\n15h30-15h35 QUESTIONS RAPIDES.\n  1. Quand tous l
- es arcs ont le meme poids\, quel algorithme plus simple suffit ?\n  2. U
- n sous-chemin d'un plus court chemin est-il un plus court chemin ? Pourq
- uoi ?\n  3. Un contre-exemple a trois sommets ou Dijkstra se trompe avec
-  un poids negatif.\n\n15h35-15h50 PROBLEME 1 (15 min). Graphe oriente su
- r a\, b\, c\, d\, e : a->b (4)\, a->c (1)\, c->b (2)\, b->d (1)\, c->d (
- 5)\, d->e (3).\n  1. Deroule Dijkstra depuis a : ordre de traitement des
-  sommets et distances finales.\n  2. Enonce l'invariant et prouve-le au 
- moment ou un sommet est traite.\n\n15h50-16h10 PROBLEME 2 (20 min). Le c
- hemin le plus large.\n  Chaque arc a une capacite c > 0. La capacite d'u
- n chemin est le minimum des capacites de ses arcs. On cherche\, depuis s
- \, la capacite maximale d'un chemin vers chaque sommet.\n  1. Adapte Dij
- kstra a ce probleme : que deviennent la somme et le choix du minimum ?\n
-   2. Enonce et prouve l'invariant adapte.\n  Relance : chaque arc foncti
- onne maintenant avec une probabilite p dans ]0\, 1]\, et un chemin fonct
- ionne avec le produit des probabilites de ses arcs. Comment trouver le c
- hemin le plus fiable avec Dijkstra tel quel ?\n\n16h10-16h15 CLOTURE\, u
- ne seule tentative : debout\, 5 min\, l'invariant de Dijkstra et sa preu
- ve.\n\n16h15-16h20 CARNET : au plus deux lignes aujourd'hui\, et seuleme
- nt une definition ou un theoreme du cours.\n\nFORMAT DU JURY (rapport 20
- 25\, mineure informatique) : 50 min sans preparation\, au tableau. Quelq
- ues questions rapides\, puis deux problemes : le premier verifie le nive
- au minimal\, le second est nouveau. Aucun langage impose : decris l'algo
- rithme en francais\, puis en pseudo-code \; du code seulement si l'enonc
- e le demande. Ce qui est note : le raisonnement plus que le resultat\, d
- es preuves rigoureuses (recurrence\, absurde\, invariant)\, des maths di
- scretes.\nREGLES : debout\, a voix haute\, chronometre. Lis tout l'enonc
- e avant d'ecrire. Pour chaque algorithme : l'idee en une phrase\, le pse
- udo-code\, la preuve (variant\, invariant)\, la complexite. Utilise tout
-  le tableau ou une grande feuille\, n'efface rien d'utile. Bloque au bou
- t du temps : passe a la suite.\nProgramme : ta L1-L2 ou le socle commun 
- d'informatique MP PC PT PSI.
+SEQUENCE:26
+DESCRIPTION:DEPLACEE du lundi 11h10 au mardi 14h : ton cours de Projet Da
+ ta occupe desormais le lundi a 11h.\n\nPLUS COURTS CHEMINS : DIJKSTRA - 
+ cours puis oral au format du jury.\n\n14h00-14h20 COURS. Beury ch. 12 : 
+ 8 min de lecture\, puis livre ferme.\n  Ecris de memoire : l'algorithme 
+ de Dijkstra\, son invariant\, pourquoi les poids doivent etre positifs\,
+  sa complexite avec un tableau et avec une file de priorite\, la reconst
+ ruction d'un chemin par les predecesseurs.\n\n14h20-14h25 QUESTIONS RAPI
+ DES.\n  1. Quand tous les arcs ont le meme poids\, quel algorithme plus 
+ simple suffit ?\n  2. Un sous-chemin d'un plus court chemin est-il un pl
+ us court chemin ? Pourquoi ?\n  3. Un contre-exemple a trois sommets ou 
+ Dijkstra se trompe avec un poids negatif.\n\n14h25-14h40 PROBLEME 1 (15 
+ min). Graphe oriente sur a\, b\, c\, d\, e : a->b (4)\, a->c (1)\, c->b 
+ (2)\, b->d (1)\, c->d (5)\, d->e (3).\n  1. Deroule Dijkstra depuis a : 
+ ordre de traitement des sommets et distances finales.\n  2. Enonce l'inv
+ ariant et prouve-le au moment ou un sommet est traite.\n\n14h40-15h00 PR
+ OBLEME 2 (20 min). Le chemin le plus large.\n  Chaque arc a une capacite
+  c > 0. La capacite d'un chemin est le minimum des capacites de ses arcs
+ . On cherche\, depuis s\, la capacite maximale d'un chemin vers chaque s
+ ommet.\n  1. Adapte Dijkstra a ce probleme : que deviennent la somme et 
+ le choix du minimum ?\n  2. Enonce et prouve l'invariant adapte.\n  Rela
+ nce : chaque arc fonctionne maintenant avec une probabilite p dans ]0\, 
+ 1]\, et un chemin fonctionne avec le produit des probabilites de ses arc
+ s. Comment trouver le chemin le plus fiable avec Dijkstra tel quel ?\n\n
+ 15h00-15h05 CLOTURE\, une seule tentative : debout\, 5 min\, l'invariant
+  de Dijkstra et sa preuve.\n\n15h05-15h10 CARNET : au plus deux lignes a
+ ujourd'hui\, et seulement une definition ou un theoreme du cours.\n\nFOR
+ MAT DU JURY (rapport 2025\, mineure informatique) : 50 min sans preparat
+ ion\, au tableau. Quelques questions rapides\, puis deux problemes : le 
+ premier verifie le niveau minimal\, le second est nouveau. Aucun langage
+  impose : decris l'algorithme en francais\, puis en pseudo-code \; du co
+ de seulement si l'enonce le demande. Ce qui est note : le raisonnement p
+ lus que le resultat\, des preuves rigoureuses (recurrence\, absurde\, in
+ variant)\, des maths discretes.\nREGLES : debout\, a voix haute\, chrono
+ metre. Lis tout l'enonce avant d'ecrire. Pour chaque algorithme : l'idee
+  en une phrase\, le pseudo-code\, la preuve (variant\, invariant)\, la c
+ omplexite. Utilise tout le tableau ou une grande feuille\, n'efface rien
+  d'utile. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1
+ -L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Travail L3
@@ -5547,42 +5547,41 @@ DTSTART;TZID=Europe/Paris:20261223T140000
 DTEND;TZID=Europe/Paris:20261223T150000
 DTSTAMP:20261130T105625Z
 UID:5a95a8cb076844460bef890d52a23e92@fuf-romain
-SEQUENCE:25
-DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
- 11 au 06/12.\n\nPLUS COURTS CHEMINS - exercices au format du jury.\n\n14
- h00-14h05 QUESTIONS RAPIDES.\n  1. Complexite de Dijkstra avec un simple
-  tableau\, puis avec une file de priorite.\n  2. Si l'on arrete Dijkstra
-  des que la cible est traitee\, la distance obtenue est-elle juste ?\n  
- 3. Comment retrouver le chemin lui-meme\, et pas seulement sa longueur ?
- \n\n14h05-14h20 PROBLEME 1 (15 min). Labyrinthe.\n  Une grille n x n de 
- cases libres ou murees. On passe d'une case libre a une case libre voisi
- ne (haut\, bas\, gauche\, droite) en une etape.\n  1. Modelise par un gr
- aphe : combien de sommets\, combien d'aretes au plus ?\n  2. Quel algori
- thme donne le plus petit nombre d'etapes entre deux cases ? Complexite e
- n fonction de n.\n  Relance : traverser certaines cases coute 2 etapes a
- u lieu d'une. Que changes-tu ?\n\n14h20-14h45 PROBLEME 2 (25 min). Compt
- er les plus courts chemins.\n  Graphe non oriente\, toutes les aretes de
-  longueur 1\, sommet de depart s. On note d(v) la distance de s a v et N
- (v) le nombre de plus courts chemins de s a v.\n  1. Montre que N(v) est
-  la somme des N(u) sur les voisins u de v tels que d(u) = d(v) - 1.\n  2
- . Adapte le parcours en largeur pour calculer tous les N(v) en O(n + m).
-  Prouve-le par recurrence sur la distance.\n  Relance : dans une grille 
- sans murs de a lignes et b colonnes\, combien de plus courts chemins rel
- ient deux coins opposes ?\n\n14h45-14h50 CLOTURE\, une seule tentative :
-  debout\, 5 min\, la question 1 du probleme 2.\n\n14h50-15h00 CARNET : a
- u plus deux lignes aujourd'hui\, et seulement une definition ou un theor
- eme du cours.\n\nFORMAT DU JURY (rapport 2025\, mineure informatique) : 
- 50 min sans preparation\, au tableau. Quelques questions rapides\, puis 
- deux problemes : le premier verifie le niveau minimal\, le second est no
- uveau. Aucun langage impose : decris l'algorithme en francais\, puis en 
- pseudo-code \; du code seulement si l'enonce le demande. Ce qui est note
-  : le raisonnement plus que le resultat\, des preuves rigoureuses (recur
- rence\, absurde\, invariant)\, des maths discretes.\nREGLES : debout\, a
-  voix haute\, chronometre. Lis tout l'enonce avant d'ecrire. Pour chaque
-  algorithme : l'idee en une phrase\, le pseudo-code\, la preuve (variant
- \, invariant)\, la complexite. Utilise tout le tableau ou une grande feu
- ille\, n'efface rien d'utile. Bloque au bout du temps : passe a la suite
- .\nProgramme : ta L1-L2 ou le socle commun d'informatique MP PC PT PSI.
+SEQUENCE:26
+DESCRIPTION:PLUS COURTS CHEMINS - exercices au format du jury.\n\n10h50-1
+ 0h55 QUESTIONS RAPIDES.\n  1. Complexite de Dijkstra avec un simple tabl
+ eau\, puis avec une file de priorite.\n  2. Si l'on arrete Dijkstra des 
+ que la cible est traitee\, la distance obtenue est-elle juste ?\n  3. Co
+ mment retrouver le chemin lui-meme\, et pas seulement sa longueur ?\n\n1
+ 0h55-11h10 PROBLEME 1 (15 min). Labyrinthe.\n  Une grille n x n de cases
+  libres ou murees. On passe d'une case libre a une case libre voisine (h
+ aut\, bas\, gauche\, droite) en une etape.\n  1. Modelise par un graphe 
+ : combien de sommets\, combien d'aretes au plus ?\n  2. Quel algorithme 
+ donne le plus petit nombre d'etapes entre deux cases ? Complexite en fon
+ ction de n.\n  Relance : traverser certaines cases coute 2 etapes au lie
+ u d'une. Que changes-tu ?\n\n11h10-11h35 PROBLEME 2 (25 min). Compter le
+ s plus courts chemins.\n  Graphe non oriente\, toutes les aretes de long
+ ueur 1\, sommet de depart s. On note d(v) la distance de s a v et N(v) l
+ e nombre de plus courts chemins de s a v.\n  1. Montre que N(v) est la s
+ omme des N(u) sur les voisins u de v tels que d(u) = d(v) - 1.\n  2. Ada
+ pte le parcours en largeur pour calculer tous les N(v) en O(n + m). Prou
+ ve-le par recurrence sur la distance.\n  Relance : dans une grille sans 
+ murs de a lignes et b colonnes\, combien de plus courts chemins relient 
+ deux coins opposes ?\n\n11h35-11h40 CLOTURE\, une seule tentative : debo
+ ut\, 5 min\, la question 1 du probleme 2.\n\n11h40-11h50 CARNET : au plu
+ s deux lignes aujourd'hui\, et seulement une definition ou un theoreme d
+ u cours.\n\nFORMAT DU JURY (rapport 2025\, mineure informatique) : 50 mi
+ n sans preparation\, au tableau. Quelques questions rapides\, puis deux 
+ problemes : le premier verifie le niveau minimal\, le second est nouveau
+ . Aucun langage impose : decris l'algorithme en francais\, puis en pseud
+ o-code \; du code seulement si l'enonce le demande. Ce qui est note : le
+  raisonnement plus que le resultat\, des preuves rigoureuses (recurrence
+ \, absurde\, invariant)\, des maths discretes.\nREGLES : debout\, a voix
+  haute\, chronometre. Lis tout l'enonce avant d'ecrire. Pour chaque algo
+ rithme : l'idee en une phrase\, le pseudo-code\, la preuve (variant\, in
+ variant)\, la complexite. Utilise tout le tableau ou une grande feuille\
+ , n'efface rien d'utile. Bloque au bout du temps : passe a la suite.\nPr
+ ogramme : ta L1-L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
@@ -5758,44 +5757,43 @@ DTSTART;TZID=Europe/Paris:20261228T171000
 DTEND;TZID=Europe/Paris:20261228T184000
 DTSTAMP:20261130T105625Z
 UID:37d983d51b28075785da9a5cfa98d602@fuf-romain
-SEQUENCE:25
-DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
- 11 au 06/12.\n\nPROGRAMMATION DYNAMIQUE - cours puis oral au format du j
- ury.\n\n17h10-17h35 COURS. Beury ch. 13 : 10 min de lecture\, puis livre
-  ferme.\n  Ecris de memoire : sous-problemes et recurrence\, memoisation
-  contre calcul ascendant\, comparaison avec un algorithme glouton\, un e
- xemple traite en entier.\n\n17h35-17h40 QUESTIONS RAPIDES.\n  1. Quelle 
- difference entre diviser pour regner et programmation dynamique ?\n  2. 
- Pourquoi le calcul recursif naif de Fibonacci fait-il un nombre exponent
- iel d'appels ? Et avec memoisation ?\n  3. Pieces de 1\, 3 et 4\, somme 
- 6 : que donne l'algorithme glouton ? Est-ce optimal ?\n\n17h40-17h55 PRO
- BLEME 1 (15 min). Rendu de monnaie.\n  Pieces de valeurs 1 = v1 < v2 < .
- .. < vk\, somme S. On note m(s) le nombre minimal de pieces pour faire s
- .\n  1. Ecris la recurrence sur m(s) et prouve-la.\n  2. Decris le calcu
- l ascendant et donne sa complexite en temps et en espace.\n  Relance : c
- omment retrouver les pieces utilisees ?\n\n17h55-18h20 PROBLEME 2 (25 mi
- n). Plus longue sous-suite croissante.\n  T est un tableau de n entiers.
-  L(i) est la longueur de la plus longue sous-suite strictement croissant
- e de T qui se termine en i.\n  1. Etablis une recurrence sur L(i) et pro
- uve-la.\n  2. Deduis-en un algorithme en O(n^2) pour la longueur maximal
- e\, puis la reconstruction d'une telle sous-suite.\n  Relance : montre q
- ue toute suite de n^2 + 1 reels distincts contient une sous-suite strict
- ement croissante ou strictement decroissante de longueur n + 1.\n\n18h20
- -18h25 CLOTURE\, une seule tentative : debout\, 5 min\, la recurrence du
-  probleme 1 et sa preuve.\n\n18h25-18h40 CARNET (au plus deux lignes\, e
- t seulement une definition ou un theoreme du cours) + PDF.\n\nFORMAT DU 
- JURY (rapport 2025\, mineure informatique) : 50 min sans preparation\, a
- u tableau. Quelques questions rapides\, puis deux problemes : le premier
-  verifie le niveau minimal\, le second est nouveau. Aucun langage impose
-  : decris l'algorithme en francais\, puis en pseudo-code \; du code seul
- ement si l'enonce le demande. Ce qui est note : le raisonnement plus que
-  le resultat\, des preuves rigoureuses (recurrence\, absurde\, invariant
- )\, des maths discretes.\nREGLES : debout\, a voix haute\, chronometre. 
- Lis tout l'enonce avant d'ecrire. Pour chaque algorithme : l'idee en une
-  phrase\, le pseudo-code\, la preuve (variant\, invariant)\, la complexi
- te. Utilise tout le tableau ou une grande feuille\, n'efface rien d'util
- e. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1-L2 ou 
- le socle commun d'informatique MP PC PT PSI.
+SEQUENCE:26
+DESCRIPTION:PROGRAMMATION DYNAMIQUE - cours puis oral au format du jury.\
+ n\n17h10-17h35 COURS. Beury ch. 13 : 10 min de lecture\, puis livre ferm
+ e.\n  Ecris de memoire : sous-problemes et recurrence\, memoisation cont
+ re calcul ascendant\, comparaison avec un algorithme glouton\, un exempl
+ e traite en entier.\n\n17h35-17h40 QUESTIONS RAPIDES.\n  1. Quelle diffe
+ rence entre diviser pour regner et programmation dynamique ?\n  2. Pourq
+ uoi le calcul recursif naif de Fibonacci fait-il un nombre exponentiel d
+ 'appels ? Et avec memoisation ?\n  3. Pieces de 1\, 3 et 4\, somme 6 : q
+ ue donne l'algorithme glouton ? Est-ce optimal ?\n\n17h40-17h55 PROBLEME
+  1 (15 min). Rendu de monnaie.\n  Pieces de valeurs 1 = v1 < v2 < ... < 
+ vk\, somme S. On note m(s) le nombre minimal de pieces pour faire s.\n  
+ 1. Ecris la recurrence sur m(s) et prouve-la.\n  2. Decris le calcul asc
+ endant et donne sa complexite en temps et en espace.\n  Relance : commen
+ t retrouver les pieces utilisees ?\n\n17h55-18h20 PROBLEME 2 (25 min). P
+ lus longue sous-suite croissante.\n  T est un tableau de n entiers. L(i)
+  est la longueur de la plus longue sous-suite strictement croissante de 
+ T qui se termine en i.\n  1. Etablis une recurrence sur L(i) et prouve-l
+ a.\n  2. Deduis-en un algorithme en O(n^2) pour la longueur maximale\, p
+ uis la reconstruction d'une telle sous-suite.\n  Relance : montre que to
+ ute suite de n^2 + 1 reels distincts contient une sous-suite strictement
+  croissante ou strictement decroissante de longueur n + 1.\n\n18h20-18h2
+ 5 CLOTURE\, une seule tentative : debout\, 5 min\, la recurrence du prob
+ leme 1 et sa preuve.\n\n18h25-18h40 CARNET (au plus deux lignes\, et seu
+ lement une definition ou un theoreme du cours) + PDF.\n\nFORMAT DU JURY 
+ (rapport 2025\, mineure informatique) : 50 min sans preparation\, au tab
+ leau. Quelques questions rapides\, puis deux problemes : le premier veri
+ fie le niveau minimal\, le second est nouveau. Aucun langage impose : de
+ cris l'algorithme en francais\, puis en pseudo-code \; du code seulement
+  si l'enonce le demande. Ce qui est note : le raisonnement plus que le r
+ esultat\, des preuves rigoureuses (recurrence\, absurde\, invariant)\, d
+ es maths discretes.\nREGLES : debout\, a voix haute\, chronometre. Lis t
+ out l'enonce avant d'ecrire. Pour chaque algorithme : l'idee en une phra
+ se\, le pseudo-code\, la preuve (variant\, invariant)\, la complexite. U
+ tilise tout le tableau ou une grande feuille\, n'efface rien d'utile. Bl
+ oque au bout du temps : passe a la suite.\nProgramme : ta L1-L2 ou le so
+ cle commun d'informatique MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Travail L3
@@ -5908,42 +5906,41 @@ DTSTART;TZID=Europe/Paris:20261230T143000
 DTEND;TZID=Europe/Paris:20261230T153000
 DTSTAMP:20261130T105625Z
 UID:24e9ad5eec1b555c04fe33742be93a6f@fuf-romain
-SEQUENCE:26
-DESCRIPTION:REPORTEE aux vacances de Noel : semaines sans revision du 23/
- 11 au 06/12.\n\nPROGRAMMATION DYNAMIQUE - exercices au format du jury.\n
- \n14h30-14h35 QUESTIONS RAPIDES.\n  1. Qu'est-ce que la propriete de sou
- s-structure optimale ?\n  2. Le rendu de monnaie ascendant utilise un ta
- bleau de taille S + 1. Pourrait-on se contenter de moins ?\n  3. Memoisa
- tion : ou ranger les resultats deja calcules\, et a quel cout ?\n\n14h35
- -14h50 PROBLEME 1 (15 min). Chemins dans une grille.\n  Grille de n lign
- es et p colonnes\, certaines cases interdites. On va du coin haut gauche
-  au coin bas droit en ne se deplacant que vers la droite ou vers le bas.
- \n  1. Recurrence sur le nombre de chemins qui arrivent en (i\, j)\, alg
- orithme en O(np)\, preuve.\n  Relance : sans case interdite\, quelle for
- mule close ? Prouve-la.\n\n14h50-15h15 PROBLEME 2 (25 min). Distance d'e
- dition.\n  La distance d'edition entre deux mots u et v est le nombre mi
- nimal d'insertions\, suppressions et substitutions d'une lettre pour pas
- ser de u a v. On note D(i\, j) la distance entre les i premieres lettres
-  de u et les j premieres lettres de v.\n  1. Que valent D(i\, 0) et D(0\
- , j) ? Etablis une recurrence sur D(i\, j) en raisonnant sur la derniere
-  operation.\n  2. Algorithme en O(np) pour des mots de longueurs n et p.
-  En espace\, peut-on descendre a O(p) ?\n  Relance : la distance d'editi
- on verifie-t-elle l'inegalite triangulaire ?\n\n15h15-15h20 CLOTURE\, un
- e seule tentative : debout\, 5 min\, la recurrence du probleme 2.\n\n15h
- 20-15h30 CARNET : au plus deux lignes aujourd'hui\, et seulement une def
- inition ou un theoreme du cours.\n\nFORMAT DU JURY (rapport 2025\, mineu
- re informatique) : 50 min sans preparation\, au tableau. Quelques questi
- ons rapides\, puis deux problemes : le premier verifie le niveau minimal
- \, le second est nouveau. Aucun langage impose : decris l'algorithme en 
- francais\, puis en pseudo-code \; du code seulement si l'enonce le deman
- de. Ce qui est note : le raisonnement plus que le resultat\, des preuves
-  rigoureuses (recurrence\, absurde\, invariant)\, des maths discretes.\n
- REGLES : debout\, a voix haute\, chronometre. Lis tout l'enonce avant d'
- ecrire. Pour chaque algorithme : l'idee en une phrase\, le pseudo-code\,
-  la preuve (variant\, invariant)\, la complexite. Utilise tout le tablea
- u ou une grande feuille\, n'efface rien d'utile. Bloque au bout du temps
-  : passe a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informat
- ique MP PC PT PSI.
+SEQUENCE:27
+DESCRIPTION:PROGRAMMATION DYNAMIQUE - exercices au format du jury.\n\n14h
+ 30-14h35 QUESTIONS RAPIDES.\n  1. Qu'est-ce que la propriete de sous-str
+ ucture optimale ?\n  2. Le rendu de monnaie ascendant utilise un tableau
+  de taille S + 1. Pourrait-on se contenter de moins ?\n  3. Memoisation 
+ : ou ranger les resultats deja calcules\, et a quel cout ?\n\n14h35-14h5
+ 0 PROBLEME 1 (15 min). Chemins dans une grille.\n  Grille de n lignes et
+  p colonnes\, certaines cases interdites. On va du coin haut gauche au c
+ oin bas droit en ne se deplacant que vers la droite ou vers le bas.\n  1
+ . Recurrence sur le nombre de chemins qui arrivent en (i\, j)\, algorith
+ me en O(np)\, preuve.\n  Relance : sans case interdite\, quelle formule 
+ close ? Prouve-la.\n\n14h50-15h15 PROBLEME 2 (25 min). Distance d'editio
+ n.\n  La distance d'edition entre deux mots u et v est le nombre minimal
+  d'insertions\, suppressions et substitutions d'une lettre pour passer d
+ e u a v. On note D(i\, j) la distance entre les i premieres lettres de u
+  et les j premieres lettres de v.\n  1. Que valent D(i\, 0) et D(0\, j) 
+ ? Etablis une recurrence sur D(i\, j) en raisonnant sur la derniere oper
+ ation.\n  2. Algorithme en O(np) pour des mots de longueurs n et p. En e
+ space\, peut-on descendre a O(p) ?\n  Relance : la distance d'edition ve
+ rifie-t-elle l'inegalite triangulaire ?\n\n15h15-15h20 CLOTURE\, une seu
+ le tentative : debout\, 5 min\, la recurrence du probleme 2.\n\n15h20-15
+ h30 CARNET : au plus deux lignes aujourd'hui\, et seulement une definiti
+ on ou un theoreme du cours.\n\nFORMAT DU JURY (rapport 2025\, mineure in
+ formatique) : 50 min sans preparation\, au tableau. Quelques questions r
+ apides\, puis deux problemes : le premier verifie le niveau minimal\, le
+  second est nouveau. Aucun langage impose : decris l'algorithme en franc
+ ais\, puis en pseudo-code \; du code seulement si l'enonce le demande. C
+ e qui est note : le raisonnement plus que le resultat\, des preuves rigo
+ ureuses (recurrence\, absurde\, invariant)\, des maths discretes.\nREGLE
+ S : debout\, a voix haute\, chronometre. Lis tout l'enonce avant d'ecrir
+ e. Pour chaque algorithme : l'idee en une phrase\, le pseudo-code\, la p
+ reuve (variant\, invariant)\, la complexite. Utilise tout le tableau ou 
+ une grande feuille\, n'efface rien d'utile. Bloque au bout du temps : pa
+ sse a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique 
+ MP PC PT PSI.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
