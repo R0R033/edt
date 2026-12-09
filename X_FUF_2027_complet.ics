@@ -34,6 +34,7 @@ DESCRIPTION:Reunion MI501A mercredi 11h. Objectif de la semaine : demarre
  connues pour le francais.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260831T083000
@@ -48,6 +49,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 1
   A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 / J+7 / J+30.
   Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260831T141000
@@ -61,6 +63,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 2 : exercices
 DTSTART;TZID=Europe/Paris:20260831T155000
@@ -74,6 +77,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 2
  our : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision
   espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260831T203000
@@ -93,6 +97,7 @@ DESCRIPTION:SEANCE 1000 m - developpement de la VMA (phase 1)\n\nTON ALLU
  a 4'17/km. Le vrai chiffre recalibre toutes les allures ci-dessus. Je pa
  rierais sur 3'50-3'55\, peut-etre mieux si ton 4 km n'etait pas a fond.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260901T111000
@@ -107,6 +112,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 1
   A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 / J+7 / J+30.
   Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260901T141000
@@ -120,6 +126,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:ADS - sujet d'entrainement
 DTSTART;TZID=Europe/Paris:20260901T155000
@@ -157,6 +164,7 @@ DESCRIPTION:PREMIERE SEANCE : ne traite pas de sujet\, apprends la method
  E AUJOURD'HUI : lire cette methode\, puis un rapport de jury d'ADS sur G
  argantua.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 2 : exercices
 DTSTART;TZID=Europe/Paris:20260901T192500
@@ -170,6 +178,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 2
  our : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision
   espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20260901T170000
@@ -210,6 +219,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  IN 17h30-18h45. La piscine ferme a 19h le mardi et les bassins sont evac
  ues a 18h45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - revision espacee + oral du jour
 DTSTART;TZID=Europe/Paris:20260902T083000
@@ -223,6 +233,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nREVISIO
  un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision espac
  ee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260902T093000
@@ -236,6 +247,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20260902T183000
@@ -245,6 +257,7 @@ UID:67a461ffbba773d75b80adbc7839a1ed@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260902T203000
@@ -271,6 +284,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 1)\n\nTON REPERE : 13"32 (11 pt
   soit plus que tout le reste reuni. Achete-les en janvier et cours avec 
  au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 3 : enseigner a voix haute
 DTSTART;TZID=Europe/Paris:20260903T085500
@@ -284,6 +298,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 3
  our : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision
   espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260903T155000
@@ -297,6 +312,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - oral blanc du soir
 DTSTART;TZID=Europe/Paris:20260903T190000
@@ -311,6 +327,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nORAL BL
  ltat demontre A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 
  / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - ORAL BLANC a voix haute\, chronometre
 DTSTART;TZID=Europe/Paris:20260904T154000
@@ -325,6 +342,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nORAL BL
  ltat demontre A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 
  / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260904T203000
@@ -339,6 +357,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 1)\n\n30 a 35 min de footing facile.\
   du mercredi. Tu dois pouvoir parler en courant.\n\nC'est la seance qui 
  soutient tout le reste\, et la plus facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20260906T180000
@@ -352,6 +371,7 @@ DESCRIPTION:Trois questions : oral quotidien fait 5 fois ? chapitre-cible
  ulture\, puis francais\, puis ADS\, puis info - jamais les maths ni le s
  port).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Rattrapage : chapitre 0\, vocabulaire et notations
 DTSTART;VALUE=DATE:20260907
@@ -363,6 +383,7 @@ DESCRIPTION:Deschamps\, Maths MPSI-MP2I Tout-en-un. Applique les 3 passes
  \, et saute ce que tu maitrises deja : le carnet d'erreurs te dira quoi.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:TESTS SPORT - point de depart
 DTSTART;VALUE=DATE:20260907
@@ -378,6 +399,7 @@ DESCRIPTION:Cette semaine\, sur trois jours differents :\n- Lundi : TEST
  .
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260907T083000
@@ -392,6 +414,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 1
   A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 / J+7 / J+30.
   Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260907T184000
@@ -405,6 +428,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260907T203000
@@ -424,6 +448,7 @@ DESCRIPTION:SEANCE 1000 m - developpement de la VMA (phase 1)\n\nTON ALLU
  a 4'17/km. Le vrai chiffre recalibre toutes les allures ci-dessus. Je pa
  rierais sur 3'50-3'55\, peut-etre mieux si ton 4 km n'etait pas a fond.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260908T141000
@@ -438,6 +463,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 1
   A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 / J+7 / J+30.
   Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260908T192500
@@ -451,6 +477,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20260908T170000
@@ -491,6 +518,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  IN 17h30-18h45. La piscine ferme a 19h le mardi et les bassins sont evac
  ues a 18h45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - revision espacee + oral du jour
 DTSTART;TZID=Europe/Paris:20260909T083000
@@ -504,6 +532,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nREVISIO
  un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision espac
  ee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260909T093000
@@ -517,6 +546,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 2 : exercices
 DTSTART;TZID=Europe/Paris:20260909T170000
@@ -530,6 +560,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 2
  our : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision
   espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20260909T183000
@@ -539,6 +570,7 @@ UID:c76925d6a8656156a696e857dfc4c9dd@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260909T203000
@@ -565,6 +597,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 1)\n\nTON REPERE : 13"32 (11 pt
   soit plus que tout le reste reuni. Achete-les en janvier et cours avec 
  au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 3 : enseigner a voix haute
 DTSTART;TZID=Europe/Paris:20260910T085500
@@ -578,6 +611,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nPASSE 3
  our : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision
   espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - oral blanc du soir
 DTSTART;TZID=Europe/Paris:20260910T190000
@@ -592,6 +626,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nORAL BL
  ltat demontre A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 
  / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - ORAL BLANC a voix haute\, chronometre
 DTSTART;TZID=Europe/Paris:20260911T141000
@@ -606,6 +641,7 @@ DESCRIPTION:Rattrapage : chapitre 0\, vocabulaire et notations\n\nORAL BL
  ltat demontre A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 
  / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260911T180000
@@ -619,6 +655,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260911T203000
@@ -633,6 +670,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 1)\n\n30 a 35 min de footing facile.\
   du mercredi. Tu dois pouvoir parler en courant.\n\nC'est la seance qui 
  soutient tout le reste\, et la plus facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20260913T180000
@@ -646,6 +684,7 @@ DESCRIPTION:Trois questions : oral quotidien fait 5 fois ? chapitre-cible
  ulture\, puis francais\, puis ADS\, puis info - jamais les maths ni le s
  port).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Logique et raisonnement | Ensembles\, applications\
  , relations
@@ -658,6 +697,7 @@ DESCRIPTION:Deschamps\, Maths MPSI-MP2I Tout-en-un. Applique les 3 passes
  \, et saute ce que tu maitrises deja : le carnet d'erreurs te dira quoi.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260914T080000
@@ -672,6 +712,7 @@ DESCRIPTION:Logique et raisonnement | Ensembles\, applications\, relation
  tat demontre A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 /
   J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260914T185000
@@ -685,6 +726,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260914T203000
@@ -701,6 +743,7 @@ DESCRIPTION:SEANCE 1000 m - developpement de la VMA (phase 1)\n\nTON ALLU
  \n- ou 6 x 300 m en 1'07\, recup 1 min 30\n\nRetour au calme : 8 min fac
  ile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260915T140000
@@ -715,6 +758,7 @@ DESCRIPTION:Logique et raisonnement | Ensembles\, applications\, relation
  tat demontre A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 /
   J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20260915T170000
@@ -755,6 +799,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  IN 17h30-18h45. La piscine ferme a 19h le mardi et les bassins sont evac
  ues a 18h45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - revision espacee + oral du jour
 DTSTART;TZID=Europe/Paris:20260916T080000
@@ -768,6 +813,7 @@ DESCRIPTION:Logique et raisonnement | Ensembles\, applications\, relation
  s du jour : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Re
  vision espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260916T090000
@@ -781,6 +827,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Python : l'annexe limitative (exercices)
 DTSTART;TZID=Europe/Paris:20260916T105000
@@ -819,6 +866,7 @@ DESCRIPTION:SEMAINE 1 - Python : l'annexe limitative\n\nDANS LE LIVRE : B
  T sur le programme que tu declares\, donc aussi sur tes cours de L1-L2 (
  C\, programmation fonctionnelle\, structures de donnees).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 2 : exercices
 DTSTART;TZID=Europe/Paris:20260916T154000
@@ -832,6 +880,7 @@ DESCRIPTION:Logique et raisonnement | Ensembles\, applications\, relation
  eflexes du jour : un resultat demontre A VOIX HAUTE\, debout\, chronomet
  re. Revision espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20260916T183000
@@ -841,6 +890,7 @@ UID:9dd87449b9f18f5452358e67847328e8@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260916T203000
@@ -867,6 +917,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 1)\n\nTON REPERE : 13"32 (11 pt
   soit plus que tout le reste reuni. Achete-les en janvier et cours avec 
  au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 3 : enseigner a voix haute
 DTSTART;TZID=Europe/Paris:20260917T085500
@@ -880,6 +931,7 @@ DESCRIPTION:Logique et raisonnement | Ensembles\, applications\, relation
  eflexes du jour : un resultat demontre A VOIX HAUTE\, debout\, chronomet
  re. Revision espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Python : l'annexe limitative (oral blanc)
 DTSTART;TZID=Europe/Paris:20260917T103500
@@ -920,6 +972,7 @@ DESCRIPTION:SEMAINE 1 - Python : l'annexe limitative\n\nDANS LE LIVRE : B
   ET sur le programme que tu declares\, donc aussi sur tes cours de L1-L2
   (C\, programmation fonctionnelle\, structures de donnees).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - oral blanc du soir
 DTSTART;TZID=Europe/Paris:20260917T171000
@@ -934,6 +987,7 @@ DESCRIPTION:Logique et raisonnement | Ensembles\, applications\, relation
  ur : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision 
  espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Temps du present
 DTSTART;TZID=Europe/Paris:20260918T080000
@@ -949,6 +1003,7 @@ DESCRIPTION:Present simple vs present continu : le piege numero un pour u
  e / for / already / yet / just).\n\nDouble usage : preparation Bristol +
   epreuve (coeff 3).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - ORAL BLANC a voix haute\, chronometre
 DTSTART;TZID=Europe/Paris:20260918T140000
@@ -963,6 +1018,7 @@ DESCRIPTION:Logique et raisonnement | Ensembles\, applications\, relation
  ur : un resultat demontre A VOIX HAUTE\, debout\, chronometre. Revision 
  espacee J+1 / J+7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Panorama des mouvements litteraires
 DTSTART;TZID=Europe/Paris:20260918T161000
@@ -977,6 +1033,7 @@ DESCRIPTION:Humanisme\, baroque\, classicisme\, Lumieres\, romantisme\, r
   10-12 min\, puis entretien. Evite L'Etranger et Candide : trop attendus
   pour etre valorises.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260918T175000
@@ -990,6 +1047,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260918T203000
@@ -1004,6 +1062,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 1)\n\n30 a 35 min de footing facile.\
   du mercredi. Tu dois pouvoir parler en courant.\n\nC'est la seance qui 
  soutient tout le reste\, et la plus facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20260920T180000
@@ -1017,6 +1076,7 @@ DESCRIPTION:Trois questions : oral quotidien fait 5 fois ? chapitre-cible
  ulture\, puis francais\, puis ADS\, puis info - jamais les maths ni le s
  port).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Fonctions numeriques | Calculs algebriques et trigo
  nometrie
@@ -1029,6 +1089,7 @@ DESCRIPTION:Deschamps\, Maths MPSI-MP2I Tout-en-un. Applique les 3 passes
  \, et saute ce que tu maitrises deja : le carnet d'erreurs te dira quoi.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260921T080000
@@ -1043,6 +1104,7 @@ DESCRIPTION:Fonctions numeriques | Calculs algebriques et trigonometrie\n
   demontre A VOIX HAUTE\, debout\, chronometre. Revision espacee J+1 / J+
  7 / J+30. Toute erreur va au carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Specification\, terminaison\, correction\, complex
  ite (cours + implementation)
@@ -1077,6 +1139,7 @@ DESCRIPTION:SEMAINE 2 - Specification\, terminaison\, correction\, comple
   donc aussi sur tes cours de L1-L2 (C\, programmation fonctionnelle\, st
  ructures de donnees).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260921T185000
@@ -1090,6 +1153,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260921T203000
@@ -1106,6 +1170,7 @@ DESCRIPTION:SEANCE 1000 m - developpement de la VMA (phase 1)\n\nTON ALLU
  \n- ou 6 x 300 m en 1'07\, recup 1 min 30\n\nRetour au calme : 8 min fac
  ile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 1 : reconstruire les demonstrations
 DTSTART;TZID=Europe/Paris:20260922T140000
@@ -1147,6 +1212,7 @@ DESCRIPTION:Fonctions numeriques | Calculs algebriques et trigonometrie\n
   corrige\, comprends\, et le lendemain refais-le de zero.\nToute erreur 
  va au carnet\, avec la date. Elle se refait a J+2.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20260922T170000
@@ -1187,6 +1253,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  IN 17h30-18h45. La piscine ferme a 19h le mardi et les bassins sont evac
  ues a 18h45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - revision espacee + oral du jour
 DTSTART;TZID=Europe/Paris:20260923T080000
@@ -1225,6 +1292,7 @@ DESCRIPTION:Fonctions numeriques | Calculs algebriques et trigonometrie\n
  delai : corrige\, comprends\, et le lendemain refais-le de zero.\nToute 
  erreur va au carnet\, avec la date. Elle se refait a J+2.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260923T090000
@@ -1238,6 +1306,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20260923T183000
@@ -1247,6 +1316,7 @@ UID:2bae1f208671cea505a532c768b73dd3@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260923T203000
@@ -1273,6 +1343,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 1)\n\nTON REPERE : 13"32 (11 pt
   soit plus que tout le reste reuni. Achete-les en janvier et cours avec 
  au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - passe 3 : enseigner a voix haute
 DTSTART;TZID=Europe/Paris:20260924T085500
@@ -1301,6 +1372,7 @@ DESCRIPTION:Fonctions numeriques | Calculs algebriques et trigonometrie\n
  i : corrige\, comprends\, et le lendemain refais-le de zero.\nToute erre
  ur va au carnet\, avec la date. Elle se refait a J+2.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Specification\, terminaison\, correction\, complex
  ite (1re seance : cours + preuves)
@@ -1357,6 +1429,7 @@ DESCRIPTION:SEMAINE 2 - Specification\, terminaison\, correction\, comple
   de zero.\nToute erreur va au carnet\, avec la date. Elle se refait a J+
  2.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - La methode scientifique : Popper 
  et la refutabilite
@@ -1402,6 +1475,7 @@ DESCRIPTION:La methode scientifique : Popper et la refutabilite\nTheme le
   ce que tu n'as pas su lire. A cette epreuve\, ce qui n'est pas prononce
   n'existe pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - oral blanc du soir
 DTSTART;TZID=Europe/Paris:20260924T184000
@@ -1430,6 +1504,7 @@ DESCRIPTION:Fonctions numeriques | Calculs algebriques et trigonometrie\n
   refais-le de zero.\nToute erreur va au carnet\, avec la date. Elle se r
  efait a J+2.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Temps du passe
 DTSTART;TZID=Europe/Paris:20260925T080000
@@ -1461,6 +1536,7 @@ DESCRIPTION:Temps du passe. Coefficient 3.\n\nCONTRAT DU JOUR\nFin de sea
  tu ne les entends pas. C'est le seul moyen de te relire en anglais parle
  \, et c'est en anglais parle que tu seras note.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - ORAL BLANC a voix haute\, chronometre
 DTSTART;TZID=Europe/Paris:20260925T140000
@@ -1491,6 +1567,7 @@ DESCRIPTION:Fonctions numeriques | Calculs algebriques et trigonometrie\n
  e ce delai : corrige\, comprends\, et le lendemain refais-le de zero.\nT
  oute erreur va au carnet\, avec la date. Elle se refait a J+2.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Baroque et classicisme
 DTSTART;TZID=Europe/Paris:20260925T161000
@@ -1529,6 +1606,7 @@ DESCRIPTION:Baroque et classicisme. Coefficient 3.\nDeux esthetiques oppo
  recite un cours. Un candidat qui montre que la frontiere est construite 
  a lu.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260925T175000
@@ -1542,6 +1620,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260925T203000
@@ -1556,6 +1635,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 1)\n\n30 a 35 min de footing facile.\
   du mercredi. Tu dois pouvoir parler en courant.\n\nC'est la seance qui 
  soutient tout le reste\, et la plus facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20260927T180000
@@ -1578,6 +1658,7 @@ DESCRIPTION:Trois questions : oral quotidien fait 5 fois ? chapitre-cible
  mmes\, binome\, pivot. Info : recherche et dichotomie. Francais : nouvel
  le methode\, premier resume vendredi.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : profond ch. 3 (II-IV\, cloture) | outil ch. 4 (I-II
  I)
@@ -1596,6 +1677,7 @@ DESCRIPTION:SEMAINE : profond ch. 3 Fonctions numeriques (II-IV\, cloture
  revues : c'est ce compteur qui recale le plan.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Outil ch. 4 (I) : sommes\, changement d'indice\, telescop
  age
@@ -1626,6 +1708,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 3 (sections II a IV\, clotu
  econdes.\n\nA ne regarder qu'apres : S2 = n / (n + 1) \; S4 = (n + 1) / 
  (2n) \; S5 = n (n + 1) (n + 2) / 6.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Recherche et dichotomie (cours + implementation)
 DTSTART;TZID=Europe/Paris:20260928T171000
@@ -1666,6 +1749,7 @@ DESCRIPTION:SEMAINE 3 - Recherche et dichotomie. Beury ch. 4\, p. 51-58.
  .\n\nSocle officiel : programme d'informatique commune MP PC PSI PT (202
  1)\, plus le programme que tu declares.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20260928T185000
@@ -1679,6 +1763,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260928T203000
@@ -1695,6 +1780,7 @@ DESCRIPTION:SEANCE 1000 m - developpement de la VMA (phase 1)\n\nTON ALLU
  \n- ou 6 x 300 m en 1'07\, recup 1 min 30\n\nRetour au calme : 8 min fac
  ile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 3 (II) : fonctions reelles de la variable ree
  lle
@@ -1738,6 +1824,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 3 (sections II a IV\, clotu
  ntroles sur chaque preuve : chaque hypothese a-t-elle servi ? Ai-je ecri
  t quelque chose qui contredit ce que je sais deja ?
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20260929T170000
@@ -1778,6 +1865,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  IN 17h30-18h45. La piscine ferme a 19h le mardi et les bassins sont evac
  ues a 18h45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 3 (III) : derivation\, les preuves a savoir f
  aire
@@ -1812,6 +1900,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 3 (sections II a IV\, clotu
  iser.\nDeux controles sur chaque preuve : chaque hypothese a-t-elle serv
  i ? Ai-je ecrit quelque chose qui contredit ce que je sais deja ?
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20260930T183000
@@ -1821,6 +1910,7 @@ UID:6fd904a09b02d161053566d01ed4d562@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20260930T203000
@@ -1847,6 +1937,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 1)\n\nTON REPERE : 13"32 (11 pt
   soit plus que tout le reste reuni. Achete-les en janvier et cours avec 
  au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 3 (IV) : variations d'une fonction sur un int
  ervalle
@@ -1881,6 +1972,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 3 (sections II a IV\, clotu
  se a-t-elle servi ? Ai-je ecrit quelque chose qui contredit ce que je sa
  is deja ?
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Recherche et dichotomie (oral blanc)
 DTSTART;TZID=Europe/Paris:20261001T112000
@@ -1906,6 +1998,7 @@ DESCRIPTION:ORAL BLANC D'INFO - format jour J\, debout\, a voix haute. 50
   Le moment ou tu t'es tu\, un tic de langage\, une etape ecrite sans etr
  e dite.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Futur et hypothese
 DTSTART;TZID=Europe/Paris:20261002T080000
@@ -1936,6 +2029,7 @@ DESCRIPTION:Futur et hypothese. Coefficient 3.\n\nCONTRAT DU JOUR\nFin de
  une seule fois\, en corrigeant ce que tu as entendu. L'ecart entre les d
  eux prises est ce que tu as reellement appris aujourd'hui.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc format jury (2 exercices) + outil ch. 4 (II-II
  I)
@@ -1971,6 +2065,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 3 (sections II a IV\, clotu
   sur chaque exercice. Le jury annonce deux exercices en 50 min : l'ecart
   entre ton temps et 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Le resume (1) : methode\, inventaire honnete\, premier
   resume
@@ -2031,6 +2126,7 @@ DESCRIPTION:CE QUI CHANGE EN FRANCAIS\, a partir d'aujourd'hui\nDeux chan
  a reecoute. Le jury cite 'au final'\, 'positionner'\, 'au jour d'aujourd
  'hui'\, 'ceci dit'\, 'solutionner'\, et les anglicismes.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261002T175000
@@ -2044,6 +2140,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261002T203000
@@ -2058,6 +2155,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 1)\n\n30 a 35 min de footing facile.\
   du mercredi. Tu dois pouvoir parler en courant.\n\nC'est la seance qui 
  soutient tout le reste\, et la plus facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261004T180000
@@ -2079,6 +2177,7 @@ DESCRIPTION:LE COMPTE DE LA SEMAINE - ecris les chiffres\, ne les estime
   reel.\n\nSEMAINE PROCHAINE : profond ch. 9\, nombres reels et suites | 
  outil ch. 4 (trigonometrie) puis ch. 5 (complexes). Info : recursivite.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : reports (cloture ch. 3\, ch. 4 II-III)\, profond ch
  . 9 (I-III) | outil ch. 4 (IV)
@@ -2098,6 +2197,7 @@ DESCRIPTION:SEMAINE : reports d'abord : cloture du ch. 3\, oral blanc\, c
  t ce compteur qui recale le plan.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Cloture du ch. 3 (1) : l'enseigner\, puis ln x <= x - 1
 DTSTART;TZID=Europe/Paris:20261005T080000
@@ -2122,6 +2222,7 @@ DESCRIPTION:THEME DE LA SEMAINE : reports d'abord (cloture du ch. 3\, ora
  me.\n\n08h45-08h50 CARNET : le point ou tu as hesite en enseignant. C'es
  t le vrai resultat de la seance.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Recursivite (cours + implementation)
 DTSTART;TZID=Europe/Paris:20261005T171000
@@ -2151,6 +2252,7 @@ DESCRIPTION:SEMAINE 4 - Recursivite. Beury ch. 7\, p. 79-96. Deux reports
  forte. Puis carnet.\n\nLe jury prefere le raisonnement a la syntaxe : la
   terminaison et la correction comptent plus que le code.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261005T185000
@@ -2164,6 +2266,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261005T203000
@@ -2180,6 +2283,7 @@ DESCRIPTION:SEANCE 1000 m - developpement de la VMA (phase 1)\n\nTON ALLU
  \n- ou 6 x 300 m en 1'07\, recup 1 min 30\n\nRetour au calme : 8 min fac
  ile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Cloture du ch. 3 (2) + profond ch. 9 (I) : l'ensemble des
   nombres reels
@@ -2222,6 +2326,7 @@ DESCRIPTION:THEME DE LA SEMAINE : reports d'abord (cloture du ch. 3\, ora
  ypothese a-t-elle servi ? Ai-je ecrit quelque chose qui contredit ce que
   je sais deja ?
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261006T170000
@@ -2262,6 +2367,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  IN 17h30-18h45. La piscine ferme a 19h le mardi et les bassins sont evac
  ues a 18h45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (II) : generalites sur les suites reelles
 DTSTART;TZID=Europe/Paris:20261007T080000
@@ -2284,6 +2390,7 @@ DESCRIPTION:THEME DE LA SEMAINE : reports d'abord (cloture du ch. 3\, ora
   lundi soir en info\, avec les tours de Hanoi.\n\n08h45-08h50 CLOTURE : 
  debout\, 3 min\, R1 et sa preuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261007T090000
@@ -2297,6 +2404,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20261007T183000
@@ -2306,6 +2414,7 @@ UID:1b1c314ca3de9490a1d327bd245b4637@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261007T203000
@@ -2332,6 +2441,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 1)\n\nTON REPERE : 13"32 (11 pt
   soit plus que tout le reste reuni. Achete-les en janvier et cours avec 
  au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (III) : la limite d'une suite\, la definiti
  on
@@ -2355,6 +2465,7 @@ DESCRIPTION:THEME DE LA SEMAINE : reports d'abord (cloture du ch. 3\, ora
  avec une inegalite stricte ?\n\n09h35-09h40 CLOTURE : debout\, 3 min\, R
  2.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Recursivite (oral blanc)
 DTSTART;TZID=Europe/Paris:20261008T095000
@@ -2383,6 +2494,7 @@ DESCRIPTION:ORAL BLANC D'INFO - 2 h\, debout\, a voix haute. Les question
  n tic de langage\, une etape ecrite sans etre dite.\n\n11h35-11h50 Marge
   et carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Qu'est-ce qu'un ingenieur ? Scien
  ce\, technique\, societe
@@ -2425,6 +2537,7 @@ DESCRIPTION:Qu'est-ce qu'un ingenieur ? Science\, technique\, societe. Co
  courcis ici : la seance vise le contenu. Le format complet viendra dans 
  les seances de repetition.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (III\, fin) + outil ch. 4 (IV) : trigonomet
  rie
@@ -2463,6 +2576,7 @@ DESCRIPTION:THEME DE LA SEMAINE : reports d'abord (cloture du ch. 3\, ora
  ser.\nDeux controles sur chaque preuve : chaque hypothese a-t-elle servi
   ? Ai-je ecrit quelque chose qui contredit ce que je sais deja ?
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Futur et hypothese (report de vendredi dernier)
 DTSTART;TZID=Europe/Paris:20261009T080000
@@ -2495,6 +2609,7 @@ DESCRIPTION:REPORT DE VENDREDI DERNIER\, a l'identique. Les modaux passen
  art entre les deux prises est ce que tu as reellement appris aujourd'hui
  .
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc format jury (2 exercices) + outil ch. 4 (II-II
  I)
@@ -2531,6 +2646,7 @@ DESCRIPTION:THEME DE LA SEMAINE : reports d'abord (cloture du ch. 3\, ora
   reel sur chaque exercice. Le jury annonce deux exercices en 50 min : l'
  ecart entre ton temps et 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Le resume (1) : methode\, inventaire honnete\, premier
   resume
@@ -2594,6 +2710,7 @@ DESCRIPTION:REPORT DE VENDREDI DERNIER. Tout le programme de francais gli
  \, 'au jour d'aujourd'hui'\, 'ceci dit'\, 'solutionner'\, et les anglici
  smes.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261009T175000
@@ -2607,6 +2724,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261009T203000
@@ -2621,6 +2739,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 1)\n\n30 a 35 min de footing facile.\
   du mercredi. Tu dois pouvoir parler en courant.\n\nC'est la seance qui 
  soutient tout le reste\, et la plus facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261011T180000
@@ -2643,6 +2762,7 @@ DESCRIPTION:LE COMPTE DE LA SEMAINE - ecris les chiffres\, ne les estime
  me reel. Donne-moi ces chiffres ce soir : je recale la suite du plan des
  sus.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : profond ch. 9 (IV-VII\, debut VIII) | outil ch. 5 (
  debut)
@@ -2661,6 +2781,7 @@ DESCRIPTION:SEMAINE : profond ch. 9 Nombres reels\, suites (IV-VII\, debu
  t ce compteur qui recale le plan.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (IV) : operations sur les limites
 DTSTART;TZID=Europe/Paris:20261012T080000
@@ -2688,6 +2809,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (IV a VII\, debut VIII) |
  : debout\, 5 min\, R2 en entier.\n\n08h45-08h50 CARNET : l'etape ou tu a
  s hesite.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Tris (cours + implementation)
 DTSTART;TZID=Europe/Paris:20261012T171000
@@ -2719,6 +2841,7 @@ DESCRIPTION:SEMAINE 5 - Tris. Beury ch. 10\, p. 117-142 : selection p. 11
  ere le raisonnement a la syntaxe : l'invariant et la complexite comptent
   plus que le code.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261012T185000
@@ -2732,6 +2855,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261012T203000
@@ -2748,6 +2872,7 @@ DESCRIPTION:SEANCE 1000 m - developpement de la VMA (phase 1)\n\nTON ALLU
  \n- ou 6 x 300 m en 1'07\, recup 1 min 30\n\nRetour au calme : 8 min fac
  ile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (IV fin\, V) : encadrement\, limite monoton
  e\, suites adjacentes
@@ -2792,6 +2917,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (IV a VII\, debut VIII) |
  ese a-t-elle servi ? Ai-je ecrit quelque chose qui contredit ce que je s
  ais deja ?
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261013T170000
@@ -2832,6 +2958,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  IN 17h30-18h45. La piscine ferme a 19h le mardi et les bassins sont evac
  ues a 18h45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (V-VI) : Bolzano-Weierstrass\, caracterisat
  ions sequentielles
@@ -2860,6 +2987,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (IV a VII\, debut VIII) |
  ssants. Conclus avec R7 de mardi et l'encadrement.\n\n08h40-08h45 CLOTUR
  E : debout\, 5 min\, R3.\n\n08h45-08h50 CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261014T090000
@@ -2873,6 +3001,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Tris (exercices)
 DTSTART;TZID=Europe/Paris:20261014T105000
@@ -2905,6 +3034,7 @@ DESCRIPTION:SEMAINE 5 - Tris\, exercices. Enonces autosuffisants : le liv
  rer que log2(n!) >= (n/2) log2(n/2).\n\n11h45-11h50 CARNET : la question
   ou tu as ecrit sans pouvoir justifier.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20261014T183000
@@ -2914,6 +3044,7 @@ UID:32670f85990f3e0d013348c51a875e17@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261014T203000
@@ -2940,6 +3071,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 1)\n\nTON REPERE : 13"32 (11 pt
   soit plus que tout le reste reuni. Achete-les en janvier et cours avec 
  au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (VII) : suites complexes
 DTSTART;TZID=Europe/Paris:20261015T094000
@@ -2968,6 +3100,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (IV a VII\, debut VIII) |
  a meme preuve\, et dis ce qui change.\n\n10h55-11h05 CLOTURE : debout\, 
  5 min\, l'exercice 1 en entier\, comme a l'oral.\n\n11h05-11h10 CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Tris (oral blanc)
 DTSTART;TZID=Europe/Paris:20261015T112000
@@ -2993,6 +3126,7 @@ DESCRIPTION:ORAL BLANC D'INFO - tris. 50 min de questions\, debout\, a vo
  rois observations. Le moment ou tu t'es tu\, un tic de langage\, une eta
  pe ecrite sans etre dite.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 1
 DTSTART;VALUE=DATE:20261016
@@ -3009,6 +3143,7 @@ DESCRIPTION:Deschamps\, selon le plan : ch. 3 clos \; ch. 9 jusqu'a la se
   bilan du dimanche tient a jour.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Modaux
 DTSTART;TZID=Europe/Paris:20261016T080000
@@ -3043,6 +3178,7 @@ DESCRIPTION:Modaux. Coefficient 3\, et le semestre a Bristol.\n\nCONTRAT
  as entendu. L'ecart entre les deux prises est ce que tu as reellement ap
  pris aujourd'hui.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc format jury (2 exercices) + outil ch. 5 (I)
 DTSTART;TZID=Europe/Paris:20261016T140000
@@ -3085,6 +3221,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (IV a VII\, debut VIII) |
  arder qu'apres : C1 donne (1 + i)^10 = 32 i \; C6 donne cos(nx/2) sin((n
  +1)x/2) / sin(x/2).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus (1) : deux tableaux\, regardes en detail
 DTSTART;TZID=Europe/Paris:20261016T161000
@@ -3129,6 +3266,7 @@ DESCRIPTION:Deux tableaux\, pas un de plus\, regardes en detail. Le jury
  tee sans l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien le verifie
  .
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261016T175000
@@ -3142,6 +3280,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261016T203000
@@ -3156,6 +3295,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 1)\n\n30 a 35 min de footing facile.\
   du mercredi. Tu dois pouvoir parler en courant.\n\nC'est la seance qui 
  soutient tout le reste\, et la plus facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261018T180000
@@ -3179,6 +3319,7 @@ DESCRIPTION:LE COMPTE DE LA SEMAINE - ecris les chiffres\, ne les estime
   semaines qui viennent\, avec leurs dates. Je deplace les seances autour
  \, au lieu de les perdre.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : profond ch. 9 (VIII\, cloture)\, ch. 10 (debut I) |
   outil ch. 5 (I-III)
@@ -3198,6 +3339,7 @@ DESCRIPTION:SEMAINE : profond ch. 9 Nombres reels\, suites (VIII en entie
   puis 6 a 8 calculs courts \; rien a redemontrer.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - non faite (absorbee par la semaine)
 DTSTART;TZID=Europe/Paris:20261019T080000
@@ -3208,6 +3350,7 @@ SEQUENCE:22
 DESCRIPTION:NON FAITE (lundi 19/10). Son contenu est absorbe par la semai
  ne : rien a rattraper.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - non faite (cours decale a mercredi)
 DTSTART;TZID=Europe/Paris:20261019T171000
@@ -3219,6 +3362,7 @@ DESCRIPTION:NON FAITE (lundi 19/10). Le cours sur les gloutons passe merc
  redi 10h50\, a la place des exercices \; jeudi reunit exercices et oral 
  blanc.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261019T185000
@@ -3232,6 +3376,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261019T203000
@@ -3247,6 +3392,7 @@ DESCRIPTION:SEANCE 1000 m - allure specifique (phase 2)\n\nTON ALLURE DE
  3 x 600 m en 2'12\, recup 2 min 30\n- ou 8 x 200 m en 42 s\, recup 45 s\
  n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (VIII\, debut) : suites recurrentes
 DTSTART;TZID=Europe/Paris:20261020T110000
@@ -3273,6 +3419,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (VIII\, cloture)\, ch. 10
  tion de n\, puis montrer que F(n+1) / F(n) -> (1 + racine(5)) / 2.\n\n12
  h10-12h15 CLOTURE : debout\, 5 min\, R1.\n12h15-12h20 CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261020T094000
@@ -3286,6 +3433,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - L'expose (1) : de la phrase du texte a la problematiqu
  e et au plan
@@ -3322,6 +3470,7 @@ DESCRIPTION:L'expose (1) : de la phrase du texte a la problematique et au
   aucune oeuvre citee sans l'avoir lue ou vue. Le jury l'ecrit\, et l'ent
  retien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Outil ch. 5 (I) : nombres complexes
 DTSTART;TZID=Europe/Paris:20261020T154000
@@ -3345,6 +3494,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (VIII\, cloture)\, ch. 10
  = 1 + i.\n\nA ne regarder qu'apres : (1 + i)^10 = 32 i \; C6 = cos(nx/2)
   sin((n+1)x/2) / sin(x/2).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261020T170000
@@ -3385,6 +3535,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (VIII\, fin) : etudier une suite recurrente
 DTSTART;TZID=Europe/Paris:20261021T080000
@@ -3405,6 +3556,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (VIII\, cloture)\, ch. 10
  r tout n\, que u est croissante\, puis trouver sa limite.\n\n08h45-08h50
   CLOTURE : debout\, l'exercice en 3 min.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261021T090000
@@ -3418,6 +3570,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Algorithmes gloutons (cours)
 DTSTART;TZID=Europe/Paris:20261021T105000
@@ -3440,6 +3593,7 @@ DESCRIPTION:SEMAINE 6 - Algorithmes gloutons : le cours\, decale de lundi
  e d'abord' ne marche pas ? Un contre-exemple a 3 activites.\n\n11h45-11h
  50 CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Exercices ch. 9 (VIII) + outil ch. 5 (II)
 DTSTART;TZID=Europe/Paris:20261021T154000
@@ -3463,6 +3617,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (VIII\, cloture)\, ch. 10
  )^n) / 3 \; C8 +/-(2 - i) \; C9 1 + i et 2 - i \; C10 racine(3) + i\, -r
  acine(3) + i\, -2i.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20261021T183000
@@ -3472,6 +3627,7 @@ UID:2d675ea0229852d8ba0f678b33ddaaf1@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261021T203000
@@ -3498,6 +3654,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 2)\n\nTON REPERE : 13"32 (11 pt
  ntes : environ 1 seconde de gain\, soit plus que tout le reste reuni. Ac
  hete-les en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Cloture du ch. 9 : l'enseigner
 DTSTART;TZID=Europe/Paris:20261022T085500
@@ -3519,6 +3676,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (VIII\, cloture)\, ch. 10
  n09h35-09h40 CARNET : la ou tu t'es tu en enseignant. La section III res
  te au rattrapage du 26/10.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Algorithmes gloutons (exercices + oral blanc)
 DTSTART;TZID=Europe/Paris:20261022T095000
@@ -3543,6 +3701,7 @@ DESCRIPTION:SEMAINE 6 - Algorithmes gloutons : exercices puis oral blanc.
  me exemple.\n  BILAN : trois observations. Le moment ou tu t'es tu\, un 
  tic de langage\, une etape ecrite sans etre dite.\n\n11h40-11h50 CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Climat : mecanismes\, chiffres\, 
  controverses
@@ -3573,6 +3732,7 @@ DESCRIPTION:Climat : mecanismes\, chiffres\, controverses. Coefficient 4.
  n10 min - MARGE.\n\nREGLE : un chiffre que tu n'as pas verifie ne va pas
   sur la fiche.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 10 (I\, debut) : limite d'une fonction en un 
  point
@@ -3608,6 +3768,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (VIII\, cloture)\, ch. 10
  haque hypothese a-t-elle servi ? Ai-je ecrit quelque chose qui contredit
   ce que je sais deja ?
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Voix passive et causatif
 DTSTART;TZID=Europe/Paris:20261023T080000
@@ -3633,6 +3794,7 @@ DESCRIPTION:Voix passive et causatif. Coefficient 3\, et le semestre a Br
   et COMPTE tes fautes de passif et de causatif.\n\n10 min - REFAIRE : le
  s memes deux minutes\, une seule fois\, en corrigeant.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc format jury (2 exercices) + outil ch. 5 (III)
 DTSTART;TZID=Europe/Paris:20261023T140000
@@ -3668,6 +3830,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (VIII\, cloture)\, ch. 10
  l de chaque exercice. L'ecart avec 25 min est ce qu'il te reste a gagner
  .
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus (2) : La Boetie\, Discours de la servitude volo
  ntaire (1re moitie)
@@ -3697,6 +3860,7 @@ DESCRIPTION:Corpus (2) : La Boetie\, Discours de la servitude volontaire\
  s.\nREGLE DU CORPUS : aucune oeuvre citee sans l'avoir lue ou vue. Le ju
  ry l'ecrit\, et l'entretien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261023T175000
@@ -3710,6 +3874,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261023T203000
@@ -3725,6 +3890,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 2)\n\n40 a 45 min\, dont 2 x 8 min a
  r en courant.\n\nC'est la seance qui soutient tout le reste\, et la plus
   facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261025T180000
@@ -3745,6 +3911,7 @@ DESCRIPTION:LE COMPTE DE LA SEMAINE - ecris les chiffres\, ne les estime
  s-moi ce soir comment tu veux la repartir : je construis la semaine du 2
  6/10 dessus.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:VACANCES DE TOUSSAINT - 10 h de revision\, 2 h chaque matin
 DTSTART;VALUE=DATE:20261026
@@ -3763,6 +3930,7 @@ DESCRIPTION:Nouveau rythme : 10 h de revision par semaine. Cette semaine\
  r du 2/11\, le calendrier sera reconstruit sur 10 h par semaine.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:TESTS SPORT - controle 1
 DTSTART;VALUE=DATE:20261026
@@ -3774,6 +3942,7 @@ DESCRIPTION:1000 m + planche 50 m + coups de bras par 25 m.\n\nReperes at
  tendus : 1000 m sous 3'45\, planche sous 1'25\, coups de bras en baisse.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (III) : la limite d'une suite (2 h)
 DTSTART;TZID=Europe/Paris:20261026T080000
@@ -3809,6 +3978,7 @@ DESCRIPTION:SEMAINE DE LA TOUSSAINT - 10 h de revision : 2 h chaque matin
   ? Ai-je ecrit quelque chose qui contredit ce que je sais deja ?\n\nLes 
  10 dernieres minutes sont de la marge.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261026T203000
@@ -3824,6 +3994,7 @@ DESCRIPTION:SEANCE 1000 m - allure specifique (phase 2)\n\nTON ALLURE DE
  3 x 600 m en 2'12\, recup 2 min 30\n- ou 8 x 200 m en 42 s\, recup 45 s\
  n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (VIII\, debut) : suites recurrentes\, par F
  ibonacci (2 h)
@@ -3855,6 +4026,7 @@ DESCRIPTION:SEMAINE DE LA TOUSSAINT - 10 h de revision : 2 h chaque matin
  onotonie si f est croissante\, limite parmi les points fixes si f est co
  ntinue.\n\n5 min - CLOTURE : debout\, R1 en 5 min.\n\n10 min - CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261027T170000
@@ -3895,6 +4067,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Oral blanc recursivite (2 h)
 DTSTART;TZID=Europe/Paris:20261028T080000
@@ -3923,6 +4096,7 @@ DESCRIPTION:SEMAINE DE LA TOUSSAINT - 10 h de revision : 2 h chaque matin
  s. Le moment ou tu t'es tu\, un tic de langage\, une etape ecrite sans e
  tre dite.\n\n15 min - Marge et carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261028T203000
@@ -3949,6 +4123,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 2)\n\nTON REPERE : 13"32 (11 pt
  ntes : environ 1 seconde de gain\, soit plus que tout le reste reuni. Ac
  hete-les en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc format jury (2 exercices) + ch. 9 (VIII\, fin)
   (2 h)
@@ -3979,6 +4154,7 @@ DESCRIPTION:SEMAINE DE LA TOUSSAINT - 10 h de revision : 2 h chaque matin
  1/u(n+1) - 1/u(n)\, en deduire u(n) explicitement\, puis sa limite.\n\n1
  0 min - CARNET.\n\n5 min - MARGE.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Le resume (1) + carnet en attente (2 h)
 DTSTART;TZID=Europe/Paris:20261030T080000
@@ -4049,6 +4225,7 @@ DESCRIPTION:SEMAINE DE LA TOUSSAINT - 10 h de revision : 2 h chaque matin
   de la dichotomie recursive\, et la propriete P(n) des tours de Hanoi av
  ec sa recurrence.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261030T203000
@@ -4064,6 +4241,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 2)\n\n40 a 45 min\, dont 2 x 8 min a
  r en courant.\n\nC'est la seance qui soutient tout le reste\, et la plus
   facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 9 Nombres reels\, suites
 DTSTART;VALUE=DATE:20261102
@@ -4083,6 +4261,7 @@ DESCRIPTION:SEMAINE : ch. 9 Nombres reels\, suites (III\, VIII\, cloture)
  s seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (III\, 1) : la limite d'une suite\, la defi
  nition
@@ -4110,6 +4289,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 9 (III\, VIII\, cloture) + le premi
  une ligne du carnet + un oral debout de 5 min). C'est ce qui compte pour
   tes jours d'affilee.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Representation des nombres (cours)
 DTSTART;TZID=Europe/Paris:20261102T092000
@@ -4133,6 +4313,7 @@ DESCRIPTION:SEMAINE 7 - Representation des nombres. Pas de chapitre dans
   une seule tentative : debout\, 3 min\, le complement a deux comme a un 
  examinateur. Puis carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261102T171000
@@ -4146,6 +4327,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261102T203000
@@ -4161,6 +4343,7 @@ DESCRIPTION:SEANCE 1000 m - allure specifique (phase 2)\n\nTON ALLURE DE
  3 x 600 m en 2'12\, recup 2 min 30\n- ou 8 x 200 m en 42 s\, recup 45 s\
  n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (III\, 2) : inegalites\, limite infinie\, d
  eux exercices
@@ -4181,6 +4364,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 9 (III\, VIII\, cloture) + le premi
  ontrer qu'elle est constante a partir d'un certain rang.\n\n10h35-10h45 
  CLOTURE : debout\, E2 en 5 min.\n\n10h45-10h50 CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261103T140000
@@ -4194,6 +4378,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261103T170000
@@ -4234,6 +4419,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 9 (VIII) : suites recurrentes\, par Fibonacci
 DTSTART;TZID=Europe/Paris:20261104T111000
@@ -4257,6 +4443,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 9 (III\, VIII\, cloture) + le premi
   = racine(2 + u(n)). Calcule u(1)\, u(2)\, u(3)\, devine\, puis prouve :
   0 <= u(n) <= 2\, u croissante\, et sa limite.\n\n12h15-12h20 CARNET.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261104T154000
@@ -4270,6 +4457,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Representation des nombres (exercices)
 DTSTART;TZID=Europe/Paris:20261104T171000
@@ -4291,6 +4479,7 @@ DESCRIPTION:SEMAINE 7 - Representation des nombres : exercices. Enonces a
  MISE EN CONDITION : une des quatre questions\, tiree au hasard\, debout\
  , 5 min. Puis carnet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20261104T183000
@@ -4300,6 +4489,7 @@ UID:853644655494ef48aa1921738d31e081@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261104T203000
@@ -4326,6 +4516,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 2)\n\nTON REPERE : 13"32 (11 pt
  ntes : environ 1 seconde de gain\, soit plus que tout le reste reuni. Ac
  hete-les en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 2
 DTSTART;VALUE=DATE:20261106
@@ -4338,6 +4529,7 @@ DESCRIPTION:Plan a 10 h\, premiere semaine : ch. 9 clos (sections III et
  mps notes. Au moins 7 jours d'affilee a 20 min minimum. Carnet actif.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Premier oral blanc (2 exercices) + cloture du ch. 9
 DTSTART;TZID=Europe/Paris:20261106T154000
@@ -4368,6 +4560,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 9 (III\, VIII\, cloture) + le premi
  1/u(n+1) - 1/u(n)\, en deduire u(n)\, puis sa limite.\n\n17h30-17h40 CAR
  NET\, et les deux temps de l'oral blanc dans ton tracker.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Le resume (1) : methode\, inventaire honnete\, premier
   resume
@@ -4428,6 +4621,7 @@ DESCRIPTION:CE QUI CHANGE EN FRANCAIS\, a partir d'aujourd'hui\nDeux chan
  a reecoute. Le jury cite 'au final'\, 'positionner'\, 'au jour d'aujourd
  'hui'\, 'ceci dit'\, 'solutionner'\, et les anglicismes.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261106T140000
@@ -4441,6 +4635,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261106T203000
@@ -4456,6 +4651,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 2)\n\n40 a 45 min\, dont 2 x 8 min a
  r en courant.\n\nC'est la seance qui soutient tout le reste\, et la plus
   facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261108T180000
@@ -4473,6 +4669,7 @@ DESCRIPTION:LE COMPTE DE LA PREMIERE SEMAINE A 10 H - ecris les chiffres\
  __.\n\nEnvoie-moi ces chiffres ce soir : je construis la semaine du 9/11
   dessus.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 10 Limites et continuite (debut) | outil : ch. 
  4 Calculs algebriques (debut)
@@ -4494,6 +4691,7 @@ DESCRIPTION:SEMAINE : ch. 10 Limites et continuite (debut) | outil : ch.
  C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 10 (I\, 1) : la limite d'une fonction
 DTSTART;TZID=Europe/Paris:20261109T080000
@@ -4518,6 +4716,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 10 Limites et continuite (debut) +
  Montrer que x -> sin(1/x) n'a pas de limite en 0.\nAvant la premiere lig
  ne\, ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Piles\, files\, deques\, dictionnaires (cours + or
  al)
@@ -4570,6 +4769,7 @@ DESCRIPTION:PILES\, FILES\, DEQUES\, DICTIONNAIRES - cours puis oral au f
  u temps : passe a la suite et note au carnet.\nProgramme : ta L1-L2 ou l
  e socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261109T185000
@@ -4583,6 +4783,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261109T203000
@@ -4598,6 +4799,7 @@ DESCRIPTION:SEANCE 1000 m - allure specifique (phase 2)\n\nTON ALLURE DE
  3 x 600 m en 2'12\, recup 2 min 30\n- ou 8 x 200 m en 42 s\, recup 45 s\
  n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 10 (I\, 2) + outil ch. 4 (II-III) : binome\, 
  pivot
@@ -4633,6 +4835,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 10 Limites et continuite (debut) +
  l.\n\n12h10-12h20 CARNET.\n\nA ne regarder qu'apres : T3 donne n 2^(n-1)
   \; T4 donne (x\, y\, z) = (1\, 2\, 3).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261110T140000
@@ -4646,6 +4849,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261110T170000
@@ -4686,6 +4890,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Ferie - 11 novembre
 DTSTART;VALUE=DATE:20261111
@@ -4695,6 +4900,7 @@ UID:2f29f58218346c0335cd7efc434e97da@fuf-romain
 SEQUENCE:4
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Oral blanc : piles\, files\, deques\, dictionnaire
  s
@@ -4745,6 +4951,7 @@ DESCRIPTION:ORAL BLANC D'INFO - piles\, files\, deques\, dictionnaires. L
  passe a la suite et note au carnet.\nProgramme : ta L1-L2 ou le socle co
  mmun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Futur et hypothese
 DTSTART;TZID=Europe/Paris:20261113T080000
@@ -4775,6 +4982,7 @@ DESCRIPTION:Futur et hypothese. Coefficient 3.\n\nCONTRAT DU JOUR\nFin de
  une seule fois\, en corrigeant ce que tu as entendu. L'ecart entre les d
  eux prises est ce que tu as reellement appris aujourd'hui.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc 2 : deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20261113T140000
@@ -4817,6 +5025,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 10 Limites et continuite (debut) +
   (1 - x)^n (1 + x)^n = (1 - x^2)^n \; le coefficient de x^n vaut 0 si n 
  est impair\, (-1)^(n/2) C(n\, n/2) si n est pair.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261113T175000
@@ -4830,6 +5039,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261113T203000
@@ -4845,6 +5055,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 2)\n\n40 a 45 min\, dont 2 x 8 min a
  r en courant.\n\nC'est la seance qui soutient tout le reste\, et la plus
   facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261115T180000
@@ -4867,6 +5078,7 @@ DESCRIPTION:LE COMPTE DE LA SEMAINE - ecris les chiffres\, ne les estime
   maths ni le sport).\nPuis envoie-moi ces chiffres : je construis la sem
  aine du 16/11 dessus.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 10 Limites et continuite (fin) + ch. 11 Derivat
  ion (debut) | outil : ch. 4 Calculs algebriques\, IV trigonometrie
@@ -4890,6 +5102,7 @@ DESCRIPTION:SEMAINE : ch. 10 Limites et continuite (fin) + ch. 11 Derivat
  ilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 10 (II\, 1) : les valeurs intermediaires
 DTSTART;TZID=Europe/Paris:20261116T080000
@@ -4919,6 +5132,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 10 Limites et continuite (fin) + de
   un signe constant.\n\n08h47-08h50 CARNET : au plus deux lignes aujourd'
  hui\, et seulement une definition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Graphes : vocabulaire et parcours (cours + oral)
 DTSTART;TZID=Europe/Paris:20261117T140000
@@ -4966,6 +5180,7 @@ DESCRIPTION:DEPLACEE du lundi 11h10 au mardi 14h : ton cours de Projet Da
  t du temps : passe a la suite.\nProgramme : ta L1-L2 ou le socle commun 
  d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261116T171000
@@ -4979,6 +5194,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261116T203000
@@ -4994,6 +5210,7 @@ DESCRIPTION:SEANCE 1000 m - allure specifique (phase 2)\n\nTON ALLURE DE
  3 x 600 m en 2'12\, recup 2 min 30\n- ou 8 x 200 m en 42 s\, recup 45 s\
  n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 10 (II\, 2 et III) + outil ch. 4 (IV) : trigo
  nometrie
@@ -5033,6 +5250,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 10 Limites et continuite (fin) + de
  rder qu'apres : T6 donne (racine(6) + racine(2)) / 4 \; T8 donne les ree
  ls de la forme k pi / 2\, k entier relatif.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261117T152000
@@ -5046,6 +5264,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261117T170000
@@ -5086,6 +5305,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Profond ch. 11 (I) : la derivee
 DTSTART;TZID=Europe/Paris:20261118T094000
@@ -5114,6 +5334,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 10 Limites et continuite (fin) + de
  ment une definition ou un theoreme du cours. Sinon ce soir\, apres le DS
  .
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Graphes (oral\, format du jury)
 DTSTART;TZID=Europe/Paris:20261118T154000
@@ -5154,6 +5375,7 @@ DESCRIPTION:GRAPHES - exercices au format du jury.\n\n15h40-15h45 QUESTIO
  ile. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1-L2 o
  u le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20261118T183000
@@ -5163,6 +5385,7 @@ UID:91887b31b14eb96e581b33590097b236@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261118T203000
@@ -5189,6 +5412,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 2)\n\nTON REPERE : 13"32 (11 pt
  ntes : environ 1 seconde de gain\, soit plus que tout le reste reuni. Ac
  hete-les en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261119T155000
@@ -5202,6 +5426,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc 3 : deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20261120T150000
@@ -5247,6 +5472,7 @@ DESCRIPTION:THEME DE LA SEMAINE : ch. 10 Limites et continuite (fin) + de
  es reelle et imaginaire. Relance : |A(n)| <= 1 / |sin(x/2)|\, donc A(n)/
  n tend vers 0.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus : Goya\, Tres de Mayo\, regarde en detail
 DTSTART;TZID=Europe/Paris:20261120T171000
@@ -5285,6 +5511,7 @@ DESCRIPTION:Un seul tableau\, celui de ton corpus : Goya\, Tres de Mayo.
  n d'une quinzaine de minutes.\nREGLE DU CORPUS : aucune oeuvre citee san
  s l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261120T185000
@@ -5298,6 +5525,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261120T203000
@@ -5313,6 +5541,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 2)\n\n40 a 45 min\, dont 2 x 8 min a
  r en courant.\n\nC'est la seance qui soutient tout le reste\, et la plus
   facile a negliger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261122T180000
@@ -5335,6 +5564,7 @@ DESCRIPTION:LE COMPTE DE LA SEMAINE - ecris les chiffres\, ne les estime
  hs ni le sport).\nPuis envoie-moi ces chiffres : je construis la semaine
   du 23/11 dessus.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  plexes (fin) + ch. 6 Fonctions usuelles (debut)
@@ -5356,6 +5586,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  mpte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20261123T080000
@@ -5371,6 +5602,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
  r.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Plus courts chemins : Dijkstra (cours + oral)
 DTSTART;TZID=Europe/Paris:20261221T151000
@@ -5417,6 +5649,7 @@ DESCRIPTION:DEPLACEE du lundi 11h10 au mardi 14h : ton cours de Projet Da
   d'utile. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1
  -L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261123T171000
@@ -5430,6 +5663,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261123T203000
@@ -5445,6 +5679,7 @@ DESCRIPTION:SEANCE 1000 m - allure specifique (phase 2)\n\nTON ALLURE DE
  3 x 600 m en 2'12\, recup 2 min 30\n- ou 8 x 200 m en 42 s\, recup 45 s\
  n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20261124T094000
@@ -5460,6 +5695,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
  r.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261124T152000
@@ -5473,6 +5709,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20261124T170000
@@ -5513,6 +5750,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20261125T080000
@@ -5528,6 +5766,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
  r.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261125T090000
@@ -5541,6 +5780,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Plus courts chemins (oral\, format du jury)
 DTSTART;TZID=Europe/Paris:20261223T140000
@@ -5583,6 +5823,7 @@ DESCRIPTION:PLUS COURTS CHEMINS - exercices au format du jury.\n\n10h50-1
  , n'efface rien d'utile. Bloque au bout du temps : passe a la suite.\nPr
  ogramme : ta L1-L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20261125T183000
@@ -5592,6 +5833,7 @@ UID:12e0587118c6fd180aecc356880b4c40@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20261125T203000
@@ -5618,6 +5860,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 2)\n\nTON REPERE : 13"32 (11 pt
  ntes : environ 1 seconde de gain\, soit plus que tout le reste reuni. Ac
  hete-les en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Qu'est-ce qu'un ingenieur ? Scien
  ce\, technique\, societe
@@ -5660,6 +5903,7 @@ DESCRIPTION:Qu'est-ce qu'un ingenieur ? Science\, technique\, societe. Co
  nPreparation et expose sont raccourcis ici : la seance vise le contenu. 
  Le format complet viendra dans les seances de repetition.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20261127T140000
@@ -5675,6 +5919,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  \nApres : trois observations par exercice\, et ton temps reel. L'ecart a
  vec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261127T175000
@@ -5688,6 +5933,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (puissance et gainage)
 DTSTART;TZID=Europe/Paris:20261127T203000
@@ -5707,6 +5953,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  prement\, +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete la seance
   au moindre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20261129T180000
@@ -5720,6 +5967,7 @@ DESCRIPTION:Trois questions : oral quotidien fait 5 fois ? chapitre-cible
  ulture\, puis francais\, puis ADS\, puis info - jamais les maths ni le s
  port).
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:PAUSE FUF - rendus de fin de semestre
 DTSTART;VALUE=DATE:20261130
@@ -5739,6 +5987,7 @@ DESCRIPTION:Decision du 30/11 : pas de revision FUF cette semaine\, les r
  ls des le 07/12\, puis le plan normal le 21/12.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3 - rendus de fin de semestre
 DTSTART;TZID=Europe/Paris:20261130T080000
@@ -5751,6 +6000,7 @@ DESCRIPTION:Semaine sans revision FUF (decision du 30/11) : ce creneau va
  1 sont les DERNIERES notes francaises que le jury verra sur ton dossier\
  , puisque ton S2 sera a Bristol.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Programmation dynamique (cours + oral)
 DTSTART;TZID=Europe/Paris:20261228T171000
@@ -5795,6 +6045,7 @@ DESCRIPTION:PROGRAMMATION DYNAMIQUE - cours puis oral au format du jury.\
  oque au bout du temps : passe a la suite.\nProgramme : ta L1-L2 ou le so
  cle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261130T170000
@@ -5809,6 +6060,7 @@ DESCRIPTION:AVANCE de 18h50 a 17h : cours de francais avec M. Leclere a 1
   S2 sera a Bristol. Si un cours reclame ton attention\, il passe avant l
  a prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (force)
 DTSTART;TZID=Europe/Paris:20261130T203000
@@ -5829,6 +6081,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  , +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete la seance au moin
  dre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3 - rendus de fin de semestre
 DTSTART;TZID=Europe/Paris:20261201T094000
@@ -5841,6 +6094,7 @@ DESCRIPTION:Semaine sans revision FUF (decision du 30/11) : ce creneau va
  1 sont les DERNIERES notes francaises que le jury verra sur ton dossier\
  , puisque ton S2 sera a Bristol.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261201T140000
@@ -5854,6 +6108,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (poussee et tirage)
 DTSTART;TZID=Europe/Paris:20261201T173000
@@ -5875,6 +6130,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  sent proprement\, +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete l
  a seance au moindre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3 - rendus de fin de semestre
 DTSTART;TZID=Europe/Paris:20261202T080000
@@ -5887,6 +6143,7 @@ DESCRIPTION:Semaine sans revision FUF (decision du 30/11) : ce creneau va
  1 sont les DERNIERES notes francaises que le jury verra sur ton dossier\
  , puisque ton S2 sera a Bristol.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Travail L3
 DTSTART;TZID=Europe/Paris:20261202T090000
@@ -5900,6 +6157,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Programmation dynamique (oral\, format du jury)
 DTSTART;TZID=Europe/Paris:20261230T143000
@@ -5942,6 +6200,7 @@ DESCRIPTION:PROGRAMMATION DYNAMIQUE - exercices au format du jury.\n\n14h
  sse a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique 
  MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:REPOS PROTEGE - ne rien planifier
 DTSTART;TZID=Europe/Paris:20261202T183000
@@ -5951,6 +6210,7 @@ UID:2dac7ac33770cbdbf10ecff53b28f899@fuf-romain
 SEQUENCE:4
 DESCRIPTION:C'est ce qui te fera tenir huit mois. Ne le remplis pas.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (explosivite)
 DTSTART;TZID=Europe/Paris:20261202T203000
@@ -5973,6 +6233,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
   a 5 kg la semaine suivante.\nSECURITE : arrete la seance au moindre tir
  aillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 3 - fin du rattrapage de Noel
 DTSTART;VALUE=DATE:20261230
@@ -5988,6 +6249,7 @@ DESCRIPTION:Reporte du 04/12 : les semaines du 23/11 au 06/12 se sont pas
  on anglais passee. 50 m nage sans pause.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - L'expose (1) : de la phrase du texte a la problematiqu
  e et au plan
@@ -6025,6 +6287,7 @@ DESCRIPTION:REPORTE du vendredi 04/12 : semaine sans revision (rendus de
  .\nREGLE DU CORPUS : aucune oeuvre citee sans l'avoir lue ou vue. Le jur
  y l'ecrit\, et l'entretien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (puissance et gainage)
 DTSTART;TZID=Europe/Paris:20261204T203000
@@ -6044,6 +6307,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  prement\, +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete la seance
   au moindre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:PARTIELS S1 - priorite absolue
 DTSTART;VALUE=DATE:20261207
@@ -6059,6 +6323,7 @@ DESCRIPTION:Regime special : 100 % travail L3. Le concours passe en simpl
  ry verra.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261207T081500
@@ -6071,6 +6336,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261207T090000
@@ -6084,6 +6350,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261207T140000
@@ -6097,6 +6364,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (force)
 DTSTART;TZID=Europe/Paris:20261207T203000
@@ -6118,6 +6386,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  ante.\nSECURITE : arrete la seance au moindre tiraillement aux ischio-ja
  mbiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261208T081500
@@ -6130,6 +6399,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261208T090000
@@ -6143,6 +6413,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (poussee et tirage)
 DTSTART;TZID=Europe/Paris:20261208T173000
@@ -6165,6 +6436,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
   la semaine suivante.\nSECURITE : arrete la seance au moindre tirailleme
  nt aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261209T081500
@@ -6177,6 +6449,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261209T090000
@@ -6190,6 +6463,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261209T140000
@@ -6203,6 +6477,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (explosivite)
 DTSTART;TZID=Europe/Paris:20261209T203000
@@ -6226,6 +6501,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  SECURITE : arrete la seance au moindre tiraillement aux ischio-jambiers 
  ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261210T085500
@@ -6238,6 +6514,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261210T093500
@@ -6251,6 +6528,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261210T140000
@@ -6264,6 +6542,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261211T081500
@@ -6276,6 +6555,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261211T090000
@@ -6289,6 +6569,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261211T140000
@@ -6302,6 +6583,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (puissance et gainage)
 DTSTART;TZID=Europe/Paris:20261211T203000
@@ -6322,6 +6604,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  ine suivante.\nSECURITE : arrete la seance au moindre tiraillement aux i
  schio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261212T081500
@@ -6334,6 +6617,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261212T090000
@@ -6347,6 +6631,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261212T140000
@@ -6360,6 +6645,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261214T081500
@@ -6372,6 +6658,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261214T090000
@@ -6385,6 +6672,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261214T140000
@@ -6398,6 +6686,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (force)
 DTSTART;TZID=Europe/Paris:20261214T203000
@@ -6419,6 +6708,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  ante.\nSECURITE : arrete la seance au moindre tiraillement aux ischio-ja
  mbiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261215T081500
@@ -6431,6 +6721,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261215T090000
@@ -6444,6 +6735,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261215T140000
@@ -6457,6 +6749,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (poussee et tirage)
 DTSTART;TZID=Europe/Paris:20261215T173000
@@ -6479,6 +6772,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
   la semaine suivante.\nSECURITE : arrete la seance au moindre tirailleme
  nt aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261216T081500
@@ -6491,6 +6785,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261216T090000
@@ -6504,6 +6799,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261216T140000
@@ -6517,6 +6813,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (explosivite)
 DTSTART;TZID=Europe/Paris:20261216T203000
@@ -6540,6 +6837,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  SECURITE : arrete la seance au moindre tiraillement aux ischio-jambiers 
  ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261217T085500
@@ -6552,6 +6850,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261217T093500
@@ -6565,6 +6864,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261217T140000
@@ -6578,6 +6878,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261218T081500
@@ -6590,6 +6891,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261218T090000
@@ -6603,6 +6905,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261218T140000
@@ -6616,6 +6919,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (puissance et gainage)
 DTSTART;TZID=Europe/Paris:20261218T203000
@@ -6636,6 +6940,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  ine suivante.\nSECURITE : arrete la seance au moindre tiraillement aux i
  schio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 4 - LE PLUS IMPORTANT
 DTSTART;VALUE=DATE:20261219
@@ -6648,6 +6953,7 @@ DESCRIPTION:Partiels S1 securises. C'est le dossier academique\, et ce so
  d : Noel a 10 h ou a 20 h (voir VACANCES DE NOEL).
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maintien concours - oral du jour + revision espacee
 DTSTART;TZID=Europe/Paris:20261219T081500
@@ -6660,6 +6966,7 @@ DESCRIPTION:Reflexes du jour : un resultat demontre A VOIX HAUTE\, debout
   J+7\, J+30). Carnet : au plus deux lignes par jour\, et seulement une d
  efinition ou un theoreme du cours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261219T090000
@@ -6673,6 +6980,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Revisions partiels
 DTSTART;TZID=Europe/Paris:20261219T140000
@@ -6686,6 +6994,7 @@ DESCRIPTION:Preparer les TD a venir\, avancer le Projet Data\, refaire le
   ton S2 sera a Bristol. Si un cours reclame ton attention\, il passe ava
  nt la prep concours.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:VACANCES DE NOEL - maths le matin\, rattrapage l'apres-midi
 DTSTART;VALUE=DATE:20261221
@@ -6708,6 +7017,7 @@ DESCRIPTION:Plan a 10 h\, avec le rattrapage des semaines sans revision (
  autees tiennent dans ces deux semaines\, le plan de janvier a avril repr
  end sa place et tu retrouves les deux semaines de revision d'avril.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:TEST NATATION - 50 m avec virage (piste en pause)
 DTSTART;VALUE=DATE:20261224
@@ -6722,6 +7032,7 @@ DESCRIPTION:Pendant la seance du matin\, bassin de 25 m : un 50 m nage li
  ire fin janvier\, une fois la course reprise.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261221T100000
@@ -6737,6 +7048,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
  r.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus (2) : La Boetie\, Discours de la servitude volo
  ntaire (1re moitie)
@@ -6768,6 +7080,7 @@ DESCRIPTION:Seance courte des vacances (1 h) : la lecture et la fiche\, p
  ucune oeuvre citee sans l'avoir lue ou vue. Le jury l'ecrit\, et l'entre
  tien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (force)
 DTSTART;TZID=Europe/Paris:20261221T203000
@@ -6787,6 +7100,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  t\, +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete la seance au mo
  indre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - rediger le programme detaille a fournir au jury
 DTSTART;VALUE=DATE:20261222
@@ -6809,6 +7123,7 @@ DESCRIPTION:DOSSIER - Rediger le programme detaille de ta licence
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261222T100000
@@ -6824,6 +7139,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
  r.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Climat : mecanismes\, chiffres\, 
  controverses
@@ -6855,6 +7171,7 @@ DESCRIPTION:Seance courte des vacances (1 h) : la lecture et la fiche\, p
  orrige-le sur ta fiche\, pas au carnet.\n\n10 min - MARGE.\n\nREGLE : un
   chiffre que tu n'as pas verifie ne va pas sur la fiche.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (poussee et tirage)
 DTSTART;TZID=Europe/Paris:20261222T173000
@@ -6875,6 +7192,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  assent proprement\, +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete
   la seance au moindre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261223T100000
@@ -6890,6 +7208,7 @@ DESCRIPTION:SEMAINE : ch. 11 Derivation (fin) | outil : ch. 5 Nombres com
  ne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes utilise
  r.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (explosivite)
 DTSTART;TZID=Europe/Paris:20261223T203000
@@ -6911,6 +7230,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  ,5 a 5 kg la semaine suivante.\nSECURITE : arrete la seance au moindre t
  iraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (puissance et gainage)
 DTSTART;TZID=Europe/Paris:20261226T103000
@@ -6931,6 +7251,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  TE : arrete la seance au moindre tiraillement aux ischio-jambiers ou aux
   mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - rediger le memoire personnel
 DTSTART;VALUE=DATE:20261228
@@ -6954,6 +7275,7 @@ DESCRIPTION:DOSSIER - Rediger le memoire personnel
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261228T100000
@@ -6969,6 +7291,7 @@ DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
  ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
  utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus (2\, fin) : La Boetie\, 2e moitie + fiche-munit
  ion
@@ -6991,6 +7314,7 @@ DESCRIPTION:Seance courte des vacances (1 h) : la lecture et la fiche\, p
  euvre citee sans l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien le
   verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (force)
 DTSTART;TZID=Europe/Paris:20261228T203000
@@ -7010,6 +7334,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  t\, +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete la seance au mo
  indre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261229T100000
@@ -7025,6 +7350,7 @@ DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
  ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
  utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Modaux
 DTSTART;TZID=Europe/Paris:20261229T140000
@@ -7060,6 +7386,7 @@ DESCRIPTION:Seance courte des vacances (1 h) : la lecture et la fiche\, p
   ce que tu as entendu. L'ecart entre les deux prises est ce que tu as re
  ellement appris aujourd'hui.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (poussee et tirage)
 DTSTART;TZID=Europe/Paris:20261229T173000
@@ -7080,6 +7407,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  assent proprement\, +2\,5 a 5 kg la semaine suivante.\nSECURITE : arrete
   la seance au moindre tiraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - vacances : sections de la semaine (2 h)
 DTSTART;TZID=Europe/Paris:20261230T100000
@@ -7095,6 +7423,7 @@ DESCRIPTION:SEMAINE : outil : ch. 6 Fonctions usuelles (fin) + ch. 7 Prim
  ere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes 
  utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (explosivite)
 DTSTART;TZID=Europe/Paris:20261230T203000
@@ -7116,6 +7445,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  ,5 a 5 kg la semaine suivante.\nSECURITE : arrete la seance au moindre t
  iraillement aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (puissance et gainage)
 DTSTART;TZID=Europe/Paris:20270102T103000
@@ -7136,18 +7466,20 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  TE : arrete la seance au moindre tiraillement aux ischio-jambiers ou aux
   mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:BRISTOL - semaine d'installation
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270109
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
 DTSTAMP:20260809T120000Z
 UID:23268e563beea91edc101b757fb1fbe3@fuf-romain
-SEQUENCE:4
+SEQUENCE:5
 DESCRIPTION:Priorites : ouvrir le dossier sur geiuniv.com des l'ouverture
  \, reperer une piscine et une piste d'athletisme\, recuperer ton emploi 
  du temps.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Ouverture du depot des dossiers sur geiuniv.com
 DTSTART;VALUE=DATE:20270106
@@ -7159,6 +7491,7 @@ DESCRIPTION:Choix majeure / mineure / ADS / langue : AUCUNE modification
  ulterieure n'est possible. Relis la notice avant de valider.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 13 Integration (debut) | outil : ch. 15 Develop
  pements limites (debut)
@@ -7180,6 +7513,7 @@ DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
  filee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Trame Bristol a recaler des reception de ton emploi du temps
 DTSTART;VALUE=DATE:20270111
@@ -7191,6 +7525,7 @@ DESCRIPTION:Les blocs du matin entreront peut-etre en conflit avec MATH20
  016\, MATH20018 et COMS30051. Envoie-moi ton planning et je regenere.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270111T090000
@@ -7205,6 +7540,7 @@ DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
  t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
   'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270111T203000
@@ -7221,6 +7557,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Bases de donnees et SQL (cours + oral)
 DTSTART;TZID=Europe/Paris:20270112T140000
@@ -7269,6 +7606,7 @@ DESCRIPTION:Premier contact avec ce theme : cours d'abord\, puis l'oral.\
  u bout du temps : passe a la suite.\nProgramme : ta L1-L2 ou le socle co
  mmun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270112T170000
@@ -7309,6 +7647,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270113T090000
@@ -7323,6 +7662,7 @@ DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
  t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
   'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270113T203000
@@ -7348,6 +7688,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270114T190000
@@ -7363,6 +7704,7 @@ DESCRIPTION:SEMAINE : ch. 13 Integration (debut) | outil : ch. 15 Develop
  ions par exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il 
  te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270115T203000
@@ -7378,6 +7720,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Oral blanc complet 1 : 45 min de preparation\, 30 min 
  d'oral
@@ -7398,6 +7741,7 @@ DESCRIPTION:Format reel\, chronometre\, enregistre. Le texte est donne da
  etien d'une quinzaine de minutes.\nREGLE DU CORPUS : aucune oeuvre citee
   sans l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270117T180000
@@ -7406,6 +7750,7 @@ DTSTAMP:20260809T120000Z
 UID:552e06da198cc12305a218d09f0c693d@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 13 Integration (fin) + ch. 16 Series numeriques
   (debut) | outil : ch. 15 Developpements limites (fin) + ch. 19 Calcul m
@@ -7428,6 +7773,7 @@ DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
   jour\, meme sans seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270118T090000
@@ -7443,6 +7789,7 @@ DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
  e dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL
   :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270118T203000
@@ -7459,6 +7806,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - IA et jeux (cours + oral)
 DTSTART;TZID=Europe/Paris:20270119T140000
@@ -7511,6 +7859,7 @@ DESCRIPTION:Premier contact avec ce theme : cours d'abord\, puis l'oral.\
  u temps : passe a la suite.\nProgramme : ta L1-L2 ou le socle commun d'i
  nformatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270119T170000
@@ -7551,6 +7900,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270120T090000
@@ -7566,6 +7916,7 @@ DESCRIPTION:SEMAINE : ch. 13 Integration (fin) + ch. 16 Series numeriques
  e dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL
   :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270120T203000
@@ -7591,6 +7942,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:ADS - sujet complet en conditions (1/5)
 DTSTART;TZID=Europe/Paris:20270121T090000
@@ -7615,6 +7967,7 @@ DESCRIPTION:Prends un dossier de maths (annales sur Gargantua) et travail
  t beaucoup dans la note. Et rappelle-toi : une grande part de l'entretie
  n porte sur des QUESTIONS DE COURS\, pas sur le document.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270122T203000
@@ -7630,6 +7983,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270124T180000
@@ -7638,6 +7992,7 @@ DTSTAMP:20260809T120000Z
 UID:233ded6589d13c0eb32291c68a6bbcd6@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 16 Series numeriques (fin) + ch. 22-24 (en outi
  l) (debut) | outil : ch. 19 Calcul matriciel (fin) + ch. 20 Polynomes (d
@@ -7661,6 +8016,7 @@ DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces
  nce. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270125T090000
@@ -7677,6 +8033,7 @@ DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces
  vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
  e tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270125T203000
@@ -7693,6 +8050,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Tableaux : algorithmes elementaires (oral blanc)
 DTSTART;TZID=Europe/Paris:20270126T140000
@@ -7743,6 +8101,7 @@ DESCRIPTION:Ce creneau remplace l'annexe Python : le jury n'impose aucun
  asse a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique
   MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270126T170000
@@ -7783,6 +8142,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270127T090000
@@ -7799,6 +8159,7 @@ DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces
  vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
  e tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Rediger 'pourquoi l'X\, pourquoi 
  maintenant'
@@ -7812,6 +8173,7 @@ DESCRIPTION:Premiere version ecrite. L'examinateur repart de ta lettre de
  in de preparation\, 30 min d'oral. L'examinateur revient toujours sur ta
   lettre de motivation.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270127T203000
@@ -7837,6 +8199,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270128T190000
@@ -7853,6 +8216,7 @@ DESCRIPTION:SEMAINE : ch. 16 Series numeriques (fin) + ch. 22-24 Espaces
  qu'au top du chrono.\nApres : trois observations par exercice\, et ton t
  emps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270129T203000
@@ -7868,6 +8232,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 5
 DTSTART;VALUE=DATE:20270131
@@ -7882,6 +8247,7 @@ DESCRIPTION:Dossier FUF depose complet\, frais payes\, aller-retour Brist
  tratif.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270131T180000
@@ -7890,6 +8256,7 @@ DTSTAMP:20260809T120000Z
 UID:5cfb91d2d8d02d76aa40f8b29f4ebe6c@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 22-24 (en outil) (suite) | outil : ch. 20 Polyn
  omes (fin) + ch. 26 Determinants (debut)
@@ -7912,6 +8279,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  rs d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Reserver l'aller-retour Bristol - Palaiseau pour les oraux de mai
 DTSTART;VALUE=DATE:20270201
@@ -7932,6 +8300,7 @@ DESCRIPTION:DOSSIER - Reserver l'aller-retour Bristol - Palaiseau
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270201T090000
@@ -7947,6 +8316,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  ille est publie dans la semaine.\nAvant la premiere ligne d'un exercice\
  , ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270201T203000
@@ -7963,6 +8333,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Specification\, terminaison\, correction\, complex
  ite (oral blanc)
@@ -8010,6 +8381,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  'efface rien d'utile. Bloque au bout du temps : passe a la suite.\nProgr
  amme : ta L1-L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270202T170000
@@ -8050,6 +8422,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270203T090000
@@ -8065,6 +8438,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  ille est publie dans la semaine.\nAvant la premiere ligne d'un exercice\
  , ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270203T203000
@@ -8090,6 +8464,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270204T190000
@@ -8106,6 +8481,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  bservations par exercice\, et ton temps reel. L'ecart avec 25 min est ce
   qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270205T203000
@@ -8121,6 +8497,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Le resume (2) : deux resumes chronometres
 DTSTART;TZID=Europe/Paris:20270206T100000
@@ -8139,6 +8516,7 @@ DESCRIPTION:Deux textes d'une page\, 20 min de preparation chacun\, dits
  n d'une quinzaine de minutes.\nREGLE DU CORPUS : aucune oeuvre citee san
  s l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270207T180000
@@ -8147,6 +8525,7 @@ DTSTAMP:20260809T120000Z
 UID:a3cc570e767b4dad53b98624082be10e@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 22-24 (en outil) (suite) | outil : ch. 26 Deter
  minants (fin) + ch. 8 Equations differentielles lineaires (debut)
@@ -8169,6 +8548,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  e qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270208T090000
@@ -8185,6 +8565,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
   utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270208T203000
@@ -8201,6 +8582,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Recherche et dichotomie (oral blanc)
 DTSTART;TZID=Europe/Paris:20270209T140000
@@ -8246,6 +8628,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  ien d'utile. Bloque au bout du temps : passe a la suite.\nProgramme : ta
   L1-L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270209T170000
@@ -8286,6 +8669,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270210T090000
@@ -8302,6 +8686,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
   utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270210T203000
@@ -8327,6 +8712,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:ADS - sujet complet en conditions (2/5)
 DTSTART;TZID=Europe/Paris:20270211T090000
@@ -8351,6 +8737,7 @@ DESCRIPTION:Prends un dossier de maths (annales sur Gargantua) et travail
  t beaucoup dans la note. Et rappelle-toi : une grande part de l'entretie
  n porte sur des QUESTIONS DE COURS\, pas sur le document.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270212T203000
@@ -8366,6 +8753,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270214T180000
@@ -8374,6 +8762,7 @@ DTSTAMP:20260809T120000Z
 UID:8a3f65166fe430f1a45ed4f91ba7ae77@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 22-24 (en outil) (fin) + ch. 25 Representation 
  matricielle + ch. 27 Espaces prehilbertiens reels (debut) | outil : ch. 
@@ -8398,6 +8787,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  s jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270215T090000
@@ -8414,6 +8804,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
   detaille est publie dans la semaine.\nAvant la premiere ligne d'un exer
  cice\, ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270215T203000
@@ -8430,6 +8821,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Recursivite (oral blanc)
 DTSTART;TZID=Europe/Paris:20270216T140000
@@ -8473,6 +8865,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique MP P
  C PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270216T170000
@@ -8513,6 +8906,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270217T090000
@@ -8529,6 +8923,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
   detaille est publie dans la semaine.\nAvant la premiere ligne d'un exer
  cice\, ecris 'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Le format de l'epreuve
 DTSTART;TZID=Europe/Paris:20270217T140000
@@ -8545,6 +8940,7 @@ DESCRIPTION:Extrait video de 4 a 6 min sur l'actualite\, 30 min de prepar
  mmersion depuis deux mois : la langue est acquise. Ce qui se travaille i
  ci\, c'est le FORMAT de l'epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270217T203000
@@ -8570,6 +8966,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270218T190000
@@ -8587,6 +8984,7 @@ DESCRIPTION:SEMAINE : ch. 22-24 Espaces vectoriels\, applications lineair
  ois observations par exercice\, et ton temps reel. L'ecart avec 25 min e
  st ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DATE LIMITE de depot du dossier (a confirmer sur la notice 2027)
 DTSTART;VALUE=DATE:20270219
@@ -8599,6 +8997,7 @@ DESCRIPTION:17 h heure de Paris. Une piece manquante = candidature annule
  on.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270219T203000
@@ -8614,6 +9013,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270221T180000
@@ -8622,6 +9022,7 @@ DTSTAMP:20260809T120000Z
 UID:08348aa00986d7dd16df752916e2bd8b@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 27 Espaces prehilbertiens reels (suite) | outil
   : ch. 8 Equations differentielles lineaires (fin) + ch. 33 Fonctions de
@@ -8645,6 +9046,7 @@ DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
  filee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270222T090000
@@ -8660,6 +9062,7 @@ DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
  t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
   'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270222T203000
@@ -8676,6 +9079,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Tris (oral blanc)
 DTSTART;TZID=Europe/Paris:20270223T140000
@@ -8721,6 +9125,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique MP PC PT 
  PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270223T170000
@@ -8761,6 +9166,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270224T090000
@@ -8776,6 +9182,7 @@ DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
  t publie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris
   'OUTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270224T203000
@@ -8801,6 +9208,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270225T190000
@@ -8817,6 +9225,7 @@ DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (suite) | outil
  ions par exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il 
  te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270226T203000
@@ -8832,6 +9241,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Oral blanc complet 2
 DTSTART;TZID=Europe/Paris:20270227T100000
@@ -8850,6 +9260,7 @@ DESCRIPTION:Format reel\, chronometre\, enregistre. Texte donne dans le c
   oeuvre citee sans l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien 
  le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270228T180000
@@ -8858,6 +9269,7 @@ DTSTAMP:20260809T120000Z
 UID:6941e3aa67a2d84d0d05c6f37b5f6cd8@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : ch. 27 Espaces prehilbertiens reels (fin) + Gozard 
  G3-G4 Reduction des endomorphismes (debut) | outil : ch. 33 Fonctions de
@@ -8881,6 +9293,7 @@ DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard
  'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270301T090000
@@ -8897,6 +9310,7 @@ DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard
  a premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu c
  omptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270301T203000
@@ -8913,6 +9327,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Algorithmes gloutons (oral blanc)
 DTSTART;TZID=Europe/Paris:20270302T140000
@@ -8960,6 +9375,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  n d'utile. Bloque au bout du temps : passe a la suite.\nProgramme : ta L
  1-L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270302T170000
@@ -9000,6 +9416,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270303T090000
@@ -9016,6 +9433,7 @@ DESCRIPTION:SEMAINE : ch. 27 Espaces prehilbertiens reels (fin) + Gozard
  a premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu c
  omptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270303T203000
@@ -9041,6 +9459,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:ADS - sujet complet en conditions (3/5)
 DTSTART;TZID=Europe/Paris:20270304T090000
@@ -9065,6 +9484,7 @@ DESCRIPTION:Prends un dossier de maths (annales sur Gargantua) et travail
  t beaucoup dans la note. Et rappelle-toi : une grande part de l'entretie
  n porte sur des QUESTIONS DE COURS\, pas sur le document.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270305T203000
@@ -9080,6 +9500,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270307T180000
@@ -9088,6 +9509,7 @@ DTSTAMP:20260809T120000Z
 UID:68c161484ac85036ddbcbf8e890387e9@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Gozard G3-G4 Reduction des endomorphismes (fin) + G
  ozard G8 Endomorphismes euclidiens (debut) | outil : ch. 21 Fractions ra
@@ -9111,6 +9533,7 @@ DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
  seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270308T090000
@@ -9127,6 +9550,7 @@ DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
  \nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat
   que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270308T203000
@@ -9143,6 +9567,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Representation des nombres (oral blanc)
 DTSTART;TZID=Europe/Paris:20270309T140000
@@ -9187,6 +9612,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
   d'utile. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1
  -L2 ou le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270309T170000
@@ -9227,6 +9653,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270310T090000
@@ -9243,6 +9670,7 @@ DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
  \nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat
   que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Intelligence artificielle : princ
  ipes\, limites\, enjeux
@@ -9255,6 +9683,7 @@ DESCRIPTION:Apprends des chiffres d'actualite par coeur. Ton profil infor
  matique fait de toi un candidat de qui on attendra de la precision sur c
  e sujet.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270310T203000
@@ -9280,6 +9709,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270311T190000
@@ -9296,6 +9726,7 @@ DESCRIPTION:SEMAINE : Gozard G3-G4 Reduction des endomorphismes (fin) + G
  is qu'au top du chrono.\nApres : trois observations par exercice\, et to
  n temps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270312T203000
@@ -9311,6 +9742,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270314T180000
@@ -9319,6 +9751,7 @@ DTSTAMP:20260809T120000Z
 UID:4667d9e3dbc8247daadb61064656acc5@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Gozard G8 Endomorphismes euclidiens (fin) + Gozard 
  G11-G13 Suites et series de fonctions\, series entieres (debut)
@@ -9340,6 +9773,7 @@ DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
  e jour\, meme sans seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 6
 DTSTART;VALUE=DATE:20270315
@@ -9353,6 +9787,7 @@ DESCRIPTION:Plan a 10 h : l'algebre du Deschamps close (ch. 22 a 27) \; G
  ts en conditions. Sport autour de 10-12 points.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:TESTS SPORT - controle 3
 DTSTART;VALUE=DATE:20270315
@@ -9365,6 +9800,7 @@ DESCRIPTION:Les trois epreuves.\n\nReperes attendus : 1000 m vers 3'30\,
  e.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270315T090000
@@ -9380,6 +9816,7 @@ DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
  ie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTI
  L :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270315T203000
@@ -9396,6 +9833,7 @@ DESCRIPTION:SEANCE 1000 m - endurance de vitesse (phase 3)\n\nTON ALLURE
  600-400-200\, recup = duree de l'effort precedent\n\nRetour au calme : 8
   min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Piles\, files\, deques\, dictionnaires (oral blanc
  )
@@ -9442,6 +9880,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  asse a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique
   MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270316T170000
@@ -9482,6 +9921,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270317T090000
@@ -9497,6 +9937,7 @@ DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
  ie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTI
  L :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270317T203000
@@ -9522,6 +9963,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 3)\n\nTON REPERE : 13"32 (11 pt
  environ 1 seconde de gain\, soit plus que tout le reste reuni. Achete-le
  s en janvier et cours avec au moins six fois avant mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270318T190000
@@ -9538,6 +9980,7 @@ DESCRIPTION:SEMAINE : Gozard G8 Endomorphismes euclidiens (adjoint\, auto
  ar exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il te res
  te a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270319T203000
@@ -9553,6 +9996,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 3)\n\n40 min avec 3 x 5 min en tempo
  nC'est la seance qui soutient tout le reste\, et la plus facile a neglig
  er.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Corpus (3) : Baudelaire\, poemes choisis du Spleen de 
  Paris + fiche
@@ -9573,6 +10017,7 @@ DESCRIPTION:Quatre ou cinq poemes en prose\, lus et relus\, choisis pour
  utes.\nREGLE DU CORPUS : aucune oeuvre citee sans l'avoir lue ou vue. Le
   jury l'ecrit\, et l'entretien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270321T180000
@@ -9581,6 +10026,7 @@ DTSTAMP:20260809T120000Z
 UID:01ccf33d61118571c944448333300e49@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Gozard G11-G13 Suites et series de fonctions\, seri
  es entieres (fin) + Gozard G16-G17 Integrales generalisees et a parametr
@@ -9603,6 +10049,7 @@ DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
   meme sans seance. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270322T090000
@@ -9618,6 +10065,7 @@ DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
  la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et 
  le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270322T203000
@@ -9634,6 +10082,7 @@ DESCRIPTION:SEANCE 1000 m - affutage (phase 4)\n\nTON ALLURE DE TRAVAIL :
  Volume reduit\, intensite maintenue. DERNIERE SEANCE DURE : 10 jours ava
  nt l'epreuve.\n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Graphes (oral blanc)
 DTSTART;TZID=Europe/Paris:20270323T140000
@@ -9679,6 +10128,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
   du temps : passe a la suite.\nProgramme : ta L1-L2 ou le socle commun d
  'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270323T170000
@@ -9719,6 +10169,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270324T090000
@@ -9734,6 +10185,7 @@ DESCRIPTION:SEMAINE : Gozard G11-G13 Suites et series de fonctions\, seri
  la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUTIL :' et 
  le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270324T203000
@@ -9759,6 +10211,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 4)\n\nTON REPERE : 13"32 (11 pt
   reste reuni. Achete-les en janvier et cours avec au moins six fois avan
  t mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:ADS - sujet complet en conditions (4/5)
 DTSTART;TZID=Europe/Paris:20270325T090000
@@ -9783,6 +10236,7 @@ DESCRIPTION:Prends un dossier de maths (annales sur Gargantua) et travail
  t beaucoup dans la note. Et rappelle-toi : une grande part de l'entretie
  n porte sur des QUESTIONS DE COURS\, pas sur le document.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270326T203000
@@ -9798,6 +10252,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 4)\n\n25 a 30 min facile. Role de rec
  \nC'est la seance qui soutient tout le reste\, et la plus facile a negli
  ger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270328T180000
@@ -9806,6 +10261,7 @@ DTSTAMP:20260809T120000Z
 UID:5de6ef592ade5a89f54dc2d21604beba@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Gozard G16-G17 Integrales generalisees et a paramet
  re (fin) + Series de Fourier (debut)
@@ -9827,6 +10283,7 @@ DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
  e qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270329T090000
@@ -9842,6 +10299,7 @@ DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
  iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
   utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270329T203000
@@ -9858,6 +10316,7 @@ DESCRIPTION:SEANCE 1000 m - affutage (phase 4)\n\nTON ALLURE DE TRAVAIL :
  Volume reduit\, intensite maintenue. DERNIERE SEANCE DURE : 10 jours ava
  nt l'epreuve.\n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Plus courts chemins (oral blanc)
 DTSTART;TZID=Europe/Paris:20270330T140000
@@ -9902,6 +10361,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique MP PC 
  PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270330T170000
@@ -9942,6 +10402,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270331T090000
@@ -9957,6 +10418,7 @@ DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
  iere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu comptes
   utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Anglais - Simulation complete (1)
 DTSTART;TZID=Europe/Paris:20270331T140000
@@ -9969,6 +10431,7 @@ DESCRIPTION:Conditions reelles : video de 5 min\, 30 min de preparation c
  en immersion depuis deux mois : la langue est acquise. Ce qui se travail
  le ici\, c'est le FORMAT de l'epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270331T203000
@@ -9994,6 +10457,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 4)\n\nTON REPERE : 13"32 (11 pt
   reste reuni. Achete-les en janvier et cours avec au moins six fois avan
  t mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270401T190000
@@ -10009,6 +10473,7 @@ DESCRIPTION:SEMAINE : Gozard G16-G17 Integrales generalisees et a paramet
   chrono.\nApres : trois observations par exercice\, et ton temps reel. L
  'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270402T203000
@@ -10024,6 +10489,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 4)\n\n25 a 30 min facile. Role de rec
  \nC'est la seance qui soutient tout le reste\, et la plus facile a negli
  ger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270404T180000
@@ -10032,6 +10498,7 @@ DTSTAMP:20260809T120000Z
 UID:0584cfba9f75c4f8a238abeb770f7fe1@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Series de Fourier (fin) + Gozard G20 Equations diff
  erentielles lineaires\, Cauchy-Lipschitz (debut)
@@ -10053,6 +10520,7 @@ DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
  nce. C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270405T090000
@@ -10068,6 +10536,7 @@ DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
  vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
  e tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270405T203000
@@ -10084,6 +10553,7 @@ DESCRIPTION:SEANCE 1000 m - affutage (phase 4)\n\nTON ALLURE DE TRAVAIL :
  Volume reduit\, intensite maintenue. DERNIERE SEANCE DURE : 10 jours ava
  nt l'epreuve.\n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Programmation dynamique (oral blanc)
 DTSTART;TZID=Europe/Paris:20270406T140000
@@ -10129,6 +10599,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  out du temps : passe a la suite.\nProgramme : ta L1-L2 ou le socle commu
  n d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270406T170000
@@ -10169,6 +10640,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270407T090000
@@ -10184,6 +10656,7 @@ DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
  vant la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat qu
  e tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270407T203000
@@ -10209,6 +10682,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 4)\n\nTON REPERE : 13"32 (11 pt
   reste reuni. Achete-les en janvier et cours avec au moins six fois avan
  t mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270408T190000
@@ -10224,6 +10698,7 @@ DESCRIPTION:SEMAINE : Series de Fourier (troisieme source) (fin) + Gozard
  qu'au top du chrono.\nApres : trois observations par exercice\, et ton t
  emps reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270409T203000
@@ -10239,6 +10714,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 4)\n\n25 a 30 min facile. Role de rec
  \nC'est la seance qui soutient tout le reste\, et la plus facile a negli
  ger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Oral blanc complet 3
 DTSTART;TZID=Europe/Paris:20270410T100000
@@ -10257,6 +10733,7 @@ DESCRIPTION:Format reel\, chronometre\, enregistre. Texte donne dans le c
   oeuvre citee sans l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien 
  le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270411T180000
@@ -10265,6 +10742,7 @@ DTSTAMP:20260809T120000Z
 UID:b61b93f560b5689c9bababe4d2e95923@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Gozard G20 Equations differentielles lineaires\, Ca
  uchy-Lipschitz (fin) + Gozard G7 et G21 Compacts\, extremums\, calcul di
@@ -10288,6 +10766,7 @@ DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
  .
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270412T090000
@@ -10303,6 +10782,7 @@ DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
  lie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUT
  IL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270412T203000
@@ -10319,6 +10799,7 @@ DESCRIPTION:SEANCE 1000 m - affutage (phase 4)\n\nTON ALLURE DE TRAVAIL :
  Volume reduit\, intensite maintenue. DERNIERE SEANCE DURE : 10 jours ava
  nt l'epreuve.\n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Bases de donnees et SQL (oral blanc)
 DTSTART;TZID=Europe/Paris:20270413T140000
@@ -10365,6 +10846,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  ile. Bloque au bout du temps : passe a la suite.\nProgramme : ta L1-L2 o
  u le socle commun d'informatique MP PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270413T170000
@@ -10405,6 +10887,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270414T090000
@@ -10420,6 +10903,7 @@ DESCRIPTION:SEMAINE : Gozard G20 Equations differentielles lineaires\, Ca
  lie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'OUT
  IL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270414T203000
@@ -10445,6 +10929,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 4)\n\nTON REPERE : 13"32 (11 pt
   reste reuni. Achete-les en janvier et cours avec au moins six fois avan
  t mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Resultats d'admissibilite (mi-avril\, a confirmer)
 DTSTART;VALUE=DATE:20270415
@@ -10461,6 +10946,7 @@ DESCRIPTION:Resultats d'admissibilite (mi-avril\, a confirmer)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:ADS - sujet complet en conditions (5/5)
 DTSTART;TZID=Europe/Paris:20270415T090000
@@ -10485,6 +10971,7 @@ DESCRIPTION:Prends un dossier de maths (annales sur Gargantua) et travail
  t beaucoup dans la note. Et rappelle-toi : une grande part de l'entretie
  n porte sur des QUESTIONS DE COURS\, pas sur le document.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270416T203000
@@ -10500,6 +10987,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 4)\n\n25 a 30 min facile. Role de rec
  \nC'est la seance qui soutient tout le reste\, et la plus facile a negli
  ger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270418T180000
@@ -10508,6 +10996,7 @@ DTSTAMP:20260809T120000Z
 UID:e530ad02b9fd1a19c876805a7206e30c@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Gozard G7 et G21 Compacts\, extremums\, calcul diff
  erentiel (fin) + Integrales multiples\, courbes parametrees + Gozard G18
@@ -10531,6 +11020,7 @@ DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
   C'est ce qui compte pour tes jours d'affilee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:TESTS SPORT - dernier controle
 DTSTART;VALUE=DATE:20270419
@@ -10543,6 +11033,7 @@ DESCRIPTION:Les trois epreuves\, puis PLUS AUCUN test : place a l'affutag
  13 pts).
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270419T090000
@@ -10559,6 +11050,7 @@ DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
   la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu
   comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270419T203000
@@ -10575,6 +11067,7 @@ DESCRIPTION:SEANCE 1000 m - affutage (phase 4)\n\nTON ALLURE DE TRAVAIL :
  Volume reduit\, intensite maintenue. DERNIERE SEANCE DURE : 10 jours ava
  nt l'epreuve.\n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - IA et jeux (oral blanc)
 DTSTART;TZID=Europe/Paris:20270420T140000
@@ -10621,6 +11114,7 @@ DESCRIPTION:Fin de seance = un oral de 50 min enregistre + 3 observations
  e a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique MP
   PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270420T170000
@@ -10661,6 +11155,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270421T090000
@@ -10677,6 +11172,7 @@ DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
   la premiere ligne d'un exercice\, ecris 'OUTIL :' et le resultat que tu
   comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Culture generale scientifique - Repetition de l'entretien
 DTSTART;TZID=Europe/Paris:20270421T140000
@@ -10688,6 +11184,7 @@ DESCRIPTION:Fais-toi poser les questions par quelqu'un. Reponds sans note
  s.\n\nEpreuve : 30 min de preparation\, 30 min d'oral. L'examinateur rev
  ient toujours sur ta lettre de motivation.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270421T203000
@@ -10713,6 +11210,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 4)\n\nTON REPERE : 13"32 (11 pt
   reste reuni. Achete-les en janvier et cours avec au moins six fois avan
  t mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270422T190000
@@ -10729,6 +11227,7 @@ DESCRIPTION:SEMAINE : Gozard G7 et G21 Compacts\, extremums\, calcul diff
  u top du chrono.\nApres : trois observations par exercice\, et ton temps
   reel. L'ecart avec 25 min est ce qu'il te reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270423T203000
@@ -10744,6 +11243,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 4)\n\n25 a 30 min facile. Role de rec
  \nC'est la seance qui soutient tout le reste\, et la plus facile a negli
  ger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270425T180000
@@ -10752,6 +11252,7 @@ DTSTAMP:20260809T120000Z
 UID:6850c720dcef24fbafc69afb68380a89@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:THEME MATHS : Gozard G18-G19 Probabilites\, exercices d oral (fin
  ) + ch. 18 Structures algebriques + Gozard G1 Groupes (debut)
@@ -10774,6 +11275,7 @@ DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
  ee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270426T090000
@@ -10789,6 +11291,7 @@ DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
  ublie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'O
  UTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270426T203000
@@ -10805,6 +11308,7 @@ DESCRIPTION:SEANCE 1000 m - affutage (phase 4)\n\nTON ALLURE DE TRAVAIL :
  Volume reduit\, intensite maintenue. DERNIERE SEANCE DURE : 10 jours ava
  nt l'epreuve.\n\nRetour au calme : 8 min facile.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Info mineure - Oral blanc final\, themes melanges
 DTSTART;TZID=Europe/Paris:20270427T140000
@@ -10853,6 +11357,7 @@ DESCRIPTION:Derniere seance d'info avant les oraux : un oral complet sur
   a la suite.\nProgramme : ta L1-L2 ou le socle commun d'informatique MP 
  PC PT PSI.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - vitesse et nage pure (bassin 50 m)
 DTSTART;TZID=Europe/Paris:20270427T170000
@@ -10893,6 +11398,7 @@ DESCRIPTION:SEANCE NATATION - VITESSE ET NAGE PURE (mardi) - bassin de 50
  18h45. La piscine ferme a 19h le mardi et les bassins sont evacues a 18h
  45 : tu es pile dans le creneau\, ne traine pas au vestiaire.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - sections de la semaine\, version socle
 DTSTART;TZID=Europe/Paris:20270428T090000
@@ -10908,6 +11414,7 @@ DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
  ublie dans la semaine.\nAvant la premiere ligne d'un exercice\, ecris 'O
  UTIL :' et le resultat que tu comptes utiliser.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270428T203000
@@ -10933,6 +11440,7 @@ DESCRIPTION:SEANCE 100 m - vitesse (phase 4)\n\nTON REPERE : 13"32 (11 pt
   reste reuni. Achete-les en janvier et cours avec au moins six fois avan
  t mai.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Maths - Oral blanc a deux exercices\, format du jury
 DTSTART;TZID=Europe/Paris:20270429T190000
@@ -10949,6 +11457,7 @@ DESCRIPTION:SEMAINE : Gozard G18-G19 Probabilites\, exercices d oral (fin
  s par exercice\, et ton temps reel. L'ecart avec 25 min est ce qu'il te 
  reste a gagner.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:CHECKPOINT 7
 DTSTART;VALUE=DATE:20270430
@@ -10965,6 +11474,7 @@ DESCRIPTION:Plan a 10 h : le socle du Gozard fait (reduction\, euclidien\
  ort vises. Logistique confirmee.
 TRANSP:TRANSPARENT
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Course a pied
 DTSTART;TZID=Europe/Paris:20270430T203000
@@ -10980,6 +11490,7 @@ DESCRIPTION:SEANCE ENDURANCE (phase 4)\n\n25 a 30 min facile. Role de rec
  \nC'est la seance qui soutient tout le reste\, et la plus facile a negli
  ger.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Derniere seance : fiches\, citations\, dates
 DTSTART;TZID=Europe/Paris:20270501T100000
@@ -10997,6 +11508,7 @@ DESCRIPTION:Relecture seulement. Aucune oeuvre nouvelle a trois jours des
  tien d'une quinzaine de minutes.\nREGLE DU CORPUS : aucune oeuvre citee 
  sans l'avoir lue ou vue. Le jury l'ecrit\, et l'entretien le verifie.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Bilan hebdo + carnet d'erreurs
 DTSTART;TZID=Europe/Paris:20270502T180000
@@ -11005,6 +11517,7 @@ DTSTAMP:20260809T120000Z
 UID:4e9f99d3b12014bca46acf8018a2b4b0@fuf-romain
 SEQUENCE:4
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Verifier ta recevabilite
 DTSTART;VALUE=DATE:20260901
@@ -11024,6 +11537,7 @@ DESCRIPTION:DOSSIER - Verifier ta recevabilite
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Verifier la validite de ta carte d'identite / passeport
 DTSTART;VALUE=DATE:20260907
@@ -11050,6 +11564,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Verifier la validite de ta carte
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Identifier tes trois recommandeurs
 DTSTART;VALUE=DATE:20260914
@@ -11078,6 +11593,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Identifier tes trois recommandeu
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Retrouver ton certificat JDC
 DTSTART;VALUE=DATE:20260921
@@ -11098,6 +11614,7 @@ DESCRIPTION:DOSSIER - Retrouver ton certificat JDC
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Rassembler tes diplomes depuis le bac
 DTSTART;VALUE=DATE:20260928
@@ -11116,6 +11633,7 @@ DESCRIPTION:DOSSIER - Rassembler tes diplomes depuis le bac
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Surveiller la parution de la notice 2027
 DTSTART;VALUE=DATE:20261001
@@ -11141,6 +11659,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Surveiller la parution de la not
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - DEMANDER les trois lettres de recommandation
 DTSTART;VALUE=DATE:20261005
@@ -11168,6 +11687,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - DEMANDER les trois lettres de re
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Rassembler les releves de notes L1 et L2
 DTSTART;VALUE=DATE:20261012
@@ -11186,6 +11706,7 @@ DESCRIPTION:DOSSIER - Rassembler les releves de notes L1 et L2
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Rediger ton CV
 DTSTART;VALUE=DATE:20261019
@@ -11206,6 +11727,7 @@ DESCRIPTION:DOSSIER - Rediger ton CV
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Finaliser le CV (semaine de la Toussaint)
 DTSTART;VALUE=DATE:20261026
@@ -11222,6 +11744,7 @@ DESCRIPTION:DOSSIER - Finaliser le CV (semaine de la Toussaint)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Memoire personnel : collecter la matiere
 DTSTART;VALUE=DATE:20261102
@@ -11246,6 +11769,7 @@ DESCRIPTION:DOSSIER - Memoire personnel : collecter la matiere
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Prendre rendez-vous chez le medecin
 DTSTART;VALUE=DATE:20261109
@@ -11272,6 +11796,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Prendre rendez-vous chez le mede
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SEQUENCE:1
 SUMMARY:DOSSIER - Formulaires medicaux : pas avant le 5 janvier
@@ -11305,6 +11830,7 @@ DESCRIPTION:RIEN A TELECHARGER CETTE SEMAINE.\n\n1. LE CERTIFICAT MEDICAL
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Relancer gentiment tes recommandeurs
 DTSTART;VALUE=DATE:20261123
@@ -11323,6 +11849,7 @@ DESCRIPTION:DOSSIER - Relancer gentiment tes recommandeurs
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Recuperer ton carnet de sante
 DTSTART;VALUE=DATE:20261130
@@ -11349,6 +11876,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Recuperer ton carnet de sante
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Rien cette quinzaine : partiels
 DTSTART;VALUE=DATE:20261207
@@ -11365,6 +11893,7 @@ DESCRIPTION:DOSSIER - Rien cette quinzaine : partiels
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Consultation medicale (certificat)
 DTSTART;VALUE=DATE:20261221
@@ -11390,6 +11919,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Consultation medicale (certifica
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Remplir le questionnaire de sante militaire
 DTSTART;VALUE=DATE:20261226
@@ -11407,6 +11937,7 @@ DESCRIPTION:DOSSIER - Remplir le questionnaire de sante militaire
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Tout scanner avant le depart
 DTSTART;VALUE=DATE:20261227
@@ -11431,6 +11962,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Tout scanner avant le depart
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Preparer le PDF unique (contrainte technique)
 DTSTART;VALUE=DATE:20261230
@@ -11457,10 +11989,12 @@ DESCRIPTION:Dans une semaine : DOSSIER - Preparer le PDF unique (contrain
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Verifier que tu as tout emporte a Bristol
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SEQUENCE:1
 DTSTAMP:20260809T120000Z
 UID:8eb9ca06520418c90989572fe87a4a15@dossier-fuf
 DESCRIPTION:Checklist avant de t'installer :\n- Tous les scans sur ton or
@@ -11476,6 +12010,7 @@ DESCRIPTION:DOSSIER - Verifier que tu as tout emporte a Bristol
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Ouverture du depot : creer ton compte GEI-UNIV
 DTSTART;VALUE=DATE:20270106
@@ -11501,6 +12036,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Ouverture du depot : creer ton c
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Regler les frais d'inscription
 DTSTART;VALUE=DATE:20270108
@@ -11524,6 +12060,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Regler les frais d'inscription
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - CHOIX IRREVERSIBLES a valider
 DTSTART;VALUE=DATE:20270111
@@ -11552,6 +12089,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - CHOIX IRREVERSIBLES a valider
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Saisir les adresses de tes trois recommandeurs
 DTSTART;VALUE=DATE:20270113
@@ -11577,6 +12115,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Saisir les adresses de tes trois
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Televerser les documents redactionnels
 DTSTART;VALUE=DATE:20270118
@@ -11594,6 +12133,7 @@ DESCRIPTION:DOSSIER - Televerser les documents redactionnels
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Televerser les pieces administratives
 DTSTART;VALUE=DATE:20270120
@@ -11612,6 +12152,7 @@ DESCRIPTION:DOSSIER - Televerser les pieces administratives
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Recuperer le releve de notes du S1
 DTSTART;VALUE=DATE:20270125
@@ -11636,6 +12177,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Recuperer le releve de notes du
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Question a poser a la Direction du Concours
 DTSTART;VALUE=DATE:20270127
@@ -11656,6 +12198,7 @@ DESCRIPTION:DOSSIER - Question a poser a la Direction du Concours
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Verifier la reception des lettres de recommandation
 DTSTART;VALUE=DATE:20270201
@@ -11680,6 +12223,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Verifier la reception des lettre
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Relancer les recommandeurs manquants
 DTSTART;VALUE=DATE:20270203
@@ -11697,6 +12241,7 @@ DESCRIPTION:DOSSIER - Relancer les recommandeurs manquants
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Relecture complete avant depot
 DTSTART;VALUE=DATE:20270208
@@ -11725,6 +12270,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Relecture complete avant depot
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - DEPOT FINAL
 DTSTART;VALUE=DATE:20270212
@@ -11748,6 +12294,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - DEPOT FINAL
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - DATE LIMITE (a confirmer sur la notice 2027)
 DTSTART;VALUE=DATE:20270219
@@ -11771,6 +12318,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - DATE LIMITE (a confirmer sur la
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Verifier l'accuse de reception
 DTSTART;VALUE=DATE:20270222
@@ -11788,6 +12336,7 @@ DESCRIPTION:DOSSIER - Verifier l'accuse de reception
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Preparer l'apres-admissibilite
 DTSTART;VALUE=DATE:20270412
@@ -11807,6 +12356,7 @@ DESCRIPTION:DOSSIER - Preparer l'apres-admissibilite
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Si admissible : regler les frais d'oral
 DTSTART;VALUE=DATE:20270419
@@ -11830,6 +12380,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Si admissible : regler les frais
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:DOSSIER - Preparer le sac pour Palaiseau
 DTSTART;VALUE=DATE:20270426
@@ -11860,6 +12411,7 @@ DESCRIPTION:Dans une semaine : DOSSIER - Preparer le sac pour Palaiseau
 TRIGGER:-P7D
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Epreuves orales - debut de la periode (a confirmer)
 DTSTART;VALUE=DATE:20270503
@@ -11877,6 +12429,7 @@ DESCRIPTION:Epreuves orales - debut de la periode (a confirmer)
 TRIGGER:-PT15H
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20260903T063000
@@ -11923,6 +12476,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
   Depart de chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui d
  e ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20260910T063000
@@ -11969,6 +12523,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
   Depart de chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui d
  e ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20260917T063000
@@ -12015,6 +12570,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  rs avant 9h ce jeudi. Bassin 17h40-18h55 \; la piscine est ouverte jusqu
  'a 21h30 le jeudi.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20260924T063000
@@ -12061,6 +12617,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
   Depart de chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui d
  e ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - nage pure (bassin 50 m\, report Duchon)
 DTSTART;TZID=Europe/Paris:20261001T171000
@@ -12084,6 +12641,7 @@ DESCRIPTION:NATATION - SEANCE DE REPORT (jeudi soir) - BASSIN DE 50 M\nDe
   aller en trottinette\, 1h15 sur place\, 30 min de retour. Bloc reserve 
  en entier.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261008T063000
@@ -12130,6 +12688,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
   Depart de chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui d
  e ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - nage pure (bassin 50 m\, report Duchon)
 DTSTART;TZID=Europe/Paris:20261015T171000
@@ -12153,6 +12712,7 @@ DESCRIPTION:NATATION - SEANCE DE REPORT (jeudi soir) - BASSIN DE 50 M\nDe
   aller en trottinette\, 1h15 sur place\, 30 min de retour. Bloc reserve 
  en entier.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261022T063000
@@ -12199,6 +12759,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261029T063000
@@ -12245,6 +12806,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261105T063000
@@ -12291,6 +12853,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261112T063000
@@ -12337,6 +12900,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261119T063000
@@ -12383,6 +12947,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261203T063000
@@ -12429,6 +12994,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261210T063000
@@ -12449,6 +13015,7 @@ DESCRIPTION:SEANCE D'ENTRETIEN - bassin de 25 m (jeudi 7h)\n\n200 m crawl
  ns.\n\nBASSIN 7h00-8h15\, des l'ouverture. Depart de chez toi a 6h30. C'
  est le creneau du bassin de 25 m\, celui de ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261217T063000
@@ -12469,6 +13036,7 @@ DESCRIPTION:SEANCE D'ENTRETIEN - bassin de 25 m (jeudi 7h)\n\n200 m crawl
  ns.\n\nBASSIN 7h00-8h15\, des l'ouverture. Depart de chez toi a 6h30. C'
  est le creneau du bassin de 25 m\, celui de ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261224T063000
@@ -12489,6 +13057,7 @@ DESCRIPTION:SEANCE D'ENTRETIEN - bassin de 25 m (jeudi 7h)\n\n200 m crawl
  ns.\n\nBASSIN 7h00-8h15\, des l'ouverture. Depart de chez toi a 6h30. C'
  est le creneau du bassin de 25 m\, celui de ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20261231T063000
@@ -12509,6 +13078,7 @@ DESCRIPTION:SEANCE D'ENTRETIEN - bassin de 25 m (jeudi 7h)\n\n200 m crawl
  ns.\n\nBASSIN 7h00-8h15\, des l'ouverture. Depart de chez toi a 6h30. C'
  est le creneau du bassin de 25 m\, celui de ton epreuve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270114T063000
@@ -12555,6 +13125,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270121T063000
@@ -12601,6 +13172,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270128T063000
@@ -12647,6 +13219,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270204T063000
@@ -12693,6 +13266,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270211T063000
@@ -12739,6 +13313,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270218T063000
@@ -12785,6 +13360,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270225T063000
@@ -12831,6 +13407,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270304T063000
@@ -12877,6 +13454,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270311T063000
@@ -12923,6 +13501,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270318T063000
@@ -12969,6 +13548,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270325T063000
@@ -13015,6 +13595,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270401T063000
@@ -13061,6 +13642,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270408T063000
@@ -13107,6 +13689,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270415T063000
@@ -13153,6 +13736,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270422T063000
@@ -13199,6 +13783,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Natation - technique\, departs et virages (bassin 25 m)
 DTSTART;TZID=Europe/Paris:20270429T063000
@@ -13245,6 +13830,7 @@ DESCRIPTION:SEANCE NATATION - TECHNIQUE\, DEPARTS ET VIRAGES (jeudi 7h) -
  e chez toi a 6h30. C'est le creneau du bassin de 25 m\, celui de ton epr
  euve.
 END:VEVENT
+
 BEGIN:VEVENT
 UID:21652a33c8ef5fee39bf6c64f1bfc327@fuf-romain
 DTSTAMP:20260921T200000Z
@@ -13271,6 +13857,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - 15 min\, sans notes
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:4df0283adab3cc1f6f0dea5969d0cf1f@fuf-romain
 DTSTAMP:20260921T200000Z
@@ -13295,6 +13882,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - 15 min\, sans notes
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:47d3c37c38c631168224baafabf1d471@fuf-romain
 DTSTAMP:20260921T200000Z
@@ -13319,6 +13907,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - 15 min\, sans notes
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:189181d3fde026a312b9edfa578942a7@fuf-romain
 DTSTAMP:20260921T200000Z
@@ -13342,6 +13931,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - 15 min\, sans notes
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:34f4e7b27dc8977865620314feb3bc7a@fuf-romain
 DTSTAMP:20260921T200000Z
@@ -13366,6 +13956,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - 15 min\, sans notes
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:51fc27a2433c7e7425483e93642348e5@fuf-romain
 DTSTAMP:20260921T200000Z
@@ -13396,6 +13987,7 @@ DESCRIPTION:RAPPEL DU SOIR - 15 min\, sans notes\nSe retester a distance
  t : tu le notes\, et il ouvre la seance de demain.
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:9a308ae0541459452e6befbb177db438@fuf-romain
 DTSTAMP:20260924T235000Z
@@ -13460,6 +14052,7 @@ DESCRIPTION:Info mineure - Specification\, terminaison\, correction\, com
  plexite (rattrapage)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:d21316d7606643b6de48cc1f15a1372c@fuf-romain
 DTSTAMP:20260924T235000Z
@@ -13511,6 +14104,7 @@ DESCRIPTION:Culture generale scientifique - Popper et la refutabilite (ra
  ttrapage)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:d51198d372f67224b817ce51b7783909@fuf-romain
 DTSTAMP:20260927T170000Z
@@ -13583,6 +14177,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 3 (sections II a IV\, clotu
  it ce que je sais deja ?
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:102cb9ab3afc7191daa1b52cd83d1a25@fuf-romain
 DTSTAMP:20260927T170000Z
@@ -13672,6 +14267,7 @@ DESCRIPTION:THEME DE LA SEMAINE : profond ch. 9 (IV a VII\, debut VIII) |
  e je sais deja ?
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:54d1c549c20c8cf7b4a9fafd081a1b1e@fuf-romain
 DTSTAMP:20260927T170000Z
@@ -13694,6 +14290,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:f327eb8648ef6abcd810d9ad895a43f7@fuf-romain
 DTSTAMP:20260927T170000Z
@@ -13716,6 +14313,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:ae684ce97930f95bba5bd3246989c16e@fuf-romain
 DTSTAMP:20260927T170000Z
@@ -13737,6 +14335,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:01a11a58bdba93cd7809093d86ac252c@fuf-romain
 DTSTAMP:20260927T170000Z
@@ -13759,6 +14358,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:360a83f4869113e57eff8cf3e0025525@fuf-romain
 DTSTAMP:20260927T170000Z
@@ -13780,6 +14380,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:c23218c2284bdd0dc26c416c99b1acc9@fuf-romain
 DTSTAMP:20261004T210000Z
@@ -13802,6 +14403,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:d7b0ab4f67b72327894c3842a34d24b1@fuf-romain
 DTSTAMP:20261004T210000Z
@@ -13823,6 +14425,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:3123253012dbb5d08e0d362871edd175@fuf-romain
 DTSTAMP:20261004T210000Z
@@ -13844,6 +14447,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:ba1cdbcbb61cabc34b29cd16dfe0cddb@fuf-romain
 DTSTAMP:20261004T210000Z
@@ -13865,6 +14469,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:42f1e225c657e9f9b68265761411a08e@fuf-romain
 DTSTAMP:20261004T210000Z
@@ -13885,6 +14490,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:5402abdb4aeb24d989d5a17679057bc3@fuf-romain
 DTSTAMP:20261012T010000Z
@@ -13906,6 +14512,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:d48b23cffb64d3c5cea43200c32e102a@fuf-romain
 DTSTAMP:20261012T010000Z
@@ -13927,6 +14534,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:602d1bb1dc786957fa7618db49017418@fuf-romain
 DTSTAMP:20261012T010000Z
@@ -13948,6 +14556,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:4eb1c5b88deba6ad2cd74f136db73a9c@fuf-romain
 DTSTAMP:20261012T010000Z
@@ -13969,6 +14578,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 UID:3e06398dfa1c3a27ce0a7b8dbe7f3a9e@fuf-romain
 DTSTAMP:20261012T010000Z
@@ -13990,6 +14600,7 @@ ACTION:DISPLAY
 DESCRIPTION:Rappel du soir - se retester sans notes (15 min)
 END:VALARM
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Bas du corps (force)
 DTSTART;TZID=Europe/Paris:20270106T193000
@@ -14011,6 +14622,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  a semaine suivante.\nSECURITE : arrete la seance au moindre tiraillement
   aux ischio-jambiers ou aux mollets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Muscu - Haut du corps (poussee et tirage)
 DTSTART;TZID=Europe/Paris:20270108T193000
@@ -14032,6 +14644,7 @@ DESCRIPTION:BLOC MUSCU du 27/11 au 9/01 : piste en pause\, une seule nata
  : arrete la seance au moindre tiraillement aux ischio-jambiers ou aux mo
  llets.
 END:VEVENT
+
 BEGIN:VEVENT
 SUMMARY:Francais - Cours avec M. Leclere (visio)
 DTSTART;TZID=Europe/Paris:20261130T180000
@@ -14045,5 +14658,157 @@ DESCRIPTION:Cours particulier pour l'oral de francais du FUF\, 2 h en vis
  notice (p. 6-7) et les rapports du jury 2024 et 2025. Les textes sur l'a
  rt servent de support au cours : pas besoin de les lire avant.\n\nS'il d
  oit annuler\, il previent par telephone.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 1 - installer\, charger les donnees\, retrouver le score d
+ e 0\,694 de la methode naive
+DTSTART;TZID=Europe/Paris:20261221T184500
+DTEND;TZID=Europe/Paris:20261221T201500
+DTSTAMP:20261209T232155Z
+UID:f2202211f249dde8f1d25c7382e00bf0@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : environnement installe\, donnees chargees\, et le s
+ core de 0\,694 de la methode naive reproduit a l'identique. Tant que ce c
+ hiffre n'est pas retrouve\, il n'y a pas de point de comparaison et rien 
+ d'autre ne peut etre mesure.\n\nProjet personnel IA et spatial : defi Col
+ lision Avoidance Challenge de l'ESA (plateforme Kelvins)\, prevoir le ris
+ que de collision entre satellites. Destine au dossier et a la lettre de m
+ otivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 2 - explorer les series de risque
+DTSTART;TZID=Europe/Paris:20261222T190000
+DTEND;TZID=Europe/Paris:20261222T203000
+DTSTAMP:20261209T232155Z
+UID:67044001c661b128a772972544488d6a@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : comprendre la forme des donnees. Combien d'evenemen
+ ts\, combien de mesures par evenement\, comment le risque evolue a l'appr
+ oche de la conjonction\, et ou sont les valeurs manquantes.\n\nProjet per
+ sonnel IA et spatial : defi Collision Avoidance Challenge de l'ESA (plate
+ forme Kelvins)\, prevoir le risque de collision entre satellites. Destine
+  au dossier et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 3 - construire les variables de chaque evenement
+DTSTART;TZID=Europe/Paris:20261223T184500
+DTEND;TZID=Europe/Paris:20261223T201500
+DTSTAMP:20261209T232155Z
+UID:292f404dffe47f967ede9ec8df9b15d7@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : passer d'une serie temporelle par evenement a un ve
+ cteur de variables. Derniere valeur\, pente\, minimum\, maximum\, ecart-t
+ ype\, nombre de mesures. Note ce que chaque variable est censee capturer.
+ \n\nProjet personnel IA et spatial : defi Collision Avoidance Challenge d
+ e l'ESA (plateforme Kelvins)\, prevoir le risque de collision entre satel
+ lites. Destine au dossier et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 4 - premier modele LightGBM
+DTSTART;TZID=Europe/Paris:20261226T184500
+DTEND;TZID=Europe/Paris:20261226T201500
+DTSTAMP:20261209T232155Z
+UID:685a7d052b387a9b2b6ea4047d8aaa4c@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : un modele qui tourne de bout en bout\, meme mediocr
+ e. Separation apprentissage/validation faite proprement\, sans fuite entr
+ e les deux.\n\nProjet personnel IA et spatial : defi Collision Avoidance 
+ Challenge de l'ESA (plateforme Kelvins)\, prevoir le risque de collision 
+ entre satellites. Destine au dossier et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 5 - comparer a la methode naive et corriger
+DTSTART;TZID=Europe/Paris:20261228T184500
+DTEND;TZID=Europe/Paris:20261228T201500
+DTSTAMP:20261209T232155Z
+UID:08aa47ce4ee883cf8845f5f2684a83c9@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : le modele bat-il 0\,694 ? Si non\, chercher pourquo
+ i avant d'ajouter quoi que ce soit. Un modele qui perd contre la methode 
+ naive dit quelque chose d'utile sur les donnees.\n\nProjet personnel IA e
+ t spatial : defi Collision Avoidance Challenge de l'ESA (plateforme Kelvi
+ ns)\, prevoir le risque de collision entre satellites. Destine au dossier
+  et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 6 - reglage avec Optuna sur la metrique officielle
+DTSTART;TZID=Europe/Paris:20261229T190000
+DTEND;TZID=Europe/Paris:20261229T203000
+DTSTAMP:20261209T232155Z
+UID:98a4a59d28184c4b7e450be28638810b@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : regler les hyperparametres sur la metrique du defi\
+ , pas sur une metrique de substitution. C'est exactement ce que tu as fai
+ t a l'Inria : meme outil\, autre domaine.\n\nProjet personnel IA et spati
+ al : defi Collision Avoidance Challenge de l'ESA (plateforme Kelvins)\, p
+ revoir le risque de collision entre satellites. Destine au dossier et a l
+ a lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 7 - analyser ou le modele fait mieux ou moins bien que la 
+ methode naive
+DTSTART;TZID=Europe/Paris:20261230T184500
+DTEND;TZID=Europe/Paris:20261230T201500
+DTSTAMP:20261209T232155Z
+UID:af0a312421a73e7ce822a0bfa82ef5f6@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : savoir dire sur quels evenements tu gagnes et sur l
+ esquels tu perds. C'est cette analyse qui se raconte a l'oral\, pas le sc
+ ore.\n\nProjet personnel IA et spatial : defi Collision Avoidance Challen
+ ge de l'ESA (plateforme Kelvins)\, prevoir le risque de collision entre s
+ atellites. Destine au dossier et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 8 - figures et README
+DTSTART;TZID=Europe/Paris:20270102T184500
+DTEND;TZID=Europe/Paris:20270102T201500
+DTSTAMP:20261209T232155Z
+UID:7d18d20221086a6121eb0f162c715fdd@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : deux ou trois figures lisibles et un README qui per
+ met a quelqu'un d'autre de relancer le travail. Ecris la limite principal
+ e de ta demarche\, comme dans ton rapport Inria.\n\nProjet personnel IA e
+ t spatial : defi Collision Avoidance Challenge de l'ESA (plateforme Kelvi
+ ns)\, prevoir le risque de collision entre satellites. Destine au dossier
+  et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 9 - resume d'une page pour le dossier FUF
+DTSTART;TZID=Europe/Paris:20270104T184500
+DTEND;TZID=Europe/Paris:20270104T201500
+DTSTAMP:20261209T232155Z
+UID:d585f1850256c6a636ae2029b6281752@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : une page qui dit la question\, la methode\, le resu
+ ltat chiffre face a la methode naive\, et la limite. Pas de jargon non de
+ fini.\n\nProjet personnel IA et spatial : defi Collision Avoidance Challe
+ nge de l'ESA (plateforme Kelvins)\, prevoir le risque de collision entre 
+ satellites. Destine au dossier et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins 10 - pitch de 2 minutes et relecture finale
+DTSTART;TZID=Europe/Paris:20270105T184500
+DTEND;TZID=Europe/Paris:20270105T201500
+DTSTAMP:20261209T232155Z
+UID:807b3adc563e4864c7cdfb385a655280@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Objectif : deux minutes debout\, a voix haute\, chronometre\, 
+ sans notes. Meme exercice que l'oral du jour. Puis relecture du resume et
+  du README.\n\nProjet personnel IA et spatial : defi Collision Avoidance 
+ Challenge de l'ESA (plateforme Kelvins)\, prevoir le risque de collision 
+ entre satellites. Destine au dossier et a la lettre de motivation FUF.
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Kelvins (reserve) - rattraper une etape en retard\, sinon annuler
+DTSTART;TZID=Europe/Paris:20270107T184500
+DTEND;TZID=Europe/Paris:20270107T201500
+DTSTAMP:20261209T232155Z
+UID:aa382a7e5291a389e2b1ae51ae00113e@fuf-romain
+SEQUENCE:0
+DESCRIPTION:Creneau de reserve. Si les dix seances sont faites\, supprime 
+ cet evenement : il n'y a rien a y gagner.\n\nProjet personnel IA et spati
+ al : defi Collision Avoidance Challenge de l'ESA (plateforme Kelvins)\, p
+ revoir le risque de collision entre satellites. Destine au dossier et a l
+ a lettre de motivation FUF.
 END:VEVENT
 END:VCALENDAR
